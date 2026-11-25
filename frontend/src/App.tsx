@@ -1,10 +1,17 @@
 import { QueryClient, QueryClientProvider } from '@tanstack/react-query'
 import { BrowserRouter, Navigate, Route, Routes } from 'react-router-dom'
+import { DatasetTable } from './features/datasets/DatasetTable'
+import { WeekAnalysis } from './features/week/WeekAnalysis'
+import { WeekDesign } from './features/week/WeekDesign'
+import { WeekNotes } from './features/week/WeekNotes'
+import { WeekOverview } from './features/week/WeekOverview'
+import { WeekResults } from './features/week/WeekResults'
+import { WeekRunner } from './features/week/WeekRunner'
+import { WeekWorkspace } from './features/week/WeekWorkspace'
 import { AppLayout } from './layouts/AppLayout'
 import { ThemeProvider } from './lib/theme'
 import { DashboardPage } from './pages/DashboardPage'
 import {
-  DatasetsPage,
   EvidencePage,
   NotebookPage,
   NotFoundPage,
@@ -13,7 +20,6 @@ import {
   TimelinePage,
   TwinEarthPage,
 } from './pages/StaticPages'
-import { WeekPage, WeekSectionPage } from './pages/WeekPage'
 
 const queryClient = new QueryClient({
   defaultOptions: {
@@ -33,14 +39,18 @@ export default function App() {
               <Route index element={<DashboardPage />} />
               <Route path="timeline" element={<TimelinePage />} />
               <Route path="notebook" element={<NotebookPage />} />
-              <Route path="weeks/:weekId" element={<WeekPage />} />
-              <Route
-                path="weeks/:weekId/:section"
-                element={<WeekSectionPage />}
-              />
+              <Route path="weeks/:weekId" element={<WeekWorkspace />}>
+                <Route index element={<Navigate to="overview" replace />} />
+                <Route path="overview" element={<WeekOverview />} />
+                <Route path="notes" element={<WeekNotes />} />
+                <Route path="design" element={<WeekDesign />} />
+                <Route path="runner" element={<WeekRunner />} />
+                <Route path="results" element={<WeekResults />} />
+                <Route path="analysis" element={<WeekAnalysis />} />
+              </Route>
               <Route path="twin-earth" element={<TwinEarthPage />} />
               <Route path="runs" element={<RunsPage />} />
-              <Route path="datasets" element={<DatasetsPage />} />
+              <Route path="datasets" element={<DatasetTable />} />
               <Route path="evidence" element={<EvidencePage />} />
               <Route path="settings" element={<SettingsPage />} />
               <Route path="404" element={<NotFoundPage />} />
