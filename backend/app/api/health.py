@@ -1,0 +1,17 @@
+from fastapi import APIRouter
+
+from app.core.config import settings
+from app.core.device import probe_device
+from app.schemas.health import HealthResponse
+
+router = APIRouter(tags=["health"])
+
+
+@router.get("/health", response_model=HealthResponse)
+def health() -> HealthResponse:
+    return HealthResponse(
+        status="ok",
+        app=settings.app_name,
+        version="0.1.0",
+        device=probe_device(),
+    )
