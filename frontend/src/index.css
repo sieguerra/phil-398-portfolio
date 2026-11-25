@@ -1,30 +1,36 @@
 @import "tailwindcss";
 
-:root {
-  color-scheme: light dark;
-  --bg: #f7f6f3;
+:root,
+html[data-theme='light'] {
+  color-scheme: light;
+  --bg: #f4f2ec;
   --fg: #1c1b19;
-  --muted: #5c5a55;
-  --border: #d9d6ce;
+  --muted: #5f5c55;
+  --border: #d4d0c6;
   --accent: #2f5d50;
-  --card: #ffffff;
+  --accent-soft: color-mix(in srgb, var(--accent) 12%, white);
+  --card: #fffcf7;
+  --sidebar: #faf8f3;
+  --hover: color-mix(in srgb, var(--fg) 4%, transparent);
   --danger: #8b3a3a;
   --ok: #2f5d50;
   font-family: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua",
     Georgia, serif;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --bg: #141413;
-    --fg: #eceae4;
-    --muted: #a8a59c;
-    --border: #2e2d2a;
-    --accent: #7eb6a4;
-    --card: #1c1b19;
-    --danger: #d98989;
-    --ok: #7eb6a4;
-  }
+html[data-theme='dark'] {
+  color-scheme: dark;
+  --bg: #121211;
+  --fg: #eceae4;
+  --muted: #a39f94;
+  --border: #2c2b28;
+  --accent: #7eb6a4;
+  --accent-soft: color-mix(in srgb, var(--accent) 16%, black);
+  --card: #1a1917;
+  --sidebar: #161513;
+  --hover: color-mix(in srgb, var(--fg) 6%, transparent);
+  --danger: #d98989;
+  --ok: #7eb6a4;
 }
 
 body {
@@ -36,4 +42,13 @@ body {
 
 #root {
   min-height: 100vh;
+}
+
+a {
+  color: inherit;
+}
+
+code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.9em;
 }
