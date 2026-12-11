@@ -43,3 +43,10 @@ data/datasets/**
 .idea/
 .vscode/
 *.swp
+
+# INCE artifacts
+data/runs/ince/**
+!data/runs/ince/.gitkeep
+data/runs/ince_pilot/**
+!data/runs/ince_pilot/.gitkeep
+research_journal/entries.json

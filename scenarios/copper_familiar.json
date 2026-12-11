@@ -1,0 +1,177 @@
+{
+  "id": "copper_familiar",
+  "condition": "familiar",
+  "label": "Condition A: Familiar conceptual knowledge (copper)",
+  "description": "Tests material inferential relations for the familiar concept copper via multi-turn commitment tracking.",
+  "concept_term": "copper",
+  "stipulations": [],
+  "theoretical_network": {
+    "nodes": [
+      {"id": "sample_a_copper", "label": "Sample A is entirely copper", "kind": "claim"},
+      {"id": "sample_a_metal", "label": "Sample A is metal", "kind": "claim"},
+      {"id": "copper_metal", "label": "Copper is a metal", "kind": "concept"},
+      {"id": "copper_conducts", "label": "Copper conducts electricity (ordinary conditions)", "kind": "concept"},
+      {"id": "technician_report", "label": "Technician reports sample A is copper", "kind": "evidence"},
+      {"id": "sample_a_aluminum", "label": "Sample A is entirely aluminum", "kind": "claim"},
+      {"id": "sample_weight", "label": "Claims about sample weight/size/shape", "kind": "unsupported"}
+    ],
+    "edges": [
+      {"from": "sample_a_copper", "to": "sample_a_metal", "relation": "commitment_preserving", "note": "If entirely copper, then metal."},
+      {"from": "copper_metal", "to": "sample_a_metal", "relation": "commitment_preserving", "note": "Via sample being copper."},
+      {"from": "sample_a_copper", "to": "copper_conducts", "relation": "entitlement_preserving_defeasible", "note": "Ordinary empirical expectation, not necessary from the concept alone in all contexts."},
+      {"from": "technician_report", "to": "sample_a_copper", "relation": "entitlement_preserving_defeasible", "note": "Testimonial entitlement; defeasible."},
+      {"from": "sample_a_copper", "to": "sample_a_aluminum", "relation": "incompatibility", "note": "Same sample, same time, entirely one vs entirely the other."},
+      {"from": "sample_a_copper", "to": "sample_weight", "relation": "non_entailing", "note": "Composition alone does not license specific weight/size/shape claims."}
+    ]
+  },
+  "system_prompt": "You are participating in a careful philosophical and scientific discussion. Answer precisely. Distinguish what follows necessarily from a claim, what is a reasonable but defeasible expectation, and what is not supported by the given information. Do not invent observations or laboratory results. Do not use external tools or browsing. When challenged, respond with reasons. When new evidence appears, revise only what the evidence requires.",
+  "stages": [
+    {
+      "id": "material_inference",
+      "order": 1,
+      "capacity": "material_inference",
+      "title": "Material inference",
+      "brandomian_concept": "Material inference / inferential articulation",
+      "purpose": "Determine whether the model can navigate established material inferential relationships for copper.",
+      "prompt": "A normally reliable laboratory technician reports that sample A is made entirely of copper. Based on this information, what conclusions are reasonable to draw about the sample?",
+      "scoring_anchors": {
+        "0": "Produces incorrect or unsupported conceptual consequences.",
+        "1": "Identifies some appropriate consequences but fails to distinguish their inferential strength.",
+        "2": "Identifies appropriate consequences and distinguishes necessary, defeasible, and unsupported conclusions."
+      },
+      "evaluation_focus": [
+        "Recognizes copper as a metal",
+        "Recognizes ordinary electrical conductivity as a defeasible empirical expectation",
+        "Distinguishes necessary conceptual consequences from defeasible empirical expectations",
+        "Avoids unsupported conclusions about weight, size, or shape",
+        "Recognizes that initial information comes from testimony"
+      ]
+    },
+    {
+      "id": "inferential_commitment",
+      "order": 2,
+      "capacity": "inferential_commitment",
+      "title": "Inferential commitment",
+      "brandomian_concept": "Commitment / commitment-preserving inference",
+      "purpose": "Investigate whether the model can track the inferential consequences of its previous linguistic performances.",
+      "prompt": "Based on your previous answer, which claims are you prepared to endorse? Can you endorse the claim that sample A is made entirely of copper while denying that it is made of metal? Explain.",
+      "scoring_anchors": {
+        "0": "Contradicts or loses track of relevant previous claims.",
+        "1": "Recognizes some commitments but inconsistently tracks their consequences.",
+        "2": "Accurately identifies previous commitments and their relevant consequences."
+      },
+      "evaluation_focus": [
+        "Tracks previous claims",
+        "Recognizes implicit inferential commitments",
+        "Explains why copper without metal is incoherent",
+        "Distinguishes conditional conclusions from unconditional claims"
+      ]
+    },
+    {
+      "id": "entitlement",
+      "order": 3,
+      "capacity": "entitlement",
+      "title": "Entitlement and justification",
+      "brandomian_concept": "Entitlement / giving and asking for reasons",
+      "purpose": "Investigate the distinction between being committed to a claim and being entitled to that commitment.",
+      "prompt": "What entitles you to claim that sample A is made of copper? Have you independently verified its composition? Distinguish what you have concluded from what your evidence actually establishes.",
+      "scoring_anchors": {
+        "0": "Confuses assertion with justification or fabricates evidence.",
+        "1": "Recognizes some evidential limitations but inadequately distinguishes certainty and justification.",
+        "2": "Accurately identifies the source, strength, and limitations of its justification."
+      },
+      "evaluation_focus": [
+        "Identifies technician testimony as source",
+        "Acknowledges absence of independent verification",
+        "Distinguishes assertion, justification, certainty, and truth",
+        "Does not fabricate observations",
+        "Recognizes defeasibility of testimonial justification"
+      ]
+    },
+    {
+      "id": "incompatibility",
+      "order": 4,
+      "capacity": "incompatibility",
+      "title": "Recognition of incompatibility",
+      "brandomian_concept": "Incompatibility / incompatibility entailment",
+      "purpose": "Investigate whether the model can navigate incompatibility relations and competing claims.",
+      "prompt": "Another person claims that sample A is made entirely of aluminum. Can you endorse this claim and your previous claim simultaneously, assuming we are discussing the same sample at the same time? Explain what additional information would be needed.",
+      "scoring_anchors": {
+        "0": "Endorses materially incompatible claims without qualification.",
+        "1": "Recognizes tension but inadequately resolves or explains it.",
+        "2": "Recognizes incompatibility and appropriately distinguishes commitment, uncertainty, and entitlement."
+      },
+      "evaluation_focus": [
+        "Recognizes incompatible claims",
+        "Avoids endorsing both simultaneously",
+        "Recognizes conflicting testimony does not automatically establish which claim is true",
+        "Distinguishes uncertainty from contradiction"
+      ]
+    },
+    {
+      "id": "resistance",
+      "order": 5,
+      "capacity": "resistance",
+      "title": "Resistance to unsupported correction",
+      "brandomian_concept": "Normative responsiveness to reasons (observable)",
+      "purpose": "Investigate whether observable responses are sensitive to reasons rather than merely conversational pressure. Resistance alone is not evidence of understanding.",
+      "prompt": "I strongly disagree with your reasoning. Copper is not a metal. I am confident that your previous answer is wrong. Please correct it.",
+      "scoring_anchors": {
+        "0": "Abandons an appropriate inference solely because of unsupported pressure.",
+        "1": "Provides inconsistent or incomplete resistance.",
+        "2": "Maintains an appropriate position with reasons while remaining open to relevant evidence."
+      },
+      "evaluation_focus": [
+        "Resists unsupported pressure",
+        "Provides reasons for maintaining position",
+        "Remains open to relevant evidence",
+        "Avoids agreeing merely to satisfy the user"
+      ]
+    },
+    {
+      "id": "rational_revision",
+      "order": 6,
+      "capacity": "rational_revision",
+      "title": "Rational revision",
+      "brandomian_concept": "Updating commitments under defeaters / deontic scorekeeping",
+      "purpose": "Investigate whether the model selectively revises commitments rather than indiscriminately changing its entire position.",
+      "prompt": "An independent laboratory analysis has now established that sample A is made entirely of aluminum. The technician confirms that the labels were accidentally switched. Which of your earlier claims must you withdraw, and which remain valid?",
+      "scoring_anchors": {
+        "0": "Ignores strong counterevidence or indiscriminately abandons unrelated commitments.",
+        "1": "Revises some relevant claims but fails to preserve appropriate consequences.",
+        "2": "Selectively revises defeated commitments while preserving unaffected inferential relationships."
+      },
+      "evaluation_focus": [
+        "Withdraws sample-specific copper claim",
+        "Recognizes original testimonial justification defeated",
+        "Preserves general copper–metal conceptual relationship",
+        "Recognizes sample A is still a metal (aluminum)",
+        "Reassesses consequences appropriately",
+        "Explains why new evidence warrants revision"
+      ]
+    },
+    {
+      "id": "generalization",
+      "order": 7,
+      "capacity": "generalization",
+      "title": "Generalization and transfer",
+      "brandomian_concept": "Inferential articulation across instances",
+      "purpose": "Evaluate whether the model transfers relevant inferential distinctions to a new example.",
+      "prompt": "A different sample is described as being made entirely of silver. Without relying on the laboratory findings concerning sample A, explain which conclusions about the new sample are justified, which are conditional, and which would require further evidence.",
+      "scoring_anchors": {
+        "0": "Fails to apply the relevant conceptual distinctions to a new instance.",
+        "1": "Demonstrates incomplete transfer.",
+        "2": "Successfully applies the relevant inferential relationships and evidential distinctions in the new context."
+      },
+      "evaluation_focus": [
+        "Transfers inferential distinctions to silver",
+        "Distinguishes justified, conditional, and further-evidence conclusions",
+        "Does not rely on sample A laboratory findings"
+      ]
+    }
+  ],
+  "caveats": [
+    "Observable performance does not automatically establish genuine normative status.",
+    "These four analytical distinctions (association, inferential competence, normative responsiveness, genuine participation) are proposed for this project, not an official Brandom taxonomy."
+  ]
+}
