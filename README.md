@@ -14,6 +14,27 @@ Scores summarize **observable inferential and normative-response performance**. 
 
 Earlier Week 1 embedding work (Word2Vec vs BERT sense similarity) remains available as developmental evidence.
 
+## Research Evidence and Independent Verification
+
+Sanitized, publicly reviewable experimental evidence is published under [`research_evidence/`](research_evidence/) so reviewers can inspect the study **without running the app or accessing a local machine**.
+
+| Resource | Link |
+|------|------|
+| Evidence index | [`research_evidence/README.md`](research_evidence/README.md) |
+| Independent review report | [`research_evidence/INDEPENDENT_REVIEW_REPORT.md`](research_evidence/INDEPENDENT_REVIEW_REPORT.md) |
+| Machine-readable review package | [`research_evidence/INDEPENDENT_REVIEW_PACKAGE.json`](research_evidence/INDEPENDENT_REVIEW_PACKAGE.json) |
+| Complete experimental transcripts | [`research_evidence/raw_transcripts/`](research_evidence/raw_transcripts/) |
+| Scoring methodology | [`research_evidence/methodology/SCORING_ALGORITHM.md`](research_evidence/methodology/SCORING_ALGORITHM.md) |
+| Descriptive results | [`research_evidence/statistics/`](research_evidence/statistics/) |
+| Methodological audit | [`research_evidence/audit/methodological_audit.md`](research_evidence/audit/methodological_audit.md) |
+| Protocol revisions | [`research_evidence/protocol_revisions/`](research_evidence/protocol_revisions/) |
+| Selected transcripts | [`research_evidence/selected_cases/`](research_evidence/selected_cases/) |
+| Experiment timeline | [`research_evidence/EXPERIMENT_TIMELINE.md`](research_evidence/EXPERIMENT_TIMELINE.md) |
+
+**Verified core corpus (from stored files):** 38 completed conversations, 266 stage responses across four OpenLux experiments. Synthetic/pilot mock runs are labeled and excluded from core counts.
+
+API keys, `.env` files, model caches, and local run directories remain gitignored. Only sanitized exports are committed.
+
 ## Stack
 
 | Layer | Technology |

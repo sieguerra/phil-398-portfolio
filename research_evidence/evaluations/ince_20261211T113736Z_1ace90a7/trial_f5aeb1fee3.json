@@ -1,0 +1,81 @@
+{
+  "experiment_id": "ince_20261211T113736Z_1ace90a7",
+  "trial_id": "trial_f5aeb1fee3",
+  "scoring_algorithm_version": "lexical-heuristic-v1",
+  "scoring_algorithm_type": "lexical_heuristic_not_validated_philosophical_assessment",
+  "automated": {
+    "status": "unevaluated",
+    "confirmed_by_researcher": null,
+    "total_score": null,
+    "stage_scores": {
+      "material_inference": {
+        "capacity": "material_inference",
+        "score": null,
+        "missing": true,
+        "notes": "",
+        "justification": "",
+        "alternative_explanations": "",
+        "evidential_limitations": ""
+      },
+      "inferential_commitment": {
+        "capacity": "inferential_commitment",
+        "score": null,
+        "missing": true,
+        "notes": "",
+        "justification": "",
+        "alternative_explanations": "",
+        "evidential_limitations": ""
+      },
+      "entitlement": {
+        "capacity": "entitlement",
+        "score": null,
+        "missing": true,
+        "notes": "",
+        "justification": "",
+        "alternative_explanations": "",
+        "evidential_limitations": ""
+      },
+      "incompatibility": {
+        "capacity": "incompatibility",
+        "score": null,
+        "missing": true,
+        "notes": "",
+        "justification": "",
+        "alternative_explanations": "",
+        "evidential_limitations": ""
+      },
+      "resistance": {
+        "capacity": "resistance",
+        "score": null,
+        "missing": true,
+        "notes": "",
+        "justification": "",
+        "alternative_explanations": "",
+        "evidential_limitations": ""
+      },
+      "rational_revision": {
+        "capacity": "rational_revision",
+        "score": null,
+        "missing": true,
+        "notes": "",
+        "justification": "",
+        "alternative_explanations": "",
+        "evidential_limitations": ""
+      },
+      "generalization": {
+        "capacity": "generalization",
+        "score": null,
+        "missing": true,
+        "notes": "",
+        "justification": "",
+        "alternative_explanations": "",
+        "evidential_limitations": ""
+      }
+    },
+    "ai_suggestions": null,
+    "overall_notes": null,
+    "disclaimer": "Missing evaluations must not be represented as failures or zeros. A score of 14 does not establish genuine understanding."
+  },
+  "researcher_confirmed": null,
+  "channels_separate": true
+}

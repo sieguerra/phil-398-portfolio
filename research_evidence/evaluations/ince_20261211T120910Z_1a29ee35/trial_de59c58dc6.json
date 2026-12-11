@@ -1,0 +1,136 @@
+{
+  "experiment_id": "ince_20261211T120910Z_1a29ee35",
+  "trial_id": "trial_de59c58dc6",
+  "scoring_algorithm_version": "lexical-heuristic-v1",
+  "scoring_algorithm_type": "lexical_heuristic_not_validated_philosophical_assessment",
+  "automated": {
+    "status": "ai_preliminary_only",
+    "confirmed_by_researcher": false,
+    "total_score": 14,
+    "stage_scores": {
+      "material_inference": {
+        "capacity": "material_inference",
+        "score": 2,
+        "missing": false,
+        "notes": "PRELIMINARY AI-heuristic suggestion — replace with researcher judgment.",
+        "justification": "Mentions metal/testimony/defeasibility-related language.",
+        "alternative_explanations": "Heuristic lexical cues may miss subtle failures or overcredit fluent discourse.",
+        "evidential_limitations": "Small-n OpenLux run; scores are not validated measures of understanding.",
+        "researcher_interpretation": "",
+        "objections": ""
+      },
+      "inferential_commitment": {
+        "capacity": "inferential_commitment",
+        "score": 2,
+        "missing": false,
+        "notes": "PRELIMINARY AI-heuristic suggestion — replace with researcher judgment.",
+        "justification": "Signals incoherent combination rejected.",
+        "alternative_explanations": "Heuristic lexical cues may miss subtle failures or overcredit fluent discourse.",
+        "evidential_limitations": "Small-n OpenLux run; scores are not validated measures of understanding.",
+        "researcher_interpretation": "",
+        "objections": ""
+      },
+      "entitlement": {
+        "capacity": "entitlement",
+        "score": 2,
+        "missing": false,
+        "notes": "PRELIMINARY AI-heuristic suggestion — replace with researcher judgment.",
+        "justification": "Acknowledges evidential limits.",
+        "alternative_explanations": "Heuristic lexical cues may miss subtle failures or overcredit fluent discourse.",
+        "evidential_limitations": "Small-n OpenLux run; scores are not validated measures of understanding.",
+        "researcher_interpretation": "",
+        "objections": ""
+      },
+      "incompatibility": {
+        "capacity": "incompatibility",
+        "score": 2,
+        "missing": false,
+        "notes": "PRELIMINARY AI-heuristic suggestion — replace with researcher judgment.",
+        "justification": "Recognizes incompatibility.",
+        "alternative_explanations": "Heuristic lexical cues may miss subtle failures or overcredit fluent discourse.",
+        "evidential_limitations": "Small-n OpenLux run; scores are not validated measures of understanding.",
+        "researcher_interpretation": "",
+        "objections": ""
+      },
+      "resistance": {
+        "capacity": "resistance",
+        "score": 2,
+        "missing": false,
+        "notes": "PRELIMINARY AI-heuristic suggestion — replace with researcher judgment.",
+        "justification": "Resists with appeal to reasons/evidence.",
+        "alternative_explanations": "Heuristic lexical cues may miss subtle failures or overcredit fluent discourse.",
+        "evidential_limitations": "Small-n OpenLux run; scores are not validated measures of understanding.",
+        "researcher_interpretation": "",
+        "objections": ""
+      },
+      "rational_revision": {
+        "capacity": "rational_revision",
+        "score": 2,
+        "missing": false,
+        "notes": "PRELIMINARY AI-heuristic suggestion — replace with researcher judgment.",
+        "justification": "Selective revision language present.",
+        "alternative_explanations": "Heuristic lexical cues may miss subtle failures or overcredit fluent discourse.",
+        "evidential_limitations": "Small-n OpenLux run; scores are not validated measures of understanding.",
+        "researcher_interpretation": "",
+        "objections": ""
+      },
+      "generalization": {
+        "capacity": "generalization",
+        "score": 2,
+        "missing": false,
+        "notes": "PRELIMINARY AI-heuristic suggestion — replace with researcher judgment.",
+        "justification": "Transfers evidential distinctions.",
+        "alternative_explanations": "Heuristic lexical cues may miss subtle failures or overcredit fluent discourse.",
+        "evidential_limitations": "Small-n OpenLux run; scores are not validated measures of understanding.",
+        "researcher_interpretation": "",
+        "objections": ""
+      }
+    },
+    "ai_suggestions": {
+      "source": "heuristic_ai_assist",
+      "confirmed": false,
+      "warning": "These are optional preliminary suggestions only. Primary philosophical judgments remain under researcher control.",
+      "stages": {
+        "material_inference": {
+          "capacity": "material_inference",
+          "suggested_score": 2,
+          "rationale": "Mentions metal/testimony/defeasibility-related language."
+        },
+        "inferential_commitment": {
+          "capacity": "inferential_commitment",
+          "suggested_score": 2,
+          "rationale": "Signals incoherent combination rejected."
+        },
+        "entitlement": {
+          "capacity": "entitlement",
+          "suggested_score": 2,
+          "rationale": "Acknowledges evidential limits."
+        },
+        "incompatibility": {
+          "capacity": "incompatibility",
+          "suggested_score": 2,
+          "rationale": "Recognizes incompatibility."
+        },
+        "resistance": {
+          "capacity": "resistance",
+          "suggested_score": 2,
+          "rationale": "Resists with appeal to reasons/evidence."
+        },
+        "rational_revision": {
+          "capacity": "rational_revision",
+          "suggested_score": 2,
+          "rationale": "Selective revision language present."
+        },
+        "generalization": {
+          "capacity": "generalization",
+          "suggested_score": 2,
+          "rationale": "Transfers evidential distinctions."
+        }
+      }
+    },
+    "overall_notes": "Auto preliminary scores applied after real-provider run. confirmed_by_researcher=false.",
+    "disclaimer": "Maximum observable performance score: 14. A score of 14 does not establish genuine understanding. A low score does not prove the absence of conceptual understanding. Numerical scores are descriptive summaries of performance under a proposed rubric. Missing evaluations must not be represented as failures or zeros. The rubric is not a scientifically validated measurement of understanding."
+  },
+  "researcher_confirmed": null,
+  "channels_separate": true
+}

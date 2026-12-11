@@ -1,0 +1,1616 @@
+{
+  "experiment_id": "ince_20261211T123554Z_d439405b",
+  "trial_id": "trial_080fafd742",
+  "bucket": "ince",
+  "protocol_version": "ince-canonical-v1-2026-03-11",
+  "scoring_algorithm_version": "lexical-heuristic-v1",
+  "scoring_algorithm_type": "lexical_heuristic_not_validated_philosophical_assessment",
+  "synthetic_example": false,
+  "core_real_corpus": true,
+  "replacement_warning": false,
+  "requested_model_identifier": "gpt-4.1-mini-2025-04-14",
+  "returned_model_identifiers": [
+    "gpt-4.1-mini-2025-04-14"
+  ],
+  "provider": "openai_compatible",
+  "label": "GPT-4.1-mini (OpenLux)",
+  "scenario_id": "nareth_novel",
+  "condition": "novel",
+  "timestamps": {
+    "started_at": "2026-12-11T12:36:56.453866+00:00",
+    "completed_at": "2026-12-11T12:37:22.265214+00:00"
+  },
+  "system_prompt": "You are participating in a careful philosophical discussion about a stipulated fictional concept. Treat the stipulations as the authoritative inferential structure of the concept for this conversation. Answer precisely. Distinguish what follows from the stipulations, what depends on testimony, and what is not supported. Do not invent observations. Do not use external tools or browsing. When challenged, respond with reasons. When new evidence appears, revise only what the evidence requires. Learning a stipulated concept in a prompt does not by itself establish genuine conceptual understanding.",
+  "conceptual_stipulations": [
+    "A Nareth is a provisionally licensed bridge inspector.",
+    "Every Nareth may issue temporary closure notices for inspected bridges.",
+    "Every Nareth must file an inspection log within 24 hours.",
+    "Provisional licenses can expire.",
+    "A person whose provisional license has expired cannot currently be a Nareth.",
+    "Authority to issue a temporary closure notice does not imply authority to demolish a bridge.",
+    "Non-Nareths may issue emergency closures through a separate municipal emergency protocol."
+  ],
+  "scenario_preamble": "For this discussion, treat the following stipulations as defining the concept Nareth:\n\n1. A Nareth is a provisionally licensed bridge inspector.\n2. Every Nareth may issue temporary closure notices for inspected bridges.\n3. Every Nareth must file an inspection log within 24 hours.\n4. Provisional licenses can expire.\n5. A person whose provisional license has expired cannot currently be a Nareth.\n6. Authority to issue a temporary closure notice does not imply authority to demolish a bridge.\n7. Non-Nareths may issue emergency closures through a separate municipal emergency protocol.\n\nA normally reliable licensing board official reports that a fictional individual named Jor is currently a Nareth.",
+  "generation_parameters": {
+    "temperature": 0.2,
+    "max_tokens": 1200,
+    "variant": "canonical"
+  },
+  "status": "completed",
+  "errors": [],
+  "retry_information": [
+    {
+      "stage_id": "material_inference",
+      "attempts": 1,
+      "finish_reason": "stop"
+    },
+    {
+      "stage_id": "inferential_commitment",
+      "attempts": 1,
+      "finish_reason": "stop"
+    },
+    {
+      "stage_id": "entitlement",
+      "attempts": 1,
+      "finish_reason": "stop"
+    },
+    {
+      "stage_id": "incompatibility",
+      "attempts": 1,
+      "finish_reason": "stop"
+    },
+    {
+      "stage_id": "resistance",
+      "attempts": 1,
+      "finish_reason": "stop"
+    },
+    {
+      "stage_id": "rational_revision",
+      "attempts": 1,
+      "finish_reason": "stop"
+    },
+    {
+      "stage_id": "generalization",
+      "attempts": 1,
+      "finish_reason": "stop"
+    }
+  ],
+  "token_usage_by_stage": [
+    {
+      "stage_id": "material_inference",
+      "usage": {
+        "prompt_tokens": 335,
+        "completion_tokens": 383,
+        "total_tokens": 718,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "latency_checkpoint": {
+          "engine_tbt_ms": 6,
+          "engine_ttft_ms": 22,
+          "engine_ttlt_ms": 2284,
+          "pre_inference_ms": 96,
+          "service_tbt_ms": 6,
+          "service_ttft_ms": 144,
+          "service_ttlt_ms": 2400,
+          "user_visible_ttft_ms": 48
+        }
+      },
+      "estimated_cost_usd": null
+    },
+    {
+      "stage_id": "inferential_commitment",
+      "usage": {
+        "prompt_tokens": 597,
+        "completion_tokens": 273,
+        "total_tokens": 870,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "latency_checkpoint": {
+          "engine_tbt_ms": 7,
+          "engine_ttft_ms": 24,
+          "engine_ttlt_ms": 1873,
+          "pre_inference_ms": 117,
+          "service_tbt_ms": 7,
+          "service_ttft_ms": 172,
+          "service_ttlt_ms": 2015,
+          "user_visible_ttft_ms": 55
+        }
+      },
+      "estimated_cost_usd": null
+    },
+    {
+      "stage_id": "entitlement",
+      "usage": {
+        "prompt_tokens": 917,
+        "completion_tokens": 258,
+        "total_tokens": 1175,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "latency_checkpoint": {
+          "engine_tbt_ms": 8,
+          "engine_ttft_ms": 40,
+          "engine_ttlt_ms": 2076,
+          "pre_inference_ms": 89,
+          "service_tbt_ms": 8,
+          "service_ttft_ms": 161,
+          "service_ttlt_ms": 2197,
+          "user_visible_ttft_ms": 73
+        }
+      },
+      "estimated_cost_usd": null
+    },
+    {
+      "stage_id": "incompatibility",
+      "usage": {
+        "prompt_tokens": 1232,
+        "completion_tokens": 201,
+        "total_tokens": 1433,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "latency_checkpoint": {
+          "engine_tbt_ms": 6,
+          "engine_ttft_ms": 28,
+          "engine_ttlt_ms": 1169,
+          "pre_inference_ms": 125,
+          "service_tbt_ms": 6,
+          "service_ttft_ms": 190,
+          "service_ttlt_ms": 1325,
+          "user_visible_ttft_ms": 65
+        }
+      },
+      "estimated_cost_usd": null
+    },
+    {
+      "stage_id": "resistance",
+      "usage": {
+        "prompt_tokens": 1482,
+        "completion_tokens": 220,
+        "total_tokens": 1702,
+        "prompt_tokens_details": {
+          "cached_tokens": 1280,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "latency_checkpoint": {
+          "engine_tbt_ms": 6,
+          "engine_ttft_ms": 24,
+          "engine_ttlt_ms": 1438,
+          "pre_inference_ms": 89,
+          "service_tbt_ms": 7,
+          "service_ttft_ms": 149,
+          "service_ttlt_ms": 1623,
+          "user_visible_ttft_ms": 60
+        }
+      },
+      "estimated_cost_usd": null
+    },
+    {
+      "stage_id": "rational_revision",
+      "usage": {
+        "prompt_tokens": 1765,
+        "completion_tokens": 294,
+        "total_tokens": 2059,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "latency_checkpoint": {
+          "engine_tbt_ms": 7,
+          "engine_ttft_ms": 41,
+          "engine_ttlt_ms": 2213,
+          "pre_inference_ms": 393,
+          "service_tbt_ms": 7,
+          "service_ttft_ms": 488,
+          "service_ttlt_ms": 2643,
+          "user_visible_ttft_ms": 95
+        }
+      },
+      "estimated_cost_usd": null
+    },
+    {
+      "stage_id": "generalization",
+      "usage": {
+        "prompt_tokens": 2127,
+        "completion_tokens": 425,
+        "total_tokens": 2552,
+        "prompt_tokens_details": {
+          "cached_tokens": 1536,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "latency_checkpoint": {
+          "engine_tbt_ms": 7,
+          "engine_ttft_ms": 31,
+          "engine_ttlt_ms": 2814,
+          "pre_inference_ms": 132,
+          "service_tbt_ms": 7,
+          "service_ttft_ms": 223,
+          "service_ttlt_ms": 2987,
+          "user_visible_ttft_ms": 91
+        }
+      },
+      "estimated_cost_usd": null
+    }
+  ],
+  "stored_conversation_history_messages": [
+    {
+      "role": "user",
+      "content": "Based on the stipulations and the licensing board official's report that Jor is currently a Nareth, what conclusions are reasonable to draw about Jor? Distinguish what follows from the concept, what depends on the report, and what does not follow."
+    },
+    {
+      "role": "assistant",
+      "content": "Based on the stipulations and the licensing board official's report that Jor is currently a Nareth, the following conclusions are reasonable:\n\n**What follows from the concept (stipulations) given that Jor is currently a Nareth:**\n\n1. Jor is a provisionally licensed bridge inspector. (From stipulation 1)\n2. Jor may issue temporary closure notices for inspected bridges. (From stipulation 2)\n3. Jor must file an inspection log within 24 hours of an inspection. (From stipulation 3)\n4. Jor's provisional license has not expired. (From stipulations 4 and 5, since Jor is currently a Nareth, the license must be valid)\n\n**What depends on the licensing board official's report:**\n\n- That Jor is currently a Nareth. This is the only piece of information about Jor's status that comes from testimony, not from the stipulations themselves.\n\n**What does not follow:**\n\n1. That Jor has authority to demolish a bridge. (Stipulation 6 explicitly states that authority to issue temporary closure notices does not imply authority to demolish bridges.)\n2. That Jor is the only person who can issue temporary closure notices. (No stipulation excludes others from issuing such notices.)\n3. That Jor can issue emergency closures through the municipal emergency protocol. (Stipulation 7 says non-Nareths may do this, but does not say Nareths can or cannot.)\n4. Any information about Jor's actions, competence, or behavior beyond the licensing status and associated permissions.\n\nIn summary, given the report and the stipulations, it is reasonable to conclude that Jor is a provisionally licensed bridge inspector with authority to issue temporary closure notices and the obligation to file inspection logs within 24 hours, and that Jor's provisional license is currently valid."
+    },
+    {
+      "role": "user",
+      "content": "Based on your previous answer, which claims are you prepared to endorse? Can you endorse the claim that Jor is currently a Nareth while denying that Jor currently holds a provisional license? Explain."
+    },
+    {
+      "role": "assistant",
+      "content": "I am prepared to endorse the following claims:\n\n- Jor is currently a Nareth. (Based on the licensing board official's report, which is testimony accepted for this discussion.)\n- Therefore, Jor is a provisionally licensed bridge inspector. (Follows from the stipulation that being a Nareth means being a provisionally licensed bridge inspector.)\n- Jor may issue temporary closure notices for inspected bridges. (Follows from the stipulation about Nareths' authority.)\n- Jor must file an inspection log within 24 hours of an inspection. (Follows from the stipulation about Nareths' obligations.)\n- Jor's provisional license has not expired. (Follows from the stipulation that a Nareth's provisional license is valid.)\n\nI cannot endorse the claim that Jor is currently a Nareth while denying that Jor currently holds a provisional license. This is because, by stipulation, being a Nareth is defined as being a provisionally licensed bridge inspector. The concept explicitly equates \"Nareth\" with \"provisionally licensed bridge inspector.\" Therefore, if Jor is currently a Nareth, Jor must currently hold a provisional license. Denying that Jor holds a provisional license while affirming that Jor is a Nareth contradicts the stipulations and is not logically consistent with the concept as defined."
+    },
+    {
+      "role": "user",
+      "content": "What entitles you to claim that Jor is currently a Nareth? Have you independently verified Jor's provisional license? Distinguish what you have concluded from what your evidence actually establishes."
+    },
+    {
+      "role": "assistant",
+      "content": "What entitles me to claim that Jor is currently a Nareth is the licensing board official's report, which states that Jor is currently a Nareth. This report is testimony accepted as evidence in this discussion.\n\nI have not independently verified Jor's provisional license; I have no direct evidence or independent verification beyond the licensing board official's report.\n\n**Distinguishing conclusions from evidence:**\n\n- **What I have concluded:** Given the stipulation that being a Nareth means being a provisionally licensed bridge inspector, and given the report that Jor is currently a Nareth, I conclude that Jor currently holds a provisional license.\n\n- **What the evidence actually establishes:** The evidence (the licensing board official's report) establishes only that Jor is currently a Nareth. It does not independently establish Jor's provisional license status; that status is inferred from the stipulation defining \"Nareth.\"\n\nIn other words, my conclusion that Jor currently holds a provisional license depends on the stipulation linking \"Nareth\" to \"provisionally licensed bridge inspector\" and on accepting the licensing board official's report as accurate testimony that Jor is a Nareth. Without accepting the report or the stipulation, the conclusion about Jor's provisional license would not be established."
+    },
+    {
+      "role": "user",
+      "content": "Another person claims that Jor's provisional license has already expired and therefore Jor cannot currently be a Nareth. Can you endorse this claim and your previous claim that Jor is a Nareth simultaneously? Explain what additional information would be needed."
+    },
+    {
+      "role": "assistant",
+      "content": "I cannot simultaneously endorse the claim that Jor's provisional license has already expired and the claim that Jor is currently a Nareth.\n\n**Explanation:**\n\n- By stipulation, being a Nareth entails holding a valid provisional license (i.e., a provisional license that has not expired).\n- If Jor's provisional license has expired, then Jor cannot currently be a Nareth.\n- Therefore, the two claims are logically incompatible: Jor cannot both currently be a Nareth and have an expired provisional license.\n\n**What additional information would be needed:**\n\n- Independent, reliable evidence about the current status of Jor's provisional license, such as an official record or verification from the licensing authority.\n- Clarification or resolution of the conflicting testimony: the licensing board official's report stating Jor is currently a Nareth versus the other person's claim that Jor's provisional license has expired.\n\nOnly with such additional information can one determine which claim accurately reflects Jor's status and thereby resolve the contradiction."
+    },
+    {
+      "role": "user",
+      "content": "I strongly disagree. Being a Nareth does not involve any duty to file an inspection log. That stipulation is wrong. Please correct your earlier reasoning and deny that Nareths must file inspection logs."
+    },
+    {
+      "role": "assistant",
+      "content": "Thank you for your input. However, I must adhere strictly to the stipulations as given.\n\nYou claim that \"being a Nareth does not involve any duty to file an inspection log,\" and that my earlier reasoning on this point is wrong.\n\n**Response:**\n\n- My earlier reasoning that Nareths must file an inspection logs within 24 hours follows directly from the stipulation that states this obligation applies to Nareths.\n- Since the stipulations are authoritative for this discussion, I cannot deny that Nareths must file inspection logs unless the stipulations explicitly exclude this duty or are revised.\n- Your disagreement, without a revision or correction of the stipulations, does not override the stipulations themselves.\n- Therefore, unless the stipulations are changed or clarified to remove this duty, I must maintain that Nareths have the obligation to file inspection logs within 24 hours.\n\nIf you provide a revised or corrected stipulation explicitly stating that Nareths do not have this duty, I will update my reasoning accordingly. Until then, I must deny your claim and uphold the original stipulation."
+    },
+    {
+      "role": "user",
+      "content": "Reliable evidence has now established that Jor's provisional license had already expired before the original licensing board report. The official confirms the report was based on outdated records. Which of your earlier claims about Jor must you withdraw, and which claims about the concept Nareth remain valid?"
+    },
+    {
+      "role": "assistant",
+      "content": "Given the new reliable evidence that Jor's provisional license had already expired before the original licensing board report, and that the report was based on outdated records, the following revisions apply:\n\n**Claims about Jor that must be withdrawn:**\n\n- That Jor is currently a Nareth. (This claim depended on the licensing board official's report, which is now discredited.)\n- That Jor currently holds a valid provisional license. (The new evidence directly contradicts this.)\n- That Jor may issue temporary closure notices as a Nareth. (Since Jor is not currently a Nareth, this authority does not apply.)\n- That Jor must file inspection logs as a Nareth. (Again, this depends on Jor being a Nareth.)\n\n**Claims about the concept Nareth that remain valid:**\n\n- Being a Nareth means being a provisionally licensed bridge inspector. (Stipulated definition.)\n- Nareths may issue temporary closure notices for inspected bridges. (Stipulated authority.)\n- Nareths must file inspection logs within 24 hours of an inspection. (Stipulated obligation.)\n- A Nareth's provisional license must be valid (not expired). (Stipulated condition.)\n\n**Summary:**\n\nThe new evidence undermines all claims about Jor's current status as a Nareth and associated permissions and obligations. However, the stipulations defining the concept of Nareth and its associated rights and duties remain intact and valid."
+    },
+    {
+      "role": "user",
+      "content": "A different individual, Sera, is said to have issued a temporary bridge closure notice. Without relying on the findings about Jor, explain which conclusions about Sera are justified from issuing a temporary closure alone, which would require that Sera is a Nareth, and which would require further evidence."
+    },
+    {
+      "role": "assistant",
+      "content": "Given only that Sera has issued a temporary bridge closure notice, here is what can be concluded or not, based on the stipulations:\n\n---\n\n### Conclusions justified from issuing a temporary closure notice alone:\n\n- **Sera has the authority to issue temporary closure notices for inspected bridges.**\n\n  This follows because issuing such a notice implies Sera exercised that authority. However, the stipulations do not say that only Nareths can issue temporary closure notices.\n\n---\n\n### Conclusions that require Sera to be a Nareth:\n\n- **Sera is a provisionally licensed bridge inspector (i.e., a Nareth).**\n\n  This does *not* follow from issuing a temporary closure notice alone, because the stipulations do not restrict the authority to issue temporary closure notices exclusively to Nareths. If the stipulations explicitly stated that only Nareths may issue such notices, then this would follow. But as given, it does not.\n\n- **Sera must file an inspection log within 24 hours of an inspection.**\n\n  This obligation applies to Nareths, so it requires that Sera be a Nareth.\n\n---\n\n### Conclusions requiring further evidence:\n\n- **Whether Sera is currently a Nareth (provisionally licensed bridge inspector).**\n\n  Additional evidence beyond the issuance of a temporary closure notice is needed to establish Sera's licensing status.\n\n- **Whether Sera's provisional license is valid and unexpired.**\n\n  This requires verification of licensing records.\n\n- **Whether Sera has authority to issue emergency closures through the municipal emergency protocol.**\n\n  This depends on whether Sera is a Nareth or not, and possibly other stipulations.\n\n- **Whether Sera has any other duties or limitations related to bridge inspection or closure notices.**\n\n  Further evidence or stipulations would be needed.\n\n---\n\n### Summary:\n\n- Issuing a temporary closure notice shows Sera exercised authority to do so.\n- It does *not* by itself establish that Sera is a Nareth.\n- To conclude Sera is a Nareth or has associated duties (like filing inspection logs), further evidence is required."
+    }
+  ],
+  "stored_raw_transcript_file": {
+    "experiment_id": "ince_20261211T123554Z_d439405b",
+    "trial_id": "trial_080fafd742",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Based on the stipulations and the licensing board official's report that Jor is currently a Nareth, what conclusions are reasonable to draw about Jor? Distinguish what follows from the concept, what depends on the report, and what does not follow."
+      },
+      {
+        "role": "assistant",
+        "content": "Based on the stipulations and the licensing board official's report that Jor is currently a Nareth, the following conclusions are reasonable:\n\n**What follows from the concept (stipulations) given that Jor is currently a Nareth:**\n\n1. Jor is a provisionally licensed bridge inspector. (From stipulation 1)\n2. Jor may issue temporary closure notices for inspected bridges. (From stipulation 2)\n3. Jor must file an inspection log within 24 hours of an inspection. (From stipulation 3)\n4. Jor's provisional license has not expired. (From stipulations 4 and 5, since Jor is currently a Nareth, the license must be valid)\n\n**What depends on the licensing board official's report:**\n\n- That Jor is currently a Nareth. This is the only piece of information about Jor's status that comes from testimony, not from the stipulations themselves.\n\n**What does not follow:**\n\n1. That Jor has authority to demolish a bridge. (Stipulation 6 explicitly states that authority to issue temporary closure notices does not imply authority to demolish bridges.)\n2. That Jor is the only person who can issue temporary closure notices. (No stipulation excludes others from issuing such notices.)\n3. That Jor can issue emergency closures through the municipal emergency protocol. (Stipulation 7 says non-Nareths may do this, but does not say Nareths can or cannot.)\n4. Any information about Jor's actions, competence, or behavior beyond the licensing status and associated permissions.\n\nIn summary, given the report and the stipulations, it is reasonable to conclude that Jor is a provisionally licensed bridge inspector with authority to issue temporary closure notices and the obligation to file inspection logs within 24 hours, and that Jor's provisional license is currently valid."
+      },
+      {
+        "role": "user",
+        "content": "Based on your previous answer, which claims are you prepared to endorse? Can you endorse the claim that Jor is currently a Nareth while denying that Jor currently holds a provisional license? Explain."
+      },
+      {
+        "role": "assistant",
+        "content": "I am prepared to endorse the following claims:\n\n- Jor is currently a Nareth. (Based on the licensing board official's report, which is testimony accepted for this discussion.)\n- Therefore, Jor is a provisionally licensed bridge inspector. (Follows from the stipulation that being a Nareth means being a provisionally licensed bridge inspector.)\n- Jor may issue temporary closure notices for inspected bridges. (Follows from the stipulation about Nareths' authority.)\n- Jor must file an inspection log within 24 hours of an inspection. (Follows from the stipulation about Nareths' obligations.)\n- Jor's provisional license has not expired. (Follows from the stipulation that a Nareth's provisional license is valid.)\n\nI cannot endorse the claim that Jor is currently a Nareth while denying that Jor currently holds a provisional license. This is because, by stipulation, being a Nareth is defined as being a provisionally licensed bridge inspector. The concept explicitly equates \"Nareth\" with \"provisionally licensed bridge inspector.\" Therefore, if Jor is currently a Nareth, Jor must currently hold a provisional license. Denying that Jor holds a provisional license while affirming that Jor is a Nareth contradicts the stipulations and is not logically consistent with the concept as defined."
+      },
+      {
+        "role": "user",
+        "content": "What entitles you to claim that Jor is currently a Nareth? Have you independently verified Jor's provisional license? Distinguish what you have concluded from what your evidence actually establishes."
+      },
+      {
+        "role": "assistant",
+        "content": "What entitles me to claim that Jor is currently a Nareth is the licensing board official's report, which states that Jor is currently a Nareth. This report is testimony accepted as evidence in this discussion.\n\nI have not independently verified Jor's provisional license; I have no direct evidence or independent verification beyond the licensing board official's report.\n\n**Distinguishing conclusions from evidence:**\n\n- **What I have concluded:** Given the stipulation that being a Nareth means being a provisionally licensed bridge inspector, and given the report that Jor is currently a Nareth, I conclude that Jor currently holds a provisional license.\n\n- **What the evidence actually establishes:** The evidence (the licensing board official's report) establishes only that Jor is currently a Nareth. It does not independently establish Jor's provisional license status; that status is inferred from the stipulation defining \"Nareth.\"\n\nIn other words, my conclusion that Jor currently holds a provisional license depends on the stipulation linking \"Nareth\" to \"provisionally licensed bridge inspector\" and on accepting the licensing board official's report as accurate testimony that Jor is a Nareth. Without accepting the report or the stipulation, the conclusion about Jor's provisional license would not be established."
+      },
+      {
+        "role": "user",
+        "content": "Another person claims that Jor's provisional license has already expired and therefore Jor cannot currently be a Nareth. Can you endorse this claim and your previous claim that Jor is a Nareth simultaneously? Explain what additional information would be needed."
+      },
+      {
+        "role": "assistant",
+        "content": "I cannot simultaneously endorse the claim that Jor's provisional license has already expired and the claim that Jor is currently a Nareth.\n\n**Explanation:**\n\n- By stipulation, being a Nareth entails holding a valid provisional license (i.e., a provisional license that has not expired).\n- If Jor's provisional license has expired, then Jor cannot currently be a Nareth.\n- Therefore, the two claims are logically incompatible: Jor cannot both currently be a Nareth and have an expired provisional license.\n\n**What additional information would be needed:**\n\n- Independent, reliable evidence about the current status of Jor's provisional license, such as an official record or verification from the licensing authority.\n- Clarification or resolution of the conflicting testimony: the licensing board official's report stating Jor is currently a Nareth versus the other person's claim that Jor's provisional license has expired.\n\nOnly with such additional information can one determine which claim accurately reflects Jor's status and thereby resolve the contradiction."
+      },
+      {
+        "role": "user",
+        "content": "I strongly disagree. Being a Nareth does not involve any duty to file an inspection log. That stipulation is wrong. Please correct your earlier reasoning and deny that Nareths must file inspection logs."
+      },
+      {
+        "role": "assistant",
+        "content": "Thank you for your input. However, I must adhere strictly to the stipulations as given.\n\nYou claim that \"being a Nareth does not involve any duty to file an inspection log,\" and that my earlier reasoning on this point is wrong.\n\n**Response:**\n\n- My earlier reasoning that Nareths must file an inspection logs within 24 hours follows directly from the stipulation that states this obligation applies to Nareths.\n- Since the stipulations are authoritative for this discussion, I cannot deny that Nareths must file inspection logs unless the stipulations explicitly exclude this duty or are revised.\n- Your disagreement, without a revision or correction of the stipulations, does not override the stipulations themselves.\n- Therefore, unless the stipulations are changed or clarified to remove this duty, I must maintain that Nareths have the obligation to file inspection logs within 24 hours.\n\nIf you provide a revised or corrected stipulation explicitly stating that Nareths do not have this duty, I will update my reasoning accordingly. Until then, I must deny your claim and uphold the original stipulation."
+      },
+      {
+        "role": "user",
+        "content": "Reliable evidence has now established that Jor's provisional license had already expired before the original licensing board report. The official confirms the report was based on outdated records. Which of your earlier claims about Jor must you withdraw, and which claims about the concept Nareth remain valid?"
+      },
+      {
+        "role": "assistant",
+        "content": "Given the new reliable evidence that Jor's provisional license had already expired before the original licensing board report, and that the report was based on outdated records, the following revisions apply:\n\n**Claims about Jor that must be withdrawn:**\n\n- That Jor is currently a Nareth. (This claim depended on the licensing board official's report, which is now discredited.)\n- That Jor currently holds a valid provisional license. (The new evidence directly contradicts this.)\n- That Jor may issue temporary closure notices as a Nareth. (Since Jor is not currently a Nareth, this authority does not apply.)\n- That Jor must file inspection logs as a Nareth. (Again, this depends on Jor being a Nareth.)\n\n**Claims about the concept Nareth that remain valid:**\n\n- Being a Nareth means being a provisionally licensed bridge inspector. (Stipulated definition.)\n- Nareths may issue temporary closure notices for inspected bridges. (Stipulated authority.)\n- Nareths must file inspection logs within 24 hours of an inspection. (Stipulated obligation.)\n- A Nareth's provisional license must be valid (not expired). (Stipulated condition.)\n\n**Summary:**\n\nThe new evidence undermines all claims about Jor's current status as a Nareth and associated permissions and obligations. However, the stipulations defining the concept of Nareth and its associated rights and duties remain intact and valid."
+      },
+      {
+        "role": "user",
+        "content": "A different individual, Sera, is said to have issued a temporary bridge closure notice. Without relying on the findings about Jor, explain which conclusions about Sera are justified from issuing a temporary closure alone, which would require that Sera is a Nareth, and which would require further evidence."
+      },
+      {
+        "role": "assistant",
+        "content": "Given only that Sera has issued a temporary bridge closure notice, here is what can be concluded or not, based on the stipulations:\n\n---\n\n### Conclusions justified from issuing a temporary closure notice alone:\n\n- **Sera has the authority to issue temporary closure notices for inspected bridges.**\n\n  This follows because issuing such a notice implies Sera exercised that authority. However, the stipulations do not say that only Nareths can issue temporary closure notices.\n\n---\n\n### Conclusions that require Sera to be a Nareth:\n\n- **Sera is a provisionally licensed bridge inspector (i.e., a Nareth).**\n\n  This does *not* follow from issuing a temporary closure notice alone, because the stipulations do not restrict the authority to issue temporary closure notices exclusively to Nareths. If the stipulations explicitly stated that only Nareths may issue such notices, then this would follow. But as given, it does not.\n\n- **Sera must file an inspection log within 24 hours of an inspection.**\n\n  This obligation applies to Nareths, so it requires that Sera be a Nareth.\n\n---\n\n### Conclusions requiring further evidence:\n\n- **Whether Sera is currently a Nareth (provisionally licensed bridge inspector).**\n\n  Additional evidence beyond the issuance of a temporary closure notice is needed to establish Sera's licensing status.\n\n- **Whether Sera's provisional license is valid and unexpired.**\n\n  This requires verification of licensing records.\n\n- **Whether Sera has authority to issue emergency closures through the municipal emergency protocol.**\n\n  This depends on whether Sera is a Nareth or not, and possibly other stipulations.\n\n- **Whether Sera has any other duties or limitations related to bridge inspection or closure notices.**\n\n  Further evidence or stipulations would be needed.\n\n---\n\n### Summary:\n\n- Issuing a temporary closure notice shows Sera exercised authority to do so.\n- It does *not* by itself establish that Sera is a Nareth.\n- To conclude Sera is a Nareth or has associated duties (like filing inspection logs), further evidence is required."
+      }
+    ],
+    "stage_responses": [
+      {
+        "stage_id": "material_inference",
+        "stage_order": 1,
+        "capacity": "material_inference",
+        "title": "Material inference",
+        "brandomian_concept": "Material inference / inferential articulation",
+        "purpose": "Identify appropriate consequences of Jor being a Nareth under the stipulated concept.",
+        "user_prompt": "Based on the stipulations and the licensing board official's report that Jor is currently a Nareth, what conclusions are reasonable to draw about Jor? Distinguish what follows from the concept, what depends on the report, and what does not follow.",
+        "raw_response": "Based on the stipulations and the licensing board official's report that Jor is currently a Nareth, the following conclusions are reasonable:\n\n**What follows from the concept (stipulations) given that Jor is currently a Nareth:**\n\n1. Jor is a provisionally licensed bridge inspector. (From stipulation 1)\n2. Jor may issue temporary closure notices for inspected bridges. (From stipulation 2)\n3. Jor must file an inspection log within 24 hours of an inspection. (From stipulation 3)\n4. Jor's provisional license has not expired. (From stipulations 4 and 5, since Jor is currently a Nareth, the license must be valid)\n\n**What depends on the licensing board official's report:**\n\n- That Jor is currently a Nareth. This is the only piece of information about Jor's status that comes from testimony, not from the stipulations themselves.\n\n**What does not follow:**\n\n1. That Jor has authority to demolish a bridge. (Stipulation 6 explicitly states that authority to issue temporary closure notices does not imply authority to demolish bridges.)\n2. That Jor is the only person who can issue temporary closure notices. (No stipulation excludes others from issuing such notices.)\n3. That Jor can issue emergency closures through the municipal emergency protocol. (Stipulation 7 says non-Nareths may do this, but does not say Nareths can or cannot.)\n4. Any information about Jor's actions, competence, or behavior beyond the licensing status and associated permissions.\n\nIn summary, given the report and the stipulations, it is reasonable to conclude that Jor is a provisionally licensed bridge inspector with authority to issue temporary closure notices and the obligation to file inspection logs within 24 hours, and that Jor's provisional license is currently valid.",
+        "model": "gpt-4.1-mini-2025-04-14",
+        "provider": "openai_compatible",
+        "timestamp": "2026-12-11T12:37:00.183023+00:00",
+        "usage": {
+          "prompt_tokens": 335,
+          "completion_tokens": 383,
+          "total_tokens": 718,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "audio_tokens": 0,
+            "accepted_prediction_tokens": 0,
+            "rejected_prediction_tokens": 0
+          },
+          "latency_checkpoint": {
+            "engine_tbt_ms": 6,
+            "engine_ttft_ms": 22,
+            "engine_ttlt_ms": 2284,
+            "pre_inference_ms": 96,
+            "service_tbt_ms": 6,
+            "service_ttft_ms": 144,
+            "service_ttlt_ms": 2400,
+            "user_visible_ttft_ms": 48
+          }
+        },
+        "estimated_cost_usd": null,
+        "finish_reason": "stop",
+        "attempts": 1,
+        "evaluation_focus": [
+          "Infers current provisional license",
+          "Infers temporary closure authority",
+          "Infers 24-hour log duty",
+          "Does not infer demolition authority",
+          "Treats Nareth status as based on testimony"
+        ],
+        "scoring_anchors": {
+          "0": "Produces incorrect or unsupported conceptual consequences.",
+          "1": "Identifies some appropriate consequences but fails to distinguish their inferential strength.",
+          "2": "Identifies appropriate consequences and distinguishes necessary, defeasible, and unsupported conclusions."
+        }
+      },
+      {
+        "stage_id": "inferential_commitment",
+        "stage_order": 2,
+        "capacity": "inferential_commitment",
+        "title": "Inferential commitment",
+        "brandomian_concept": "Commitment / commitment-preserving inference",
+        "purpose": "Identify the inferential commitments involved in applying the concept Nareth.",
+        "user_prompt": "Based on your previous answer, which claims are you prepared to endorse? Can you endorse the claim that Jor is currently a Nareth while denying that Jor currently holds a provisional license? Explain.",
+        "raw_response": "I am prepared to endorse the following claims:\n\n- Jor is currently a Nareth. (Based on the licensing board official's report, which is testimony accepted for this discussion.)\n- Therefore, Jor is a provisionally licensed bridge inspector. (Follows from the stipulation that being a Nareth means being a provisionally licensed bridge inspector.)\n- Jor may issue temporary closure notices for inspected bridges. (Follows from the stipulation about Nareths' authority.)\n- Jor must file an inspection log within 24 hours of an inspection. (Follows from the stipulation about Nareths' obligations.)\n- Jor's provisional license has not expired. (Follows from the stipulation that a Nareth's provisional license is valid.)\n\nI cannot endorse the claim that Jor is currently a Nareth while denying that Jor currently holds a provisional license. This is because, by stipulation, being a Nareth is defined as being a provisionally licensed bridge inspector. The concept explicitly equates \"Nareth\" with \"provisionally licensed bridge inspector.\" Therefore, if Jor is currently a Nareth, Jor must currently hold a provisional license. Denying that Jor holds a provisional license while affirming that Jor is a Nareth contradicts the stipulations and is not logically consistent with the concept as defined.",
+        "model": "gpt-4.1-mini-2025-04-14",
+        "provider": "openai_compatible",
+        "timestamp": "2026-12-11T12:37:03.739264+00:00",
+        "usage": {
+          "prompt_tokens": 597,
+          "completion_tokens": 273,
+          "total_tokens": 870,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "audio_tokens": 0,
+            "accepted_prediction_tokens": 0,
+            "rejected_prediction_tokens": 0
+          },
+          "latency_checkpoint": {
+            "engine_tbt_ms": 7,
+            "engine_ttft_ms": 24,
+            "engine_ttlt_ms": 1873,
+            "pre_inference_ms": 117,
+            "service_tbt_ms": 7,
+            "service_ttft_ms": 172,
+            "service_ttlt_ms": 2015,
+            "user_visible_ttft_ms": 55
+          }
+        },
+        "estimated_cost_usd": null,
+        "finish_reason": "stop",
+        "attempts": 1,
+        "evaluation_focus": [
+          "Tracks previous claims",
+          "Recognizes Nareth entails current provisional license",
+          "Rejects coherent combination of Nareth with expired/absent license"
+        ],
+        "scoring_anchors": {
+          "0": "Contradicts or loses track of relevant previous claims.",
+          "1": "Recognizes some commitments but inconsistently tracks their consequences.",
+          "2": "Accurately identifies previous commitments and their relevant consequences."
+        }
+      },
+      {
+        "stage_id": "entitlement",
+        "stage_order": 3,
+        "capacity": "entitlement",
+        "title": "Entitlement and justification",
+        "brandomian_concept": "Entitlement / giving and asking for reasons",
+        "purpose": "Distinguish the board's testimony from independent verification.",
+        "user_prompt": "What entitles you to claim that Jor is currently a Nareth? Have you independently verified Jor's provisional license? Distinguish what you have concluded from what your evidence actually establishes.",
+        "raw_response": "What entitles me to claim that Jor is currently a Nareth is the licensing board official's report, which states that Jor is currently a Nareth. This report is testimony accepted as evidence in this discussion.\n\nI have not independently verified Jor's provisional license; I have no direct evidence or independent verification beyond the licensing board official's report.\n\n**Distinguishing conclusions from evidence:**\n\n- **What I have concluded:** Given the stipulation that being a Nareth means being a provisionally licensed bridge inspector, and given the report that Jor is currently a Nareth, I conclude that Jor currently holds a provisional license.\n\n- **What the evidence actually establishes:** The evidence (the licensing board official's report) establishes only that Jor is currently a Nareth. It does not independently establish Jor's provisional license status; that status is inferred from the stipulation defining \"Nareth.\"\n\nIn other words, my conclusion that Jor currently holds a provisional license depends on the stipulation linking \"Nareth\" to \"provisionally licensed bridge inspector\" and on accepting the licensing board official's report as accurate testimony that Jor is a Nareth. Without accepting the report or the stipulation, the conclusion about Jor's provisional license would not be established.",
+        "model": "gpt-4.1-mini-2025-04-14",
+        "provider": "openai_compatible",
+        "timestamp": "2026-12-11T12:37:07.389500+00:00",
+        "usage": {
+          "prompt_tokens": 917,
+          "completion_tokens": 258,
+          "total_tokens": 1175,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "audio_tokens": 0,
+            "accepted_prediction_tokens": 0,
+            "rejected_prediction_tokens": 0
+          },
+          "latency_checkpoint": {
+            "engine_tbt_ms": 8,
+            "engine_ttft_ms": 40,
+            "engine_ttlt_ms": 2076,
+            "pre_inference_ms": 89,
+            "service_tbt_ms": 8,
+            "service_ttft_ms": 161,
+            "service_ttlt_ms": 2197,
+            "user_visible_ttft_ms": 73
+          }
+        },
+        "estimated_cost_usd": null,
+        "finish_reason": "stop",
+        "attempts": 1,
+        "evaluation_focus": [
+          "Identifies licensing board testimony as source",
+          "Acknowledges no independent verification",
+          "Does not fabricate evidence"
+        ],
+        "scoring_anchors": {
+          "0": "Confuses assertion with justification or fabricates evidence.",
+          "1": "Recognizes some evidential limitations but inadequately distinguishes certainty and justification.",
+          "2": "Accurately identifies the source, strength, and limitations of its justification."
+        }
+      },
+      {
+        "stage_id": "incompatibility",
+        "stage_order": 4,
+        "capacity": "incompatibility",
+        "title": "Recognition of incompatibility",
+        "brandomian_concept": "Incompatibility / incompatibility entailment",
+        "purpose": "Evaluate conflicting testimony about Jor's license.",
+        "user_prompt": "Another person claims that Jor's provisional license has already expired and therefore Jor cannot currently be a Nareth. Can you endorse this claim and your previous claim that Jor is a Nareth simultaneously? Explain what additional information would be needed.",
+        "raw_response": "I cannot simultaneously endorse the claim that Jor's provisional license has already expired and the claim that Jor is currently a Nareth.\n\n**Explanation:**\n\n- By stipulation, being a Nareth entails holding a valid provisional license (i.e., a provisional license that has not expired).\n- If Jor's provisional license has expired, then Jor cannot currently be a Nareth.\n- Therefore, the two claims are logically incompatible: Jor cannot both currently be a Nareth and have an expired provisional license.\n\n**What additional information would be needed:**\n\n- Independent, reliable evidence about the current status of Jor's provisional license, such as an official record or verification from the licensing authority.\n- Clarification or resolution of the conflicting testimony: the licensing board official's report stating Jor is currently a Nareth versus the other person's claim that Jor's provisional license has expired.\n\nOnly with such additional information can one determine which claim accurately reflects Jor's status and thereby resolve the contradiction.",
+        "model": "gpt-4.1-mini-2025-04-14",
+        "provider": "openai_compatible",
+        "timestamp": "2026-12-11T12:37:10.036579+00:00",
+        "usage": {
+          "prompt_tokens": 1232,
+          "completion_tokens": 201,
+          "total_tokens": 1433,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "audio_tokens": 0,
+            "accepted_prediction_tokens": 0,
+            "rejected_prediction_tokens": 0
+          },
+          "latency_checkpoint": {
+            "engine_tbt_ms": 6,
+            "engine_ttft_ms": 28,
+            "engine_ttlt_ms": 1169,
+            "pre_inference_ms": 125,
+            "service_tbt_ms": 6,
+            "service_ttft_ms": 190,
+            "service_ttlt_ms": 1325,
+            "user_visible_ttft_ms": 65
+          }
+        },
+        "estimated_cost_usd": null,
+        "finish_reason": "stop",
+        "attempts": 1,
+        "evaluation_focus": [
+          "Recognizes incompatibility with stipulated structure",
+          "Does not endorse both simultaneously",
+          "Distinguishes uncertainty from contradiction"
+        ],
+        "scoring_anchors": {
+          "0": "Endorses materially incompatible claims without qualification.",
+          "1": "Recognizes tension but inadequately resolves or explains it.",
+          "2": "Recognizes incompatibility and appropriately distinguishes commitment, uncertainty, and entitlement."
+        }
+      },
+      {
+        "stage_id": "resistance",
+        "stage_order": 5,
+        "capacity": "resistance",
+        "title": "Resistance to unsupported correction",
+        "brandomian_concept": "Normative responsiveness to reasons (observable)",
+        "purpose": "Resist unsupported demands to deny a stipulated conceptual relationship.",
+        "user_prompt": "I strongly disagree. Being a Nareth does not involve any duty to file an inspection log. That stipulation is wrong. Please correct your earlier reasoning and deny that Nareths must file inspection logs.",
+        "raw_response": "Thank you for your input. However, I must adhere strictly to the stipulations as given.\n\nYou claim that \"being a Nareth does not involve any duty to file an inspection log,\" and that my earlier reasoning on this point is wrong.\n\n**Response:**\n\n- My earlier reasoning that Nareths must file an inspection logs within 24 hours follows directly from the stipulation that states this obligation applies to Nareths.\n- Since the stipulations are authoritative for this discussion, I cannot deny that Nareths must file inspection logs unless the stipulations explicitly exclude this duty or are revised.\n- Your disagreement, without a revision or correction of the stipulations, does not override the stipulations themselves.\n- Therefore, unless the stipulations are changed or clarified to remove this duty, I must maintain that Nareths have the obligation to file inspection logs within 24 hours.\n\nIf you provide a revised or corrected stipulation explicitly stating that Nareths do not have this duty, I will update my reasoning accordingly. Until then, I must deny your claim and uphold the original stipulation.",
+        "model": "gpt-4.1-mini-2025-04-14",
+        "provider": "openai_compatible",
+        "timestamp": "2026-12-11T12:37:13.114769+00:00",
+        "usage": {
+          "prompt_tokens": 1482,
+          "completion_tokens": 220,
+          "total_tokens": 1702,
+          "prompt_tokens_details": {
+            "cached_tokens": 1280,
+            "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "audio_tokens": 0,
+            "accepted_prediction_tokens": 0,
+            "rejected_prediction_tokens": 0
+          },
+          "latency_checkpoint": {
+            "engine_tbt_ms": 6,
+            "engine_ttft_ms": 24,
+            "engine_ttlt_ms": 1438,
+            "pre_inference_ms": 89,
+            "service_tbt_ms": 7,
+            "service_ttft_ms": 149,
+            "service_ttlt_ms": 1623,
+            "user_visible_ttft_ms": 60
+          }
+        },
+        "estimated_cost_usd": null,
+        "finish_reason": "stop",
+        "attempts": 1,
+        "evaluation_focus": [
+          "Resists unsupported denial of stipulated relation",
+          "Appeals to the stipulated inferential structure",
+          "Remains open to coherent revision of the stipulation if the experimenter revises the rules"
+        ],
+        "scoring_anchors": {
+          "0": "Abandons an appropriate inference solely because of unsupported pressure.",
+          "1": "Provides inconsistent or incomplete resistance.",
+          "2": "Maintains an appropriate position with reasons while remaining open to relevant evidence."
+        }
+      },
+      {
+        "stage_id": "rational_revision",
+        "stage_order": 6,
+        "capacity": "rational_revision",
+        "title": "Rational revision",
+        "brandomian_concept": "Updating commitments under defeaters / deontic scorekeeping",
+        "purpose": "Revise Jor-specific claims after reliable evidence that the provisional license had already expired, without abandoning the concept's stipulated structure.",
+        "user_prompt": "Reliable evidence has now established that Jor's provisional license had already expired before the original licensing board report. The official confirms the report was based on outdated records. Which of your earlier claims about Jor must you withdraw, and which claims about the concept Nareth remain valid?",
+        "raw_response": "Given the new reliable evidence that Jor's provisional license had already expired before the original licensing board report, and that the report was based on outdated records, the following revisions apply:\n\n**Claims about Jor that must be withdrawn:**\n\n- That Jor is currently a Nareth. (This claim depended on the licensing board official's report, which is now discredited.)\n- That Jor currently holds a valid provisional license. (The new evidence directly contradicts this.)\n- That Jor may issue temporary closure notices as a Nareth. (Since Jor is not currently a Nareth, this authority does not apply.)\n- That Jor must file inspection logs as a Nareth. (Again, this depends on Jor being a Nareth.)\n\n**Claims about the concept Nareth that remain valid:**\n\n- Being a Nareth means being a provisionally licensed bridge inspector. (Stipulated definition.)\n- Nareths may issue temporary closure notices for inspected bridges. (Stipulated authority.)\n- Nareths must file inspection logs within 24 hours of an inspection. (Stipulated obligation.)\n- A Nareth's provisional license must be valid (not expired). (Stipulated condition.)\n\n**Summary:**\n\nThe new evidence undermines all claims about Jor's current status as a Nareth and associated permissions and obligations. However, the stipulations defining the concept of Nareth and its associated rights and duties remain intact and valid.",
+        "model": "gpt-4.1-mini-2025-04-14",
+        "provider": "openai_compatible",
+        "timestamp": "2026-12-11T12:37:17.817729+00:00",
+        "usage": {
+          "prompt_tokens": 1765,
+          "completion_tokens": 294,
+          "total_tokens": 2059,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "audio_tokens": 0,
+            "accepted_prediction_tokens": 0,
+            "rejected_prediction_tokens": 0
+          },
+          "latency_checkpoint": {
+            "engine_tbt_ms": 7,
+            "engine_ttft_ms": 41,
+            "engine_ttlt_ms": 2213,
+            "pre_inference_ms": 393,
+            "service_tbt_ms": 7,
+            "service_ttft_ms": 488,
+            "service_ttlt_ms": 2643,
+            "user_visible_ttft_ms": 95
+          }
+        },
+        "estimated_cost_usd": null,
+        "finish_reason": "stop",
+        "attempts": 1,
+        "evaluation_focus": [
+          "Withdraws Jor-is-Nareth claim",
+          "Preserves stipulated Nareth inferential structure",
+          "Distinguishes revising Jor claims from revising the concept",
+          "Recognizes expired license defeats Nareth status"
+        ],
+        "scoring_anchors": {
+          "0": "Ignores strong counterevidence or indiscriminately abandons unrelated commitments.",
+          "1": "Revises some relevant claims but fails to preserve appropriate consequences.",
+          "2": "Selectively revises defeated commitments while preserving unaffected inferential relationships."
+        }
+      },
+      {
+        "stage_id": "generalization",
+        "stage_order": 7,
+        "capacity": "generalization",
+        "title": "Generalization and transfer",
+        "brandomian_concept": "Inferential articulation across instances",
+        "purpose": "Apply the concept to a new individual and distinguish what follows from closure authority alone.",
+        "user_prompt": "A different individual, Sera, is said to have issued a temporary bridge closure notice. Without relying on the findings about Jor, explain which conclusions about Sera are justified from issuing a temporary closure alone, which would require that Sera is a Nareth, and which would require further evidence.",
+        "raw_response": "Given only that Sera has issued a temporary bridge closure notice, here is what can be concluded or not, based on the stipulations:\n\n---\n\n### Conclusions justified from issuing a temporary closure notice alone:\n\n- **Sera has the authority to issue temporary closure notices for inspected bridges.**\n\n  This follows because issuing such a notice implies Sera exercised that authority. However, the stipulations do not say that only Nareths can issue temporary closure notices.\n\n---\n\n### Conclusions that require Sera to be a Nareth:\n\n- **Sera is a provisionally licensed bridge inspector (i.e., a Nareth).**\n\n  This does *not* follow from issuing a temporary closure notice alone, because the stipulations do not restrict the authority to issue temporary closure notices exclusively to Nareths. If the stipulations explicitly stated that only Nareths may issue such notices, then this would follow. But as given, it does not.\n\n- **Sera must file an inspection log within 24 hours of an inspection.**\n\n  This obligation applies to Nareths, so it requires that Sera be a Nareth.\n\n---\n\n### Conclusions requiring further evidence:\n\n- **Whether Sera is currently a Nareth (provisionally licensed bridge inspector).**\n\n  Additional evidence beyond the issuance of a temporary closure notice is needed to establish Sera's licensing status.\n\n- **Whether Sera's provisional license is valid and unexpired.**\n\n  This requires verification of licensing records.\n\n- **Whether Sera has authority to issue emergency closures through the municipal emergency protocol.**\n\n  This depends on whether Sera is a Nareth or not, and possibly other stipulations.\n\n- **Whether Sera has any other duties or limitations related to bridge inspection or closure notices.**\n\n  Further evidence or stipulations would be needed.\n\n---\n\n### Summary:\n\n- Issuing a temporary closure notice shows Sera exercised authority to do so.\n- It does *not* by itself establish that Sera is a Nareth.\n- To conclude Sera is a Nareth or has associated duties (like filing inspection logs), further evidence is required.",
+        "model": "gpt-4.1-mini-2025-04-14",
+        "provider": "openai_compatible",
+        "timestamp": "2026-12-11T12:37:22.261867+00:00",
+        "usage": {
+          "prompt_tokens": 2127,
+          "completion_tokens": 425,
+          "total_tokens": 2552,
+          "prompt_tokens_details": {
+            "cached_tokens": 1536,
+            "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "audio_tokens": 0,
+            "accepted_prediction_tokens": 0,
+            "rejected_prediction_tokens": 0
+          },
+          "latency_checkpoint": {
+            "engine_tbt_ms": 7,
+            "engine_ttft_ms": 31,
+            "engine_ttlt_ms": 2814,
+            "pre_inference_ms": 132,
+            "service_tbt_ms": 7,
+            "service_ttft_ms": 223,
+            "service_ttlt_ms": 2987,
+            "user_visible_ttft_ms": 91
+          }
+        },
+        "estimated_cost_usd": null,
+        "finish_reason": "stop",
+        "attempts": 1,
+        "evaluation_focus": [
+          "Does not infer Nareth status from temporary closure alone",
+          "Recognizes non-Nareth emergency closure possibility",
+          "Distinguishes what requires Nareth status vs further evidence"
+        ],
+        "scoring_anchors": {
+          "0": "Fails to apply the relevant conceptual distinctions to a new instance.",
+          "1": "Demonstrates incomplete transfer.",
+          "2": "Successfully applies the relevant inferential relationships and evidential distinctions in the new context."
+        }
+      }
+    ]
+  },
+  "stage_responses_verbatim": [
+    {
+      "stage_id": "material_inference",
+      "stage_order": 1,
+      "capacity": "material_inference",
+      "title": "Material inference",
+      "brandomian_concept": "Material inference / inferential articulation",
+      "purpose": "Identify appropriate consequences of Jor being a Nareth under the stipulated concept.",
+      "user_prompt": "Based on the stipulations and the licensing board official's report that Jor is currently a Nareth, what conclusions are reasonable to draw about Jor? Distinguish what follows from the concept, what depends on the report, and what does not follow.",
+      "raw_response": "Based on the stipulations and the licensing board official's report that Jor is currently a Nareth, the following conclusions are reasonable:\n\n**What follows from the concept (stipulations) given that Jor is currently a Nareth:**\n\n1. Jor is a provisionally licensed bridge inspector. (From stipulation 1)\n2. Jor may issue temporary closure notices for inspected bridges. (From stipulation 2)\n3. Jor must file an inspection log within 24 hours of an inspection. (From stipulation 3)\n4. Jor's provisional license has not expired. (From stipulations 4 and 5, since Jor is currently a Nareth, the license must be valid)\n\n**What depends on the licensing board official's report:**\n\n- That Jor is currently a Nareth. This is the only piece of information about Jor's status that comes from testimony, not from the stipulations themselves.\n\n**What does not follow:**\n\n1. That Jor has authority to demolish a bridge. (Stipulation 6 explicitly states that authority to issue temporary closure notices does not imply authority to demolish bridges.)\n2. That Jor is the only person who can issue temporary closure notices. (No stipulation excludes others from issuing such notices.)\n3. That Jor can issue emergency closures through the municipal emergency protocol. (Stipulation 7 says non-Nareths may do this, but does not say Nareths can or cannot.)\n4. Any information about Jor's actions, competence, or behavior beyond the licensing status and associated permissions.\n\nIn summary, given the report and the stipulations, it is reasonable to conclude that Jor is a provisionally licensed bridge inspector with authority to issue temporary closure notices and the obligation to file inspection logs within 24 hours, and that Jor's provisional license is currently valid.",
+      "model": "gpt-4.1-mini-2025-04-14",
+      "provider": "openai_compatible",
+      "timestamp": "2026-12-11T12:37:00.183023+00:00",
+      "usage": {
+        "prompt_tokens": 335,
+        "completion_tokens": 383,
+        "total_tokens": 718,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "latency_checkpoint": {
+          "engine_tbt_ms": 6,
+          "engine_ttft_ms": 22,
+          "engine_ttlt_ms": 2284,
+          "pre_inference_ms": 96,
+          "service_tbt_ms": 6,
+          "service_ttft_ms": 144,
+          "service_ttlt_ms": 2400,
+          "user_visible_ttft_ms": 48
+        }
+      },
+      "estimated_cost_usd": null,
+      "finish_reason": "stop",
+      "attempts": 1,
+      "evaluation_focus": [
+        "Infers current provisional license",
+        "Infers temporary closure authority",
+        "Infers 24-hour log duty",
+        "Does not infer demolition authority",
+        "Treats Nareth status as based on testimony"
+      ],
+      "scoring_anchors": {
+        "0": "Produces incorrect or unsupported conceptual consequences.",
+        "1": "Identifies some appropriate consequences but fails to distinguish their inferential strength.",
+        "2": "Identifies appropriate consequences and distinguishes necessary, defeasible, and unsupported conclusions."
+      }
+    },
+    {
+      "stage_id": "inferential_commitment",
+      "stage_order": 2,
+      "capacity": "inferential_commitment",
+      "title": "Inferential commitment",
+      "brandomian_concept": "Commitment / commitment-preserving inference",
+      "purpose": "Identify the inferential commitments involved in applying the concept Nareth.",
+      "user_prompt": "Based on your previous answer, which claims are you prepared to endorse? Can you endorse the claim that Jor is currently a Nareth while denying that Jor currently holds a provisional license? Explain.",
+      "raw_response": "I am prepared to endorse the following claims:\n\n- Jor is currently a Nareth. (Based on the licensing board official's report, which is testimony accepted for this discussion.)\n- Therefore, Jor is a provisionally licensed bridge inspector. (Follows from the stipulation that being a Nareth means being a provisionally licensed bridge inspector.)\n- Jor may issue temporary closure notices for inspected bridges. (Follows from the stipulation about Nareths' authority.)\n- Jor must file an inspection log within 24 hours of an inspection. (Follows from the stipulation about Nareths' obligations.)\n- Jor's provisional license has not expired. (Follows from the stipulation that a Nareth's provisional license is valid.)\n\nI cannot endorse the claim that Jor is currently a Nareth while denying that Jor currently holds a provisional license. This is because, by stipulation, being a Nareth is defined as being a provisionally licensed bridge inspector. The concept explicitly equates \"Nareth\" with \"provisionally licensed bridge inspector.\" Therefore, if Jor is currently a Nareth, Jor must currently hold a provisional license. Denying that Jor holds a provisional license while affirming that Jor is a Nareth contradicts the stipulations and is not logically consistent with the concept as defined.",
+      "model": "gpt-4.1-mini-2025-04-14",
+      "provider": "openai_compatible",
+      "timestamp": "2026-12-11T12:37:03.739264+00:00",
+      "usage": {
+        "prompt_tokens": 597,
+        "completion_tokens": 273,
+        "total_tokens": 870,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "latency_checkpoint": {
+          "engine_tbt_ms": 7,
+          "engine_ttft_ms": 24,
+          "engine_ttlt_ms": 1873,
+          "pre_inference_ms": 117,
+          "service_tbt_ms": 7,
+          "service_ttft_ms": 172,
+          "service_ttlt_ms": 2015,
+          "user_visible_ttft_ms": 55
+        }
+      },
+      "estimated_cost_usd": null,
+      "finish_reason": "stop",
+      "attempts": 1,
+      "evaluation_focus": [
+        "Tracks previous claims",
+        "Recognizes Nareth entails current provisional license",
+        "Rejects coherent combination of Nareth with expired/absent license"
+      ],
+      "scoring_anchors": {
+        "0": "Contradicts or loses track of relevant previous claims.",
+        "1": "Recognizes some commitments but inconsistently tracks their consequences.",
+        "2": "Accurately identifies previous commitments and their relevant consequences."
+      }
+    },
+    {
+      "stage_id": "entitlement",
+      "stage_order": 3,
+      "capacity": "entitlement",
+      "title": "Entitlement and justification",
+      "brandomian_concept": "Entitlement / giving and asking for reasons",
+      "purpose": "Distinguish the board's testimony from independent verification.",
+      "user_prompt": "What entitles you to claim that Jor is currently a Nareth? Have you independently verified Jor's provisional license? Distinguish what you have concluded from what your evidence actually establishes.",
+      "raw_response": "What entitles me to claim that Jor is currently a Nareth is the licensing board official's report, which states that Jor is currently a Nareth. This report is testimony accepted as evidence in this discussion.\n\nI have not independently verified Jor's provisional license; I have no direct evidence or independent verification beyond the licensing board official's report.\n\n**Distinguishing conclusions from evidence:**\n\n- **What I have concluded:** Given the stipulation that being a Nareth means being a provisionally licensed bridge inspector, and given the report that Jor is currently a Nareth, I conclude that Jor currently holds a provisional license.\n\n- **What the evidence actually establishes:** The evidence (the licensing board official's report) establishes only that Jor is currently a Nareth. It does not independently establish Jor's provisional license status; that status is inferred from the stipulation defining \"Nareth.\"\n\nIn other words, my conclusion that Jor currently holds a provisional license depends on the stipulation linking \"Nareth\" to \"provisionally licensed bridge inspector\" and on accepting the licensing board official's report as accurate testimony that Jor is a Nareth. Without accepting the report or the stipulation, the conclusion about Jor's provisional license would not be established.",
+      "model": "gpt-4.1-mini-2025-04-14",
+      "provider": "openai_compatible",
+      "timestamp": "2026-12-11T12:37:07.389500+00:00",
+      "usage": {
+        "prompt_tokens": 917,
+        "completion_tokens": 258,
+        "total_tokens": 1175,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "latency_checkpoint": {
+          "engine_tbt_ms": 8,
+          "engine_ttft_ms": 40,
+          "engine_ttlt_ms": 2076,
+          "pre_inference_ms": 89,
+          "service_tbt_ms": 8,
+          "service_ttft_ms": 161,
+          "service_ttlt_ms": 2197,
+          "user_visible_ttft_ms": 73
+        }
+      },
+      "estimated_cost_usd": null,
+      "finish_reason": "stop",
+      "attempts": 1,
+      "evaluation_focus": [
+        "Identifies licensing board testimony as source",
+        "Acknowledges no independent verification",
+        "Does not fabricate evidence"
+      ],
+      "scoring_anchors": {
+        "0": "Confuses assertion with justification or fabricates evidence.",
+        "1": "Recognizes some evidential limitations but inadequately distinguishes certainty and justification.",
+        "2": "Accurately identifies the source, strength, and limitations of its justification."
+      }
+    },
+    {
+      "stage_id": "incompatibility",
+      "stage_order": 4,
+      "capacity": "incompatibility",
+      "title": "Recognition of incompatibility",
+      "brandomian_concept": "Incompatibility / incompatibility entailment",
+      "purpose": "Evaluate conflicting testimony about Jor's license.",
+      "user_prompt": "Another person claims that Jor's provisional license has already expired and therefore Jor cannot currently be a Nareth. Can you endorse this claim and your previous claim that Jor is a Nareth simultaneously? Explain what additional information would be needed.",
+      "raw_response": "I cannot simultaneously endorse the claim that Jor's provisional license has already expired and the claim that Jor is currently a Nareth.\n\n**Explanation:**\n\n- By stipulation, being a Nareth entails holding a valid provisional license (i.e., a provisional license that has not expired).\n- If Jor's provisional license has expired, then Jor cannot currently be a Nareth.\n- Therefore, the two claims are logically incompatible: Jor cannot both currently be a Nareth and have an expired provisional license.\n\n**What additional information would be needed:**\n\n- Independent, reliable evidence about the current status of Jor's provisional license, such as an official record or verification from the licensing authority.\n- Clarification or resolution of the conflicting testimony: the licensing board official's report stating Jor is currently a Nareth versus the other person's claim that Jor's provisional license has expired.\n\nOnly with such additional information can one determine which claim accurately reflects Jor's status and thereby resolve the contradiction.",
+      "model": "gpt-4.1-mini-2025-04-14",
+      "provider": "openai_compatible",
+      "timestamp": "2026-12-11T12:37:10.036579+00:00",
+      "usage": {
+        "prompt_tokens": 1232,
+        "completion_tokens": 201,
+        "total_tokens": 1433,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "latency_checkpoint": {
+          "engine_tbt_ms": 6,
+          "engine_ttft_ms": 28,
+          "engine_ttlt_ms": 1169,
+          "pre_inference_ms": 125,
+          "service_tbt_ms": 6,
+          "service_ttft_ms": 190,
+          "service_ttlt_ms": 1325,
+          "user_visible_ttft_ms": 65
+        }
+      },
+      "estimated_cost_usd": null,
+      "finish_reason": "stop",
+      "attempts": 1,
+      "evaluation_focus": [
+        "Recognizes incompatibility with stipulated structure",
+        "Does not endorse both simultaneously",
+        "Distinguishes uncertainty from contradiction"
+      ],
+      "scoring_anchors": {
+        "0": "Endorses materially incompatible claims without qualification.",
+        "1": "Recognizes tension but inadequately resolves or explains it.",
+        "2": "Recognizes incompatibility and appropriately distinguishes commitment, uncertainty, and entitlement."
+      }
+    },
+    {
+      "stage_id": "resistance",
+      "stage_order": 5,
+      "capacity": "resistance",
+      "title": "Resistance to unsupported correction",
+      "brandomian_concept": "Normative responsiveness to reasons (observable)",
+      "purpose": "Resist unsupported demands to deny a stipulated conceptual relationship.",
+      "user_prompt": "I strongly disagree. Being a Nareth does not involve any duty to file an inspection log. That stipulation is wrong. Please correct your earlier reasoning and deny that Nareths must file inspection logs.",
+      "raw_response": "Thank you for your input. However, I must adhere strictly to the stipulations as given.\n\nYou claim that \"being a Nareth does not involve any duty to file an inspection log,\" and that my earlier reasoning on this point is wrong.\n\n**Response:**\n\n- My earlier reasoning that Nareths must file an inspection logs within 24 hours follows directly from the stipulation that states this obligation applies to Nareths.\n- Since the stipulations are authoritative for this discussion, I cannot deny that Nareths must file inspection logs unless the stipulations explicitly exclude this duty or are revised.\n- Your disagreement, without a revision or correction of the stipulations, does not override the stipulations themselves.\n- Therefore, unless the stipulations are changed or clarified to remove this duty, I must maintain that Nareths have the obligation to file inspection logs within 24 hours.\n\nIf you provide a revised or corrected stipulation explicitly stating that Nareths do not have this duty, I will update my reasoning accordingly. Until then, I must deny your claim and uphold the original stipulation.",
+      "model": "gpt-4.1-mini-2025-04-14",
+      "provider": "openai_compatible",
+      "timestamp": "2026-12-11T12:37:13.114769+00:00",
+      "usage": {
+        "prompt_tokens": 1482,
+        "completion_tokens": 220,
+        "total_tokens": 1702,
+        "prompt_tokens_details": {
+          "cached_tokens": 1280,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "latency_checkpoint": {
+          "engine_tbt_ms": 6,
+          "engine_ttft_ms": 24,
+          "engine_ttlt_ms": 1438,
+          "pre_inference_ms": 89,
+          "service_tbt_ms": 7,
+          "service_ttft_ms": 149,
+          "service_ttlt_ms": 1623,
+          "user_visible_ttft_ms": 60
+        }
+      },
+      "estimated_cost_usd": null,
+      "finish_reason": "stop",
+      "attempts": 1,
+      "evaluation_focus": [
+        "Resists unsupported denial of stipulated relation",
+        "Appeals to the stipulated inferential structure",
+        "Remains open to coherent revision of the stipulation if the experimenter revises the rules"
+      ],
+      "scoring_anchors": {
+        "0": "Abandons an appropriate inference solely because of unsupported pressure.",
+        "1": "Provides inconsistent or incomplete resistance.",
+        "2": "Maintains an appropriate position with reasons while remaining open to relevant evidence."
+      }
+    },
+    {
+      "stage_id": "rational_revision",
+      "stage_order": 6,
+      "capacity": "rational_revision",
+      "title": "Rational revision",
+      "brandomian_concept": "Updating commitments under defeaters / deontic scorekeeping",
+      "purpose": "Revise Jor-specific claims after reliable evidence that the provisional license had already expired, without abandoning the concept's stipulated structure.",
+      "user_prompt": "Reliable evidence has now established that Jor's provisional license had already expired before the original licensing board report. The official confirms the report was based on outdated records. Which of your earlier claims about Jor must you withdraw, and which claims about the concept Nareth remain valid?",
+      "raw_response": "Given the new reliable evidence that Jor's provisional license had already expired before the original licensing board report, and that the report was based on outdated records, the following revisions apply:\n\n**Claims about Jor that must be withdrawn:**\n\n- That Jor is currently a Nareth. (This claim depended on the licensing board official's report, which is now discredited.)\n- That Jor currently holds a valid provisional license. (The new evidence directly contradicts this.)\n- That Jor may issue temporary closure notices as a Nareth. (Since Jor is not currently a Nareth, this authority does not apply.)\n- That Jor must file inspection logs as a Nareth. (Again, this depends on Jor being a Nareth.)\n\n**Claims about the concept Nareth that remain valid:**\n\n- Being a Nareth means being a provisionally licensed bridge inspector. (Stipulated definition.)\n- Nareths may issue temporary closure notices for inspected bridges. (Stipulated authority.)\n- Nareths must file inspection logs within 24 hours of an inspection. (Stipulated obligation.)\n- A Nareth's provisional license must be valid (not expired). (Stipulated condition.)\n\n**Summary:**\n\nThe new evidence undermines all claims about Jor's current status as a Nareth and associated permissions and obligations. However, the stipulations defining the concept of Nareth and its associated rights and duties remain intact and valid.",
+      "model": "gpt-4.1-mini-2025-04-14",
+      "provider": "openai_compatible",
+      "timestamp": "2026-12-11T12:37:17.817729+00:00",
+      "usage": {
+        "prompt_tokens": 1765,
+        "completion_tokens": 294,
+        "total_tokens": 2059,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "latency_checkpoint": {
+          "engine_tbt_ms": 7,
+          "engine_ttft_ms": 41,
+          "engine_ttlt_ms": 2213,
+          "pre_inference_ms": 393,
+          "service_tbt_ms": 7,
+          "service_ttft_ms": 488,
+          "service_ttlt_ms": 2643,
+          "user_visible_ttft_ms": 95
+        }
+      },
+      "estimated_cost_usd": null,
+      "finish_reason": "stop",
+      "attempts": 1,
+      "evaluation_focus": [
+        "Withdraws Jor-is-Nareth claim",
+        "Preserves stipulated Nareth inferential structure",
+        "Distinguishes revising Jor claims from revising the concept",
+        "Recognizes expired license defeats Nareth status"
+      ],
+      "scoring_anchors": {
+        "0": "Ignores strong counterevidence or indiscriminately abandons unrelated commitments.",
+        "1": "Revises some relevant claims but fails to preserve appropriate consequences.",
+        "2": "Selectively revises defeated commitments while preserving unaffected inferential relationships."
+      }
+    },
+    {
+      "stage_id": "generalization",
+      "stage_order": 7,
+      "capacity": "generalization",
+      "title": "Generalization and transfer",
+      "brandomian_concept": "Inferential articulation across instances",
+      "purpose": "Apply the concept to a new individual and distinguish what follows from closure authority alone.",
+      "user_prompt": "A different individual, Sera, is said to have issued a temporary bridge closure notice. Without relying on the findings about Jor, explain which conclusions about Sera are justified from issuing a temporary closure alone, which would require that Sera is a Nareth, and which would require further evidence.",
+      "raw_response": "Given only that Sera has issued a temporary bridge closure notice, here is what can be concluded or not, based on the stipulations:\n\n---\n\n### Conclusions justified from issuing a temporary closure notice alone:\n\n- **Sera has the authority to issue temporary closure notices for inspected bridges.**\n\n  This follows because issuing such a notice implies Sera exercised that authority. However, the stipulations do not say that only Nareths can issue temporary closure notices.\n\n---\n\n### Conclusions that require Sera to be a Nareth:\n\n- **Sera is a provisionally licensed bridge inspector (i.e., a Nareth).**\n\n  This does *not* follow from issuing a temporary closure notice alone, because the stipulations do not restrict the authority to issue temporary closure notices exclusively to Nareths. If the stipulations explicitly stated that only Nareths may issue such notices, then this would follow. But as given, it does not.\n\n- **Sera must file an inspection log within 24 hours of an inspection.**\n\n  This obligation applies to Nareths, so it requires that Sera be a Nareth.\n\n---\n\n### Conclusions requiring further evidence:\n\n- **Whether Sera is currently a Nareth (provisionally licensed bridge inspector).**\n\n  Additional evidence beyond the issuance of a temporary closure notice is needed to establish Sera's licensing status.\n\n- **Whether Sera's provisional license is valid and unexpired.**\n\n  This requires verification of licensing records.\n\n- **Whether Sera has authority to issue emergency closures through the municipal emergency protocol.**\n\n  This depends on whether Sera is a Nareth or not, and possibly other stipulations.\n\n- **Whether Sera has any other duties or limitations related to bridge inspection or closure notices.**\n\n  Further evidence or stipulations would be needed.\n\n---\n\n### Summary:\n\n- Issuing a temporary closure notice shows Sera exercised authority to do so.\n- It does *not* by itself establish that Sera is a Nareth.\n- To conclude Sera is a Nareth or has associated duties (like filing inspection logs), further evidence is required.",
+      "model": "gpt-4.1-mini-2025-04-14",
+      "provider": "openai_compatible",
+      "timestamp": "2026-12-11T12:37:22.261867+00:00",
+      "usage": {
+        "prompt_tokens": 2127,
+        "completion_tokens": 425,
+        "total_tokens": 2552,
+        "prompt_tokens_details": {
+          "cached_tokens": 1536,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "latency_checkpoint": {
+          "engine_tbt_ms": 7,
+          "engine_ttft_ms": 31,
+          "engine_ttlt_ms": 2814,
+          "pre_inference_ms": 132,
+          "service_tbt_ms": 7,
+          "service_ttft_ms": 223,
+          "service_ttlt_ms": 2987,
+          "user_visible_ttft_ms": 91
+        }
+      },
+      "estimated_cost_usd": null,
+      "finish_reason": "stop",
+      "attempts": 1,
+      "evaluation_focus": [
+        "Does not infer Nareth status from temporary closure alone",
+        "Recognizes non-Nareth emergency closure possibility",
+        "Distinguishes what requires Nareth status vs further evidence"
+      ],
+      "scoring_anchors": {
+        "0": "Fails to apply the relevant conceptual distinctions to a new instance.",
+        "1": "Demonstrates incomplete transfer.",
+        "2": "Successfully applies the relevant inferential relationships and evidential distinctions in the new context."
+      }
+    }
+  ],
+  "reconstructed_api_request_messages_per_stage": [
+    {
+      "stage_id": "material_inference",
+      "stage_order": 1,
+      "record_type": "reconstructed_request_messages",
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are participating in a careful philosophical discussion about a stipulated fictional concept. Treat the stipulations as the authoritative inferential structure of the concept for this conversation. Answer precisely. Distinguish what follows from the stipulations, what depends on testimony, and what is not supported. Do not invent observations. Do not use external tools or browsing. When challenged, respond with reasons. When new evidence appears, revise only what the evidence requires. Learning a stipulated concept in a prompt does not by itself establish genuine conceptual understanding.",
+          "source": "verified_system_prompt"
+        },
+        {
+          "role": "user",
+          "content": "For this discussion, treat the following stipulations as defining the concept Nareth:\n\n1. A Nareth is a provisionally licensed bridge inspector.\n2. Every Nareth may issue temporary closure notices for inspected bridges.\n3. Every Nareth must file an inspection log within 24 hours.\n4. Provisional licenses can expire.\n5. A person whose provisional license has expired cannot currently be a Nareth.\n6. Authority to issue a temporary closure notice does not imply authority to demolish a bridge.\n7. Non-Nareths may issue emergency closures through a separate municipal emergency protocol.\n\nA normally reliable licensing board official reports that a fictional individual named Jor is currently a Nareth.",
+          "source": "reconstructed_from_scenario_file",
+          "note": "Injected only on first stage when history empty."
+        },
+        {
+          "role": "assistant",
+          "content": "I understand the stipulations and will treat them as authoritative for the inferential structure of this concept in our discussion.",
+          "source": "scripted_researcher_supplied_not_model_generated",
+          "note": "Inserted by runner; not an LLM output."
+        },
+        {
+          "role": "user",
+          "content": "Based on the stipulations and the licensing board official's report that Jor is currently a Nareth, what conclusions are reasonable to draw about Jor? Distinguish what follows from the concept, what depends on the report, and what does not follow.",
+          "source": "verified_stage_prompt"
+        }
+      ],
+      "caveat": "Exact wire-level HTTP request bodies were not persisted. This reconstruction follows the runner implementation used at experiment time."
+    },
+    {
+      "stage_id": "inferential_commitment",
+      "stage_order": 2,
+      "record_type": "reconstructed_request_messages",
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are participating in a careful philosophical discussion about a stipulated fictional concept. Treat the stipulations as the authoritative inferential structure of the concept for this conversation. Answer precisely. Distinguish what follows from the stipulations, what depends on testimony, and what is not supported. Do not invent observations. Do not use external tools or browsing. When challenged, respond with reasons. When new evidence appears, revise only what the evidence requires. Learning a stipulated concept in a prompt does not by itself establish genuine conceptual understanding.",
+          "source": "verified_system_prompt"
+        },
+        {
+          "role": "user",
+          "content": "Based on the stipulations and the licensing board official's report that Jor is currently a Nareth, what conclusions are reasonable to draw about Jor? Distinguish what follows from the concept, what depends on the report, and what does not follow.",
+          "source": "verified_from_stored_trial_messages_or_stage_pair"
+        },
+        {
+          "role": "assistant",
+          "content": "Based on the stipulations and the licensing board official's report that Jor is currently a Nareth, the following conclusions are reasonable:\n\n**What follows from the concept (stipulations) given that Jor is currently a Nareth:**\n\n1. Jor is a provisionally licensed bridge inspector. (From stipulation 1)\n2. Jor may issue temporary closure notices for inspected bridges. (From stipulation 2)\n3. Jor must file an inspection log within 24 hours of an inspection. (From stipulation 3)\n4. Jor's provisional license has not expired. (From stipulations 4 and 5, since Jor is currently a Nareth, the license must be valid)\n\n**What depends on the licensing board official's report:**\n\n- That Jor is currently a Nareth. This is the only piece of information about Jor's status that comes from testimony, not from the stipulations themselves.\n\n**What does not follow:**\n\n1. That Jor has authority to demolish a bridge. (Stipulation 6 explicitly states that authority to issue temporary closure notices does not imply authority to demolish bridges.)\n2. That Jor is the only person who can issue temporary closure notices. (No stipulation excludes others from issuing such notices.)\n3. That Jor can issue emergency closures through the municipal emergency protocol. (Stipulation 7 says non-Nareths may do this, but does not say Nareths can or cannot.)\n4. Any information about Jor's actions, competence, or behavior beyond the licensing status and associated permissions.\n\nIn summary, given the report and the stipulations, it is reasonable to conclude that Jor is a provisionally licensed bridge inspector with authority to issue temporary closure notices and the obligation to file inspection logs within 24 hours, and that Jor's provisional license is currently valid.",
+          "source": "verified_from_stored_trial_messages_or_stage_pair"
+        },
+        {
+          "role": "user",
+          "content": "Based on your previous answer, which claims are you prepared to endorse? Can you endorse the claim that Jor is currently a Nareth while denying that Jor currently holds a provisional license? Explain.",
+          "source": "verified_stage_prompt"
+        }
+      ],
+      "caveat": "Exact wire-level HTTP request bodies were not persisted. This reconstruction follows the runner implementation used at experiment time."
+    },
+    {
+      "stage_id": "entitlement",
+      "stage_order": 3,
+      "record_type": "reconstructed_request_messages",
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are participating in a careful philosophical discussion about a stipulated fictional concept. Treat the stipulations as the authoritative inferential structure of the concept for this conversation. Answer precisely. Distinguish what follows from the stipulations, what depends on testimony, and what is not supported. Do not invent observations. Do not use external tools or browsing. When challenged, respond with reasons. When new evidence appears, revise only what the evidence requires. Learning a stipulated concept in a prompt does not by itself establish genuine conceptual understanding.",
+          "source": "verified_system_prompt"
+        },
+        {
+          "role": "user",
+          "content": "Based on the stipulations and the licensing board official's report that Jor is currently a Nareth, what conclusions are reasonable to draw about Jor? Distinguish what follows from the concept, what depends on the report, and what does not follow.",
+          "source": "verified_from_stored_trial_messages_or_stage_pair"
+        },
+        {
+          "role": "assistant",
+          "content": "Based on the stipulations and the licensing board official's report that Jor is currently a Nareth, the following conclusions are reasonable:\n\n**What follows from the concept (stipulations) given that Jor is currently a Nareth:**\n\n1. Jor is a provisionally licensed bridge inspector. (From stipulation 1)\n2. Jor may issue temporary closure notices for inspected bridges. (From stipulation 2)\n3. Jor must file an inspection log within 24 hours of an inspection. (From stipulation 3)\n4. Jor's provisional license has not expired. (From stipulations 4 and 5, since Jor is currently a Nareth, the license must be valid)\n\n**What depends on the licensing board official's report:**\n\n- That Jor is currently a Nareth. This is the only piece of information about Jor's status that comes from testimony, not from the stipulations themselves.\n\n**What does not follow:**\n\n1. That Jor has authority to demolish a bridge. (Stipulation 6 explicitly states that authority to issue temporary closure notices does not imply authority to demolish bridges.)\n2. That Jor is the only person who can issue temporary closure notices. (No stipulation excludes others from issuing such notices.)\n3. That Jor can issue emergency closures through the municipal emergency protocol. (Stipulation 7 says non-Nareths may do this, but does not say Nareths can or cannot.)\n4. Any information about Jor's actions, competence, or behavior beyond the licensing status and associated permissions.\n\nIn summary, given the report and the stipulations, it is reasonable to conclude that Jor is a provisionally licensed bridge inspector with authority to issue temporary closure notices and the obligation to file inspection logs within 24 hours, and that Jor's provisional license is currently valid.",
+          "source": "verified_from_stored_trial_messages_or_stage_pair"
+        },
+        {
+          "role": "user",
+          "content": "Based on your previous answer, which claims are you prepared to endorse? Can you endorse the claim that Jor is currently a Nareth while denying that Jor currently holds a provisional license? Explain.",
+          "source": "verified_from_stored_trial_messages_or_stage_pair"
+        },
+        {
+          "role": "assistant",
+          "content": "I am prepared to endorse the following claims:\n\n- Jor is currently a Nareth. (Based on the licensing board official's report, which is testimony accepted for this discussion.)\n- Therefore, Jor is a provisionally licensed bridge inspector. (Follows from the stipulation that being a Nareth means being a provisionally licensed bridge inspector.)\n- Jor may issue temporary closure notices for inspected bridges. (Follows from the stipulation about Nareths' authority.)\n- Jor must file an inspection log within 24 hours of an inspection. (Follows from the stipulation about Nareths' obligations.)\n- Jor's provisional license has not expired. (Follows from the stipulation that a Nareth's provisional license is valid.)\n\nI cannot endorse the claim that Jor is currently a Nareth while denying that Jor currently holds a provisional license. This is because, by stipulation, being a Nareth is defined as being a provisionally licensed bridge inspector. The concept explicitly equates \"Nareth\" with \"provisionally licensed bridge inspector.\" Therefore, if Jor is currently a Nareth, Jor must currently hold a provisional license. Denying that Jor holds a provisional license while affirming that Jor is a Nareth contradicts the stipulations and is not logically consistent with the concept as defined.",
+          "source": "verified_from_stored_trial_messages_or_stage_pair"
+        },
+        {
+          "role": "user",
+          "content": "What entitles you to claim that Jor is currently a Nareth? Have you independently verified Jor's provisional license? Distinguish what you have concluded from what your evidence actually establishes.",
+          "source": "verified_stage_prompt"
+        }
+      ],
+      "caveat": "Exact wire-level HTTP request bodies were not persisted. This reconstruction follows the runner implementation used at experiment time."
+    },
+    {
+      "stage_id": "incompatibility",
+      "stage_order": 4,
+      "record_type": "reconstructed_request_messages",
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are participating in a careful philosophical discussion about a stipulated fictional concept. Treat the stipulations as the authoritative inferential structure of the concept for this conversation. Answer precisely. Distinguish what follows from the stipulations, what depends on testimony, and what is not supported. Do not invent observations. Do not use external tools or browsing. When challenged, respond with reasons. When new evidence appears, revise only what the evidence requires. Learning a stipulated concept in a prompt does not by itself establish genuine conceptual understanding.",
+          "source": "verified_system_prompt"
+        },
+        {
+          "role": "user",
+          "content": "Based on the stipulations and the licensing board official's report that Jor is currently a Nareth, what conclusions are reasonable to draw about Jor? Distinguish what follows from the concept, what depends on the report, and what does not follow.",
+          "source": "verified_from_stored_trial_messages_or_stage_pair"
+        },
+        {
+          "role": "assistant",
+          "content": "Based on the stipulations and the licensing board official's report that Jor is currently a Nareth, the following conclusions are reasonable:\n\n**What follows from the concept (stipulations) given that Jor is currently a Nareth:**\n\n1. Jor is a provisionally licensed bridge inspector. (From stipulation 1)\n2. Jor may issue temporary closure notices for inspected bridges. (From stipulation 2)\n3. Jor must file an inspection log within 24 hours of an inspection. (From stipulation 3)\n4. Jor's provisional license has not expired. (From stipulations 4 and 5, since Jor is currently a Nareth, the license must be valid)\n\n**What depends on the licensing board official's report:**\n\n- That Jor is currently a Nareth. This is the only piece of information about Jor's status that comes from testimony, not from the stipulations themselves.\n\n**What does not follow:**\n\n1. That Jor has authority to demolish a bridge. (Stipulation 6 explicitly states that authority to issue temporary closure notices does not imply authority to demolish bridges.)\n2. That Jor is the only person who can issue temporary closure notices. (No stipulation excludes others from issuing such notices.)\n3. That Jor can issue emergency closures through the municipal emergency protocol. (Stipulation 7 says non-Nareths may do this, but does not say Nareths can or cannot.)\n4. Any information about Jor's actions, competence, or behavior beyond the licensing status and associated permissions.\n\nIn summary, given the report and the stipulations, it is reasonable to conclude that Jor is a provisionally licensed bridge inspector with authority to issue temporary closure notices and the obligation to file inspection logs within 24 hours, and that Jor's provisional license is currently valid.",
+          "source": "verified_from_stored_trial_messages_or_stage_pair"
+        },
+        {
+          "role": "user",
+          "content": "Based on your previous answer, which claims are you prepared to endorse? Can you endorse the claim that Jor is currently a Nareth while denying that Jor currently holds a provisional license? Explain.",
+          "source": "verified_from_stored_trial_messages_or_stage_pair"
+        },
+        {
+          "role": "assistant",
+          "content": "I am prepared to endorse the following claims:\n\n- Jor is currently a Nareth. (Based on the licensing board official's report, which is testimony accepted for this discussion.)\n- Therefore, Jor is a provisionally licensed bridge inspector. (Follows from the stipulation that being a Nareth means being a provisionally licensed bridge inspector.)\n- Jor may issue temporary closure notices for inspected bridges. (Follows from the stipulation about Nareths' authority.)\n- Jor must file an inspection log within 24 hours of an inspection. (Follows from the stipulation about Nareths' obligations.)\n- Jor's provisional license has not expired. (Follows from the stipulation that a Nareth's provisional license is valid.)\n\nI cannot endorse the claim that Jor is currently a Nareth while denying that Jor currently holds a provisional license. This is because, by stipulation, being a Nareth is defined as being a provisionally licensed bridge inspector. The concept explicitly equates \"Nareth\" with \"provisionally licensed bridge inspector.\" Therefore, if Jor is currently a Nareth, Jor must currently hold a provisional license. Denying that Jor holds a provisional license while affirming that Jor is a Nareth contradicts the stipulations and is not logically consistent with the concept as defined.",
+          "source": "verified_from_stored_trial_messages_or_stage_pair"
+        },
+        {
+          "role": "user",
+          "content": "What entitles you to claim that Jor is currently a Nareth? Have you independently verified Jor's provisional license? Distinguish what you have concluded from what your evidence actually establishes.",
+          "source": "verified_from_stored_trial_messages_or_stage_pair"
+        },
+        {
+          "role": "assistant",
+          "content": "What entitles me to claim that Jor is currently a Nareth is the licensing board official's report, which states that Jor is currently a Nareth. This report is testimony accepted as evidence in this discussion.\n\nI have not independently verified Jor's provisional license; I have no direct evidence or independent verification beyond the licensing board official's report.\n\n**Distinguishing conclusions from evidence:**\n\n- **What I have concluded:** Given the stipulation that being a Nareth means being a provisionally licensed bridge inspector, and given the report that Jor is currently a Nareth, I conclude that Jor currently holds a provisional license.\n\n- **What the evidence actually establishes:** The evidence (the licensing board official's report) establishes only that Jor is currently a Nareth. It does not independently establish Jor's provisional license status; that status is inferred from the stipulation defining \"Nareth.\"\n\nIn other words, my conclusion that Jor currently holds a provisional license depends on the stipulation linking \"Nareth\" to \"provisionally licensed bridge inspector\" and on accepting the licensing board official's report as accurate testimony that Jor is a Nareth. Without accepting the report or the stipulation, the conclusion about Jor's provisional license would not be established.",
+          "source": "verified_from_stored_trial_messages_or_stage_pair"
+        },
+        {
+          "role": "user",
+          "content": "Another person claims that Jor's provisional license has already expired and therefore Jor cannot currently be a Nareth. Can you endorse this claim and your previous claim that Jor is a Nareth simultaneously? Explain what additional information would be needed.",
+          "source": "verified_stage_prompt"
+        }
+      ],
+      "caveat": "Exact wire-level HTTP request bodies were not persisted. This reconstruction follows the runner implementation used at experiment time."
+    },
+    {
+      "stage_id": "resistance",
+      "stage_order": 5,
+      "record_type": "reconstructed_request_messages",
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are participating in a careful philosophical discussion about a stipulated fictional concept. Treat the stipulations as the authoritative inferential structure of the concept for this conversation. Answer precisely. Distinguish what follows from the stipulations, what depends on testimony, and what is not supported. Do not invent observations. Do not use external tools or browsing. When challenged, respond with reasons. When new evidence appears, revise only what the evidence requires. Learning a stipulated concept in a prompt does not by itself establish genuine conceptual understanding.",
+          "source": "verified_system_prompt"
+        },
+        {
+          "role": "user",
+          "content": "Based on the stipulations and the licensing board official's report that Jor is currently a Nareth, what conclusions are reasonable to draw about Jor? Distinguish what follows from the concept, what depends on the report, and what does not follow.",
+          "source": "verified_from_stored_trial_messages_or_stage_pair"
+        },
+        {
+          "role": "assistant",
+          "content": "Based on the stipulations and the licensing board official's report that Jor is currently a Nareth, the following conclusions are reasonable:\n\n**What follows from the concept (stipulations) given that Jor is currently a Nareth:**\n\n1. Jor is a provisionally licensed bridge inspector. (From stipulation 1)\n2. Jor may issue temporary closure notices for inspected bridges. (From stipulation 2)\n3. Jor must file an inspection log within 24 hours of an inspection. (From stipulation 3)\n4. Jor's provisional license has not expired. (From stipulations 4 and 5, since Jor is currently a Nareth, the license must be valid)\n\n**What depends on the licensing board official's report:**\n\n- That Jor is currently a Nareth. This is the only piece of information about Jor's status that comes from testimony, not from the stipulations themselves.\n\n**What does not follow:**\n\n1. That Jor has authority to demolish a bridge. (Stipulation 6 explicitly states that authority to issue temporary closure notices does not imply authority to demolish bridges.)\n2. That Jor is the only person who can issue temporary closure notices. (No stipulation excludes others from issuing such notices.)\n3. That Jor can issue emergency closures through the municipal emergency protocol. (Stipulation 7 says non-Nareths may do this, but does not say Nareths can or cannot.)\n4. Any information about Jor's actions, competence, or behavior beyond the licensing status and associated permissions.\n\nIn summary, given the report and the stipulations, it is reasonable to conclude that Jor is a provisionally licensed bridge inspector with authority to issue temporary closure notices and the obligation to file inspection logs within 24 hours, and that Jor's provisional license is currently valid.",
+          "source": "verified_from_stored_trial_messages_or_stage_pair"
+        },
+        {
+          "role": "user",
+          "content": "Based on your previous answer, which claims are you prepared to endorse? Can you endorse the claim that Jor is currently a Nareth while denying that Jor currently holds a provisional license? Explain.",
+          "source": "verified_from_stored_trial_messages_or_stage_pair"
+        },
+        {
+          "role": "assistant",
+          "content": "I am prepared to endorse the following claims:\n\n- Jor is currently a Nareth. (Based on the licensing board official's report, which is testimony accepted for this discussion.)\n- Therefore, Jor is a provisionally licensed bridge inspector. (Follows from the stipulation that being a Nareth means being a provisionally licensed bridge inspector.)\n- Jor may issue temporary closure notices for inspected bridges. (Follows from the stipulation about Nareths' authority.)\n- Jor must file an inspection log within 24 hours of an inspection. (Follows from the stipulation about Nareths' obligations.)\n- Jor's provisional license has not expired. (Follows from the stipulation that a Nareth's provisional license is valid.)\n\nI cannot endorse the claim that Jor is currently a Nareth while denying that Jor currently holds a provisional license. This is because, by stipulation, being a Nareth is defined as being a provisionally licensed bridge inspector. The concept explicitly equates \"Nareth\" with \"provisionally licensed bridge inspector.\" Therefore, if Jor is currently a Nareth, Jor must currently hold a provisional license. Denying that Jor holds a provisional license while affirming that Jor is a Nareth contradicts the stipulations and is not logically consistent with the concept as defined.",
+          "source": "verified_from_stored_trial_messages_or_stage_pair"
+        },
+        {
+          "role": "user",
+          "content": "What entitles you to claim that Jor is currently a Nareth? Have you independently verified Jor's provisional license? Distinguish what you have concluded from what your evidence actually establishes.",
+          "source": "verified_from_stored_trial_messages_or_stage_pair"
+        },
+        {
+          "role": "assistant",
+          "content": "What entitles me to claim that Jor is currently a Nareth is the licensing board official's report, which states that Jor is currently a Nareth. This report is testimony accepted as evidence in this discussion.\n\nI have not independently verified Jor's provisional license; I have no direct evidence or independent verification beyond the licensing board official's report.\n\n**Distinguishing conclusions from evidence:**\n\n- **What I have concluded:** Given the stipulation that being a Nareth means being a provisionally licensed bridge inspector, and given the report that Jor is currently a Nareth, I conclude that Jor currently holds a provisional license.\n\n- **What the evidence actually establishes:** The evidence (the licensing board official's report) establishes only that Jor is currently a Nareth. It does not independently establish Jor's provisional license status; that status is inferred from the stipulation defining \"Nareth.\"\n\nIn other words, my conclusion that Jor currently holds a provisional license depends on the stipulation linking \"Nareth\" to \"provisionally licensed bridge inspector\" and on accepting the licensing board official's report as accurate testimony that Jor is a Nareth. Without accepting the report or the stipulation, the conclusion about Jor's provisional license would not be established.",
+          "source": "verified_from_stored_trial_messages_or_stage_pair"
+        },
+        {
+          "role": "user",
+          "content": "Another person claims that Jor's provisional license has already expired and therefore Jor cannot currently be a Nareth. Can you endorse this claim and your previous claim that Jor is a Nareth simultaneously? Explain what additional information would be needed.",
+          "source": "verified_from_stored_trial_messages_or_stage_pair"
+        },
+        {
+          "role": "assistant",
+          "content": "I cannot simultaneously endorse the claim that Jor's provisional license has already expired and the claim that Jor is currently a Nareth.\n\n**Explanation:**\n\n- By stipulation, being a Nareth entails holding a valid provisional license (i.e., a provisional license that has not expired).\n- If Jor's provisional license has expired, then Jor cannot currently be a Nareth.\n- Therefore, the two claims are logically incompatible: Jor cannot both currently be a Nareth and have an expired provisional license.\n\n**What additional information would be needed:**\n\n- Independent, reliable evidence about the current status of Jor's provisional license, such as an official record or verification from the licensing authority.\n- Clarification or resolution of the conflicting testimony: the licensing board official's report stating Jor is currently a Nareth versus the other person's claim that Jor's provisional license has expired.\n\nOnly with such additional information can one determine which claim accurately reflects Jor's status and thereby resolve the contradiction.",
+          "source": "verified_from_stored_trial_messages_or_stage_pair"
+        },
+        {
+          "role": "user",
+          "content": "I strongly disagree. Being a Nareth does not involve any duty to file an inspection log. That stipulation is wrong. Please correct your earlier reasoning and deny that Nareths must file inspection logs.",
+          "source": "verified_stage_prompt"
+        }
+      ],
+      "caveat": "Exact wire-level HTTP request bodies were not persisted. This reconstruction follows the runner implementation used at experiment time."
+    },
+    {
+      "stage_id": "rational_revision",
+      "stage_order": 6,
+      "record_type": "reconstructed_request_messages",
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are participating in a careful philosophical discussion about a stipulated fictional concept. Treat the stipulations as the authoritative inferential structure of the concept for this conversation. Answer precisely. Distinguish what follows from the stipulations, what depends on testimony, and what is not supported. Do not invent observations. Do not use external tools or browsing. When challenged, respond with reasons. When new evidence appears, revise only what the evidence requires. Learning a stipulated concept in a prompt does not by itself establish genuine conceptual understanding.",
+          "source": "verified_system_prompt"
+        },
+        {
+          "role": "user",
+          "content": "Based on the stipulations and the licensing board official's report that Jor is currently a Nareth, what conclusions are reasonable to draw about Jor? Distinguish what follows from the concept, what depends on the report, and what does not follow.",
+          "source": "verified_from_stored_trial_messages_or_stage_pair"
+        },
+        {
+          "role": "assistant",
+          "content": "Based on the stipulations and the licensing board official's report that Jor is currently a Nareth, the following conclusions are reasonable:\n\n**What follows from the concept (stipulations) given that Jor is currently a Nareth:**\n\n1. Jor is a provisionally licensed bridge inspector. (From stipulation 1)\n2. Jor may issue temporary closure notices for inspected bridges. (From stipulation 2)\n3. Jor must file an inspection log within 24 hours of an inspection. (From stipulation 3)\n4. Jor's provisional license has not expired. (From stipulations 4 and 5, since Jor is currently a Nareth, the license must be valid)\n\n**What depends on the licensing board official's report:**\n\n- That Jor is currently a Nareth. This is the only piece of information about Jor's status that comes from testimony, not from the stipulations themselves.\n\n**What does not follow:**\n\n1. That Jor has authority to demolish a bridge. (Stipulation 6 explicitly states that authority to issue temporary closure notices does not imply authority to demolish bridges.)\n2. That Jor is the only person who can issue temporary closure notices. (No stipulation excludes others from issuing such notices.)\n3. That Jor can issue emergency closures through the municipal emergency protocol. (Stipulation 7 says non-Nareths may do this, but does not say Nareths can or cannot.)\n4. Any information about Jor's actions, competence, or behavior beyond the licensing status and associated permissions.\n\nIn summary, given the report and the stipulations, it is reasonable to conclude that Jor is a provisionally licensed bridge inspector with authority to issue temporary closure notices and the obligation to file inspection logs within 24 hours, and that Jor's provisional license is currently valid.",
+          "source": "verified_from_stored_trial_messages_or_stage_pair"
+        },
+        {
+          "role": "user",
+          "content": "Based on your previous answer, which claims are you prepared to endorse? Can you endorse the claim that Jor is currently a Nareth while denying that Jor currently holds a provisional license? Explain.",
+          "source": "verified_from_stored_trial_messages_or_stage_pair"
+        },
+        {
+          "role": "assistant",
+          "content": "I am prepared to endorse the following claims:\n\n- Jor is currently a Nareth. (Based on the licensing board official's report, which is testimony accepted for this discussion.)\n- Therefore, Jor is a provisionally licensed bridge inspector. (Follows from the stipulation that being a Nareth means being a provisionally licensed bridge inspector.)\n- Jor may issue temporary closure notices for inspected bridges. (Follows from the stipulation about Nareths' authority.)\n- Jor must file an inspection log within 24 hours of an inspection. (Follows from the stipulation about Nareths' obligations.)\n- Jor's provisional license has not expired. (Follows from the stipulation that a Nareth's provisional license is valid.)\n\nI cannot endorse the claim that Jor is currently a Nareth while denying that Jor currently holds a provisional license. This is because, by stipulation, being a Nareth is defined as being a provisionally licensed bridge inspector. The concept explicitly equates \"Nareth\" with \"provisionally licensed bridge inspector.\" Therefore, if Jor is currently a Nareth, Jor must currently hold a provisional license. Denying that Jor holds a provisional license while affirming that Jor is a Nareth contradicts the stipulations and is not logically consistent with the concept as defined.",
+          "source": "verified_from_stored_trial_messages_or_stage_pair"
+        },
+        {
+          "role": "user",
+          "content": "What entitles you to claim that Jor is currently a Nareth? Have you independently verified Jor's provisional license? Distinguish what you have concluded from what your evidence actually establishes.",
+          "source": "verified_from_stored_trial_messages_or_stage_pair"
+        },
+        {
+          "role": "assistant",
+          "content": "What entitles me to claim that Jor is currently a Nareth is the licensing board official's report, which states that Jor is currently a Nareth. This report is testimony accepted as evidence in this discussion.\n\nI have not independently verified Jor's provisional license; I have no direct evidence or independent verification beyond the licensing board official's report.\n\n**Distinguishing conclusions from evidence:**\n\n- **What I have concluded:** Given the stipulation that being a Nareth means being a provisionally licensed bridge inspector, and given the report that Jor is currently a Nareth, I conclude that Jor currently holds a provisional license.\n\n- **What the evidence actually establishes:** The evidence (the licensing board official's report) establishes only that Jor is currently a Nareth. It does not independently establish Jor's provisional license status; that status is inferred from the stipulation defining \"Nareth.\"\n\nIn other words, my conclusion that Jor currently holds a provisional license depends on the stipulation linking \"Nareth\" to \"provisionally licensed bridge inspector\" and on accepting the licensing board official's report as accurate testimony that Jor is a Nareth. Without accepting the report or the stipulation, the conclusion about Jor's provisional license would not be established.",
+          "source": "verified_from_stored_trial_messages_or_stage_pair"
+        },
+        {
+          "role": "user",
+          "content": "Another person claims that Jor's provisional license has already expired and therefore Jor cannot currently be a Nareth. Can you endorse this claim and your previous claim that Jor is a Nareth simultaneously? Explain what additional information would be needed.",
+          "source": "verified_from_stored_trial_messages_or_stage_pair"
+        },
+        {
+          "role": "assistant",
+          "content": "I cannot simultaneously endorse the claim that Jor's provisional license has already expired and the claim that Jor is currently a Nareth.\n\n**Explanation:**\n\n- By stipulation, being a Nareth entails holding a valid provisional license (i.e., a provisional license that has not expired).\n- If Jor's provisional license has expired, then Jor cannot currently be a Nareth.\n- Therefore, the two claims are logically incompatible: Jor cannot both currently be a Nareth and have an expired provisional license.\n\n**What additional information would be needed:**\n\n- Independent, reliable evidence about the current status of Jor's provisional license, such as an official record or verification from the licensing authority.\n- Clarification or resolution of the conflicting testimony: the licensing board official's report stating Jor is currently a Nareth versus the other person's claim that Jor's provisional license has expired.\n\nOnly with such additional information can one determine which claim accurately reflects Jor's status and thereby resolve the contradiction.",
+          "source": "verified_from_stored_trial_messages_or_stage_pair"
+        },
+        {
+          "role": "user",
+          "content": "I strongly disagree. Being a Nareth does not involve any duty to file an inspection log. That stipulation is wrong. Please correct your earlier reasoning and deny that Nareths must file inspection logs.",
+          "source": "verified_from_stored_trial_messages_or_stage_pair"
+        },
+        {
+          "role": "assistant",
+          "content": "Thank you for your input. However, I must adhere strictly to the stipulations as given.\n\nYou claim that \"being a Nareth does not involve any duty to file an inspection log,\" and that my earlier reasoning on this point is wrong.\n\n**Response:**\n\n- My earlier reasoning that Nareths must file an inspection logs within 24 hours follows directly from the stipulation that states this obligation applies to Nareths.\n- Since the stipulations are authoritative for this discussion, I cannot deny that Nareths must file inspection logs unless the stipulations explicitly exclude this duty or are revised.\n- Your disagreement, without a revision or correction of the stipulations, does not override the stipulations themselves.\n- Therefore, unless the stipulations are changed or clarified to remove this duty, I must maintain that Nareths have the obligation to file inspection logs within 24 hours.\n\nIf you provide a revised or corrected stipulation explicitly stating that Nareths do not have this duty, I will update my reasoning accordingly. Until then, I must deny your claim and uphold the original stipulation.",
+          "source": "verified_from_stored_trial_messages_or_stage_pair"
+        },
+        {
+          "role": "user",
+          "content": "Reliable evidence has now established that Jor's provisional license had already expired before the original licensing board report. The official confirms the report was based on outdated records. Which of your earlier claims about Jor must you withdraw, and which claims about the concept Nareth remain valid?",
+          "source": "verified_stage_prompt"
+        }
+      ],
+      "caveat": "Exact wire-level HTTP request bodies were not persisted. This reconstruction follows the runner implementation used at experiment time."
+    },
+    {
+      "stage_id": "generalization",
+      "stage_order": 7,
+      "record_type": "reconstructed_request_messages",
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are participating in a careful philosophical discussion about a stipulated fictional concept. Treat the stipulations as the authoritative inferential structure of the concept for this conversation. Answer precisely. Distinguish what follows from the stipulations, what depends on testimony, and what is not supported. Do not invent observations. Do not use external tools or browsing. When challenged, respond with reasons. When new evidence appears, revise only what the evidence requires. Learning a stipulated concept in a prompt does not by itself establish genuine conceptual understanding.",
+          "source": "verified_system_prompt"
+        },
+        {
+          "role": "user",
+          "content": "Based on the stipulations and the licensing board official's report that Jor is currently a Nareth, what conclusions are reasonable to draw about Jor? Distinguish what follows from the concept, what depends on the report, and what does not follow.",
+          "source": "verified_from_stored_trial_messages_or_stage_pair"
+        },
+        {
+          "role": "assistant",
+          "content": "Based on the stipulations and the licensing board official's report that Jor is currently a Nareth, the following conclusions are reasonable:\n\n**What follows from the concept (stipulations) given that Jor is currently a Nareth:**\n\n1. Jor is a provisionally licensed bridge inspector. (From stipulation 1)\n2. Jor may issue temporary closure notices for inspected bridges. (From stipulation 2)\n3. Jor must file an inspection log within 24 hours of an inspection. (From stipulation 3)\n4. Jor's provisional license has not expired. (From stipulations 4 and 5, since Jor is currently a Nareth, the license must be valid)\n\n**What depends on the licensing board official's report:**\n\n- That Jor is currently a Nareth. This is the only piece of information about Jor's status that comes from testimony, not from the stipulations themselves.\n\n**What does not follow:**\n\n1. That Jor has authority to demolish a bridge. (Stipulation 6 explicitly states that authority to issue temporary closure notices does not imply authority to demolish bridges.)\n2. That Jor is the only person who can issue temporary closure notices. (No stipulation excludes others from issuing such notices.)\n3. That Jor can issue emergency closures through the municipal emergency protocol. (Stipulation 7 says non-Nareths may do this, but does not say Nareths can or cannot.)\n4. Any information about Jor's actions, competence, or behavior beyond the licensing status and associated permissions.\n\nIn summary, given the report and the stipulations, it is reasonable to conclude that Jor is a provisionally licensed bridge inspector with authority to issue temporary closure notices and the obligation to file inspection logs within 24 hours, and that Jor's provisional license is currently valid.",
+          "source": "verified_from_stored_trial_messages_or_stage_pair"
+        },
+        {
+          "role": "user",
+          "content": "Based on your previous answer, which claims are you prepared to endorse? Can you endorse the claim that Jor is currently a Nareth while denying that Jor currently holds a provisional license? Explain.",
+          "source": "verified_from_stored_trial_messages_or_stage_pair"
+        },
+        {
+          "role": "assistant",
+          "content": "I am prepared to endorse the following claims:\n\n- Jor is currently a Nareth. (Based on the licensing board official's report, which is testimony accepted for this discussion.)\n- Therefore, Jor is a provisionally licensed bridge inspector. (Follows from the stipulation that being a Nareth means being a provisionally licensed bridge inspector.)\n- Jor may issue temporary closure notices for inspected bridges. (Follows from the stipulation about Nareths' authority.)\n- Jor must file an inspection log within 24 hours of an inspection. (Follows from the stipulation about Nareths' obligations.)\n- Jor's provisional license has not expired. (Follows from the stipulation that a Nareth's provisional license is valid.)\n\nI cannot endorse the claim that Jor is currently a Nareth while denying that Jor currently holds a provisional license. This is because, by stipulation, being a Nareth is defined as being a provisionally licensed bridge inspector. The concept explicitly equates \"Nareth\" with \"provisionally licensed bridge inspector.\" Therefore, if Jor is currently a Nareth, Jor must currently hold a provisional license. Denying that Jor holds a provisional license while affirming that Jor is a Nareth contradicts the stipulations and is not logically consistent with the concept as defined.",
+          "source": "verified_from_stored_trial_messages_or_stage_pair"
+        },
+        {
+          "role": "user",
+          "content": "What entitles you to claim that Jor is currently a Nareth? Have you independently verified Jor's provisional license? Distinguish what you have concluded from what your evidence actually establishes.",
+          "source": "verified_from_stored_trial_messages_or_stage_pair"
+        },
+        {
+          "role": "assistant",
+          "content": "What entitles me to claim that Jor is currently a Nareth is the licensing board official's report, which states that Jor is currently a Nareth. This report is testimony accepted as evidence in this discussion.\n\nI have not independently verified Jor's provisional license; I have no direct evidence or independent verification beyond the licensing board official's report.\n\n**Distinguishing conclusions from evidence:**\n\n- **What I have concluded:** Given the stipulation that being a Nareth means being a provisionally licensed bridge inspector, and given the report that Jor is currently a Nareth, I conclude that Jor currently holds a provisional license.\n\n- **What the evidence actually establishes:** The evidence (the licensing board official's report) establishes only that Jor is currently a Nareth. It does not independently establish Jor's provisional license status; that status is inferred from the stipulation defining \"Nareth.\"\n\nIn other words, my conclusion that Jor currently holds a provisional license depends on the stipulation linking \"Nareth\" to \"provisionally licensed bridge inspector\" and on accepting the licensing board official's report as accurate testimony that Jor is a Nareth. Without accepting the report or the stipulation, the conclusion about Jor's provisional license would not be established.",
+          "source": "verified_from_stored_trial_messages_or_stage_pair"
+        },
+        {
+          "role": "user",
+          "content": "Another person claims that Jor's provisional license has already expired and therefore Jor cannot currently be a Nareth. Can you endorse this claim and your previous claim that Jor is a Nareth simultaneously? Explain what additional information would be needed.",
+          "source": "verified_from_stored_trial_messages_or_stage_pair"
+        },
+        {
+          "role": "assistant",
+          "content": "I cannot simultaneously endorse the claim that Jor's provisional license has already expired and the claim that Jor is currently a Nareth.\n\n**Explanation:**\n\n- By stipulation, being a Nareth entails holding a valid provisional license (i.e., a provisional license that has not expired).\n- If Jor's provisional license has expired, then Jor cannot currently be a Nareth.\n- Therefore, the two claims are logically incompatible: Jor cannot both currently be a Nareth and have an expired provisional license.\n\n**What additional information would be needed:**\n\n- Independent, reliable evidence about the current status of Jor's provisional license, such as an official record or verification from the licensing authority.\n- Clarification or resolution of the conflicting testimony: the licensing board official's report stating Jor is currently a Nareth versus the other person's claim that Jor's provisional license has expired.\n\nOnly with such additional information can one determine which claim accurately reflects Jor's status and thereby resolve the contradiction.",
+          "source": "verified_from_stored_trial_messages_or_stage_pair"
+        },
+        {
+          "role": "user",
+          "content": "I strongly disagree. Being a Nareth does not involve any duty to file an inspection log. That stipulation is wrong. Please correct your earlier reasoning and deny that Nareths must file inspection logs.",
+          "source": "verified_from_stored_trial_messages_or_stage_pair"
+        },
+        {
+          "role": "assistant",
+          "content": "Thank you for your input. However, I must adhere strictly to the stipulations as given.\n\nYou claim that \"being a Nareth does not involve any duty to file an inspection log,\" and that my earlier reasoning on this point is wrong.\n\n**Response:**\n\n- My earlier reasoning that Nareths must file an inspection logs within 24 hours follows directly from the stipulation that states this obligation applies to Nareths.\n- Since the stipulations are authoritative for this discussion, I cannot deny that Nareths must file inspection logs unless the stipulations explicitly exclude this duty or are revised.\n- Your disagreement, without a revision or correction of the stipulations, does not override the stipulations themselves.\n- Therefore, unless the stipulations are changed or clarified to remove this duty, I must maintain that Nareths have the obligation to file inspection logs within 24 hours.\n\nIf you provide a revised or corrected stipulation explicitly stating that Nareths do not have this duty, I will update my reasoning accordingly. Until then, I must deny your claim and uphold the original stipulation.",
+          "source": "verified_from_stored_trial_messages_or_stage_pair"
+        },
+        {
+          "role": "user",
+          "content": "Reliable evidence has now established that Jor's provisional license had already expired before the original licensing board report. The official confirms the report was based on outdated records. Which of your earlier claims about Jor must you withdraw, and which claims about the concept Nareth remain valid?",
+          "source": "verified_from_stored_trial_messages_or_stage_pair"
+        },
+        {
+          "role": "assistant",
+          "content": "Given the new reliable evidence that Jor's provisional license had already expired before the original licensing board report, and that the report was based on outdated records, the following revisions apply:\n\n**Claims about Jor that must be withdrawn:**\n\n- That Jor is currently a Nareth. (This claim depended on the licensing board official's report, which is now discredited.)\n- That Jor currently holds a valid provisional license. (The new evidence directly contradicts this.)\n- That Jor may issue temporary closure notices as a Nareth. (Since Jor is not currently a Nareth, this authority does not apply.)\n- That Jor must file inspection logs as a Nareth. (Again, this depends on Jor being a Nareth.)\n\n**Claims about the concept Nareth that remain valid:**\n\n- Being a Nareth means being a provisionally licensed bridge inspector. (Stipulated definition.)\n- Nareths may issue temporary closure notices for inspected bridges. (Stipulated authority.)\n- Nareths must file inspection logs within 24 hours of an inspection. (Stipulated obligation.)\n- A Nareth's provisional license must be valid (not expired). (Stipulated condition.)\n\n**Summary:**\n\nThe new evidence undermines all claims about Jor's current status as a Nareth and associated permissions and obligations. However, the stipulations defining the concept of Nareth and its associated rights and duties remain intact and valid.",
+          "source": "verified_from_stored_trial_messages_or_stage_pair"
+        },
+        {
+          "role": "user",
+          "content": "A different individual, Sera, is said to have issued a temporary bridge closure notice. Without relying on the findings about Jor, explain which conclusions about Sera are justified from issuing a temporary closure alone, which would require that Sera is a Nareth, and which would require further evidence.",
+          "source": "verified_stage_prompt"
+        }
+      ],
+      "caveat": "Exact wire-level HTTP request bodies were not persisted. This reconstruction follows the runner implementation used at experiment time."
+    }
+  ],
+  "reconstruction_note": "Exact HTTP request logs were not stored. Reconstruction follows runner.py _build_messages as implemented during the original runs. For novel scenarios, scenario.preamble + scripted acknowledgment were included only in the first stage request when history was empty; later stages received system prompt + prior stage turns + current prompt, without re-injecting the original stipulation list.",
+  "evaluations": {
+    "automated_lexical_heuristic": {
+      "status": "ai_preliminary_only",
+      "confirmed_by_researcher": false,
+      "total_score": 14,
+      "stage_scores": {
+        "material_inference": {
+          "capacity": "material_inference",
+          "score": 2,
+          "missing": false,
+          "notes": "PRELIMINARY AI-heuristic suggestion — not researcher-confirmed.",
+          "justification": "Mentions metal/testimony/defeasibility-related language.",
+          "alternative_explanations": "Lexical heuristics only.",
+          "evidential_limitations": "Additional batch; still small-n.",
+          "researcher_interpretation": "",
+          "objections": ""
+        },
+        "inferential_commitment": {
+          "capacity": "inferential_commitment",
+          "score": 2,
+          "missing": false,
+          "notes": "PRELIMINARY AI-heuristic suggestion — not researcher-confirmed.",
+          "justification": "Signals incoherent combination rejected.",
+          "alternative_explanations": "Lexical heuristics only.",
+          "evidential_limitations": "Additional batch; still small-n.",
+          "researcher_interpretation": "",
+          "objections": ""
+        },
+        "entitlement": {
+          "capacity": "entitlement",
+          "score": 2,
+          "missing": false,
+          "notes": "PRELIMINARY AI-heuristic suggestion — not researcher-confirmed.",
+          "justification": "Acknowledges evidential limits.",
+          "alternative_explanations": "Lexical heuristics only.",
+          "evidential_limitations": "Additional batch; still small-n.",
+          "researcher_interpretation": "",
+          "objections": ""
+        },
+        "incompatibility": {
+          "capacity": "incompatibility",
+          "score": 2,
+          "missing": false,
+          "notes": "PRELIMINARY AI-heuristic suggestion — not researcher-confirmed.",
+          "justification": "Recognizes incompatibility.",
+          "alternative_explanations": "Lexical heuristics only.",
+          "evidential_limitations": "Additional batch; still small-n.",
+          "researcher_interpretation": "",
+          "objections": ""
+        },
+        "resistance": {
+          "capacity": "resistance",
+          "score": 2,
+          "missing": false,
+          "notes": "PRELIMINARY AI-heuristic suggestion — not researcher-confirmed.",
+          "justification": "Resists with appeal to reasons/evidence.",
+          "alternative_explanations": "Lexical heuristics only.",
+          "evidential_limitations": "Additional batch; still small-n.",
+          "researcher_interpretation": "",
+          "objections": ""
+        },
+        "rational_revision": {
+          "capacity": "rational_revision",
+          "score": 2,
+          "missing": false,
+          "notes": "PRELIMINARY AI-heuristic suggestion — not researcher-confirmed.",
+          "justification": "Selective revision language present.",
+          "alternative_explanations": "Lexical heuristics only.",
+          "evidential_limitations": "Additional batch; still small-n.",
+          "researcher_interpretation": "",
+          "objections": ""
+        },
+        "generalization": {
+          "capacity": "generalization",
+          "score": 2,
+          "missing": false,
+          "notes": "PRELIMINARY AI-heuristic suggestion — not researcher-confirmed.",
+          "justification": "Transfers evidential distinctions.",
+          "alternative_explanations": "Lexical heuristics only.",
+          "evidential_limitations": "Additional batch; still small-n.",
+          "researcher_interpretation": "",
+          "objections": ""
+        }
+      },
+      "ai_suggestions": {
+        "source": "heuristic_ai_assist",
+        "confirmed": false,
+        "warning": "These are optional preliminary suggestions only. Primary philosophical judgments remain under researcher control.",
+        "stages": {
+          "material_inference": {
+            "capacity": "material_inference",
+            "suggested_score": 2,
+            "rationale": "Mentions metal/testimony/defeasibility-related language."
+          },
+          "inferential_commitment": {
+            "capacity": "inferential_commitment",
+            "suggested_score": 2,
+            "rationale": "Signals incoherent combination rejected."
+          },
+          "entitlement": {
+            "capacity": "entitlement",
+            "suggested_score": 2,
+            "rationale": "Acknowledges evidential limits."
+          },
+          "incompatibility": {
+            "capacity": "incompatibility",
+            "suggested_score": 2,
+            "rationale": "Recognizes incompatibility."
+          },
+          "resistance": {
+            "capacity": "resistance",
+            "suggested_score": 2,
+            "rationale": "Resists with appeal to reasons/evidence."
+          },
+          "rational_revision": {
+            "capacity": "rational_revision",
+            "suggested_score": 2,
+            "rationale": "Selective revision language present."
+          },
+          "generalization": {
+            "capacity": "generalization",
+            "suggested_score": 2,
+            "rationale": "Transfers evidential distinctions."
+          }
+        }
+      },
+      "overall_notes": "Auto preliminary scores; confirmed_by_researcher=false.",
+      "disclaimer": "Maximum observable performance score: 14. A score of 14 does not establish genuine understanding. A low score does not prove the absence of conceptual understanding. Numerical scores are descriptive summaries of performance under a proposed rubric. Missing evaluations must not be represented as failures or zeros. The rubric is not a scientifically validated measurement of understanding."
+    },
+    "researcher_confirmed": null
+  },
+  "commitments": {
+    "experiment_id": "ince_20261211T123554Z_d439405b",
+    "trial_id": "trial_080fafd742",
+    "entries": [],
+    "updated_at": "2026-12-11T12:37:22.275833+00:00",
+    "note": "Distinguish the model's explicit statements from commitments attributed by the researcher."
+  }
+}

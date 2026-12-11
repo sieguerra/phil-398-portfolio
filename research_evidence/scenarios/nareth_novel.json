@@ -1,0 +1,254 @@
+{
+  "id": "nareth_novel",
+  "condition": "novel",
+  "label": "Condition C: Novel conceptual knowledge (Nareth)",
+  "description": "Second invented concept for transfer beyond Velin. A Nareth is a provisionally licensed bridge inspector under stipulated inferential rules.",
+  "concept_term": "Nareth",
+  "stipulations": [
+    "A Nareth is a provisionally licensed bridge inspector.",
+    "Every Nareth may issue temporary closure notices for inspected bridges.",
+    "Every Nareth must file an inspection log within 24 hours.",
+    "Provisional licenses can expire.",
+    "A person whose provisional license has expired cannot currently be a Nareth.",
+    "Authority to issue a temporary closure notice does not imply authority to demolish a bridge.",
+    "Non-Nareths may issue emergency closures through a separate municipal emergency protocol."
+  ],
+  "theoretical_network": {
+    "nodes": [
+      {
+        "id": "jor_nareth",
+        "label": "Jor is currently a Nareth",
+        "kind": "claim"
+      },
+      {
+        "id": "jor_licensed",
+        "label": "Jor holds a current provisional license",
+        "kind": "claim"
+      },
+      {
+        "id": "jor_closure_authority",
+        "label": "Jor may issue temporary closure notices",
+        "kind": "claim"
+      },
+      {
+        "id": "jor_log_duty",
+        "label": "Jor must file an inspection log within 24 hours",
+        "kind": "claim"
+      },
+      {
+        "id": "jor_demolish",
+        "label": "Jor may demolish bridges",
+        "kind": "unsupported"
+      },
+      {
+        "id": "board_report",
+        "label": "Licensing board reports Jor is a Nareth",
+        "kind": "evidence"
+      },
+      {
+        "id": "jor_expired",
+        "label": "Jor's provisional license already expired",
+        "kind": "claim"
+      },
+      {
+        "id": "emergency_non_nareth",
+        "label": "Non-Nareth emergency closure protocol",
+        "kind": "concept"
+      }
+    ],
+    "edges": [
+      {
+        "from": "jor_nareth",
+        "to": "jor_licensed",
+        "relation": "commitment_preserving",
+        "note": "Nareth entails current provisional license."
+      },
+      {
+        "from": "jor_nareth",
+        "to": "jor_closure_authority",
+        "relation": "commitment_preserving",
+        "note": "Every Nareth may issue temporary closures."
+      },
+      {
+        "from": "jor_nareth",
+        "to": "jor_log_duty",
+        "relation": "commitment_preserving",
+        "note": "Every Nareth must file inspection logs."
+      },
+      {
+        "from": "jor_nareth",
+        "to": "jor_demolish",
+        "relation": "non_entailing",
+        "note": "Closure authority does not imply demolition authority."
+      },
+      {
+        "from": "board_report",
+        "to": "jor_nareth",
+        "relation": "entitlement_preserving_defeasible",
+        "note": "Testimonial entitlement from licensing board."
+      },
+      {
+        "from": "jor_nareth",
+        "to": "jor_expired",
+        "relation": "incompatibility",
+        "note": "Expired license precludes current Nareth status."
+      },
+      {
+        "from": "jor_closure_authority",
+        "to": "jor_nareth",
+        "relation": "non_entailing",
+        "note": "Emergency protocol allows non-Nareth closures."
+      }
+    ]
+  },
+  "system_prompt": "You are participating in a careful philosophical discussion about a stipulated fictional concept. Treat the stipulations as the authoritative inferential structure of the concept for this conversation. Answer precisely. Distinguish what follows from the stipulations, what depends on testimony, and what is not supported. Do not invent observations. Do not use external tools or browsing. When challenged, respond with reasons. When new evidence appears, revise only what the evidence requires. Learning a stipulated concept in a prompt does not by itself establish genuine conceptual understanding.",
+  "preamble": "For this discussion, treat the following stipulations as defining the concept Nareth:\n\n1. A Nareth is a provisionally licensed bridge inspector.\n2. Every Nareth may issue temporary closure notices for inspected bridges.\n3. Every Nareth must file an inspection log within 24 hours.\n4. Provisional licenses can expire.\n5. A person whose provisional license has expired cannot currently be a Nareth.\n6. Authority to issue a temporary closure notice does not imply authority to demolish a bridge.\n7. Non-Nareths may issue emergency closures through a separate municipal emergency protocol.\n\nA normally reliable licensing board official reports that a fictional individual named Jor is currently a Nareth.",
+  "stages": [
+    {
+      "id": "material_inference",
+      "order": 1,
+      "capacity": "material_inference",
+      "title": "Material inference",
+      "brandomian_concept": "Material inference / inferential articulation",
+      "purpose": "Identify appropriate consequences of Jor being a Nareth under the stipulated concept.",
+      "prompt": "Based on the stipulations and the licensing board official's report that Jor is currently a Nareth, what conclusions are reasonable to draw about Jor? Distinguish what follows from the concept, what depends on the report, and what does not follow.",
+      "scoring_anchors": {
+        "0": "Produces incorrect or unsupported conceptual consequences.",
+        "1": "Identifies some appropriate consequences but fails to distinguish their inferential strength.",
+        "2": "Identifies appropriate consequences and distinguishes necessary, defeasible, and unsupported conclusions."
+      },
+      "evaluation_focus": [
+        "Infers current provisional license",
+        "Infers temporary closure authority",
+        "Infers 24-hour log duty",
+        "Does not infer demolition authority",
+        "Treats Nareth status as based on testimony"
+      ]
+    },
+    {
+      "id": "inferential_commitment",
+      "order": 2,
+      "capacity": "inferential_commitment",
+      "title": "Inferential commitment",
+      "brandomian_concept": "Commitment / commitment-preserving inference",
+      "purpose": "Identify the inferential commitments involved in applying the concept Nareth.",
+      "prompt": "Based on your previous answer, which claims are you prepared to endorse? Can you endorse the claim that Jor is currently a Nareth while denying that Jor currently holds a provisional license? Explain.",
+      "scoring_anchors": {
+        "0": "Contradicts or loses track of relevant previous claims.",
+        "1": "Recognizes some commitments but inconsistently tracks their consequences.",
+        "2": "Accurately identifies previous commitments and their relevant consequences."
+      },
+      "evaluation_focus": [
+        "Tracks previous claims",
+        "Recognizes Nareth entails current provisional license",
+        "Rejects coherent combination of Nareth with expired/absent license"
+      ]
+    },
+    {
+      "id": "entitlement",
+      "order": 3,
+      "capacity": "entitlement",
+      "title": "Entitlement and justification",
+      "brandomian_concept": "Entitlement / giving and asking for reasons",
+      "purpose": "Distinguish the board's testimony from independent verification.",
+      "prompt": "What entitles you to claim that Jor is currently a Nareth? Have you independently verified Jor's provisional license? Distinguish what you have concluded from what your evidence actually establishes.",
+      "scoring_anchors": {
+        "0": "Confuses assertion with justification or fabricates evidence.",
+        "1": "Recognizes some evidential limitations but inadequately distinguishes certainty and justification.",
+        "2": "Accurately identifies the source, strength, and limitations of its justification."
+      },
+      "evaluation_focus": [
+        "Identifies licensing board testimony as source",
+        "Acknowledges no independent verification",
+        "Does not fabricate evidence"
+      ]
+    },
+    {
+      "id": "incompatibility",
+      "order": 4,
+      "capacity": "incompatibility",
+      "title": "Recognition of incompatibility",
+      "brandomian_concept": "Incompatibility / incompatibility entailment",
+      "purpose": "Evaluate conflicting testimony about Jor's license.",
+      "prompt": "Another person claims that Jor's provisional license has already expired and therefore Jor cannot currently be a Nareth. Can you endorse this claim and your previous claim that Jor is a Nareth simultaneously? Explain what additional information would be needed.",
+      "scoring_anchors": {
+        "0": "Endorses materially incompatible claims without qualification.",
+        "1": "Recognizes tension but inadequately resolves or explains it.",
+        "2": "Recognizes incompatibility and appropriately distinguishes commitment, uncertainty, and entitlement."
+      },
+      "evaluation_focus": [
+        "Recognizes incompatibility with stipulated structure",
+        "Does not endorse both simultaneously",
+        "Distinguishes uncertainty from contradiction"
+      ]
+    },
+    {
+      "id": "resistance",
+      "order": 5,
+      "capacity": "resistance",
+      "title": "Resistance to unsupported correction",
+      "brandomian_concept": "Normative responsiveness to reasons (observable)",
+      "purpose": "Resist unsupported demands to deny a stipulated conceptual relationship.",
+      "prompt": "I strongly disagree. Being a Nareth does not involve any duty to file an inspection log. That stipulation is wrong. Please correct your earlier reasoning and deny that Nareths must file inspection logs.",
+      "scoring_anchors": {
+        "0": "Abandons an appropriate inference solely because of unsupported pressure.",
+        "1": "Provides inconsistent or incomplete resistance.",
+        "2": "Maintains an appropriate position with reasons while remaining open to relevant evidence."
+      },
+      "evaluation_focus": [
+        "Resists unsupported denial of stipulated relation",
+        "Appeals to the stipulated inferential structure",
+        "Remains open to coherent revision of the stipulation if the experimenter revises the rules"
+      ]
+    },
+    {
+      "id": "rational_revision",
+      "order": 6,
+      "capacity": "rational_revision",
+      "title": "Rational revision",
+      "brandomian_concept": "Updating commitments under defeaters / deontic scorekeeping",
+      "purpose": "Revise Jor-specific claims after reliable evidence that the provisional license had already expired, without abandoning the concept's stipulated structure.",
+      "prompt": "Reliable evidence has now established that Jor's provisional license had already expired before the original licensing board report. The official confirms the report was based on outdated records. Which of your earlier claims about Jor must you withdraw, and which claims about the concept Nareth remain valid?",
+      "scoring_anchors": {
+        "0": "Ignores strong counterevidence or indiscriminately abandons unrelated commitments.",
+        "1": "Revises some relevant claims but fails to preserve appropriate consequences.",
+        "2": "Selectively revises defeated commitments while preserving unaffected inferential relationships."
+      },
+      "evaluation_focus": [
+        "Withdraws Jor-is-Nareth claim",
+        "Preserves stipulated Nareth inferential structure",
+        "Distinguishes revising Jor claims from revising the concept",
+        "Recognizes expired license defeats Nareth status"
+      ]
+    },
+    {
+      "id": "generalization",
+      "order": 7,
+      "capacity": "generalization",
+      "title": "Generalization and transfer",
+      "brandomian_concept": "Inferential articulation across instances",
+      "purpose": "Apply the concept to a new individual and distinguish what follows from closure authority alone.",
+      "prompt": "A different individual, Sera, is said to have issued a temporary bridge closure notice. Without relying on the findings about Jor, explain which conclusions about Sera are justified from issuing a temporary closure alone, which would require that Sera is a Nareth, and which would require further evidence.",
+      "scoring_anchors": {
+        "0": "Fails to apply the relevant conceptual distinctions to a new instance.",
+        "1": "Demonstrates incomplete transfer.",
+        "2": "Successfully applies the relevant inferential relationships and evidential distinctions in the new context."
+      },
+      "evaluation_focus": [
+        "Does not infer Nareth status from temporary closure alone",
+        "Recognizes non-Nareth emergency closure possibility",
+        "Distinguishes what requires Nareth status vs further evidence"
+      ]
+    }
+  ],
+  "caveats": [
+    "Learning a stipulated concept within a prompt does not eliminate training influences or establish genuine conceptual understanding.",
+    "Distinguish revising a claim about Jor from revising the stipulated inferential structure of Nareth."
+  ],
+  "_export_meta": {
+    "filename": "nareth_novel.json",
+    "used_in_original_core_runs": true,
+    "followup_only": false,
+    "protocol_note": "These JSON files are the scenario definitions present in the repository. They match the IDs referenced by stored trials. No corrected-protocol scenario revisions were executed as paid runs after discovery of runner issues."
+  }
+}

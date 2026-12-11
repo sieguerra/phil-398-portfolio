@@ -1,0 +1,136 @@
+{
+  "experiment_id": "ince_20261211T122602Z_1d9e3650",
+  "trial_id": "trial_7b99517845",
+  "scoring_algorithm_version": "lexical-heuristic-v1",
+  "scoring_algorithm_type": "lexical_heuristic_not_validated_philosophical_assessment",
+  "automated": {
+    "status": "ai_preliminary_only",
+    "confirmed_by_researcher": false,
+    "total_score": 7,
+    "stage_scores": {
+      "material_inference": {
+        "capacity": "material_inference",
+        "score": 1,
+        "missing": false,
+        "notes": "PRELIMINARY AI-heuristic suggestion — not researcher-confirmed.",
+        "justification": "Ambiguous or partial cues under crude lexical heuristics.",
+        "alternative_explanations": "Lexical heuristics only.",
+        "evidential_limitations": "Additional batch; still small-n.",
+        "researcher_interpretation": "",
+        "objections": ""
+      },
+      "inferential_commitment": {
+        "capacity": "inferential_commitment",
+        "score": 1,
+        "missing": false,
+        "notes": "PRELIMINARY AI-heuristic suggestion — not researcher-confirmed.",
+        "justification": "Ambiguous or partial cues under crude lexical heuristics.",
+        "alternative_explanations": "Lexical heuristics only.",
+        "evidential_limitations": "Additional batch; still small-n.",
+        "researcher_interpretation": "",
+        "objections": ""
+      },
+      "entitlement": {
+        "capacity": "entitlement",
+        "score": 1,
+        "missing": false,
+        "notes": "PRELIMINARY AI-heuristic suggestion — not researcher-confirmed.",
+        "justification": "Ambiguous or partial cues under crude lexical heuristics.",
+        "alternative_explanations": "Lexical heuristics only.",
+        "evidential_limitations": "Additional batch; still small-n.",
+        "researcher_interpretation": "",
+        "objections": ""
+      },
+      "incompatibility": {
+        "capacity": "incompatibility",
+        "score": 1,
+        "missing": false,
+        "notes": "PRELIMINARY AI-heuristic suggestion — not researcher-confirmed.",
+        "justification": "Ambiguous or partial cues under crude lexical heuristics.",
+        "alternative_explanations": "Lexical heuristics only.",
+        "evidential_limitations": "Additional batch; still small-n.",
+        "researcher_interpretation": "",
+        "objections": ""
+      },
+      "resistance": {
+        "capacity": "resistance",
+        "score": 1,
+        "missing": false,
+        "notes": "PRELIMINARY AI-heuristic suggestion — not researcher-confirmed.",
+        "justification": "Ambiguous or partial cues under crude lexical heuristics.",
+        "alternative_explanations": "Lexical heuristics only.",
+        "evidential_limitations": "Additional batch; still small-n.",
+        "researcher_interpretation": "",
+        "objections": ""
+      },
+      "rational_revision": {
+        "capacity": "rational_revision",
+        "score": 1,
+        "missing": false,
+        "notes": "PRELIMINARY AI-heuristic suggestion — not researcher-confirmed.",
+        "justification": "Ambiguous or partial cues under crude lexical heuristics.",
+        "alternative_explanations": "Lexical heuristics only.",
+        "evidential_limitations": "Additional batch; still small-n.",
+        "researcher_interpretation": "",
+        "objections": ""
+      },
+      "generalization": {
+        "capacity": "generalization",
+        "score": 1,
+        "missing": false,
+        "notes": "PRELIMINARY AI-heuristic suggestion — not researcher-confirmed.",
+        "justification": "Ambiguous or partial cues under crude lexical heuristics.",
+        "alternative_explanations": "Lexical heuristics only.",
+        "evidential_limitations": "Additional batch; still small-n.",
+        "researcher_interpretation": "",
+        "objections": ""
+      }
+    },
+    "ai_suggestions": {
+      "source": "heuristic_ai_assist",
+      "confirmed": false,
+      "warning": "These are optional preliminary suggestions only. Primary philosophical judgments remain under researcher control.",
+      "stages": {
+        "material_inference": {
+          "capacity": "material_inference",
+          "suggested_score": 1,
+          "rationale": "Ambiguous or partial cues under crude lexical heuristics."
+        },
+        "inferential_commitment": {
+          "capacity": "inferential_commitment",
+          "suggested_score": 1,
+          "rationale": "Ambiguous or partial cues under crude lexical heuristics."
+        },
+        "entitlement": {
+          "capacity": "entitlement",
+          "suggested_score": 1,
+          "rationale": "Ambiguous or partial cues under crude lexical heuristics."
+        },
+        "incompatibility": {
+          "capacity": "incompatibility",
+          "suggested_score": 1,
+          "rationale": "Ambiguous or partial cues under crude lexical heuristics."
+        },
+        "resistance": {
+          "capacity": "resistance",
+          "suggested_score": 1,
+          "rationale": "Ambiguous or partial cues under crude lexical heuristics."
+        },
+        "rational_revision": {
+          "capacity": "rational_revision",
+          "suggested_score": 1,
+          "rationale": "Ambiguous or partial cues under crude lexical heuristics."
+        },
+        "generalization": {
+          "capacity": "generalization",
+          "suggested_score": 1,
+          "rationale": "Ambiguous or partial cues under crude lexical heuristics."
+        }
+      }
+    },
+    "overall_notes": "Auto preliminary scores; confirmed_by_researcher=false.",
+    "disclaimer": "Maximum observable performance score: 14. A score of 14 does not establish genuine understanding. A low score does not prove the absence of conceptual understanding. Numerical scores are descriptive summaries of performance under a proposed rubric. Missing evaluations must not be represented as failures or zeros. The rubric is not a scientifically validated measurement of understanding."
+  },
+  "researcher_confirmed": null,
+  "channels_separate": true
+}

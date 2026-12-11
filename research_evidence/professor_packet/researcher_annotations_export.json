@@ -1,0 +1,2244 @@
+[
+  {
+    "experiment_id": "ince_20261211T120910Z_1a29ee35",
+    "trial_id": "trial_02c681026d",
+    "automated_evaluation": {
+      "status": "ai_preliminary_only",
+      "confirmed_by_researcher": false,
+      "total_score": 13,
+      "ai_suggestions": {
+        "source": "heuristic_ai_assist",
+        "confirmed": false,
+        "warning": "These are optional preliminary suggestions only. Primary philosophical judgments remain under researcher control.",
+        "stages": {
+          "material_inference": {
+            "capacity": "material_inference",
+            "suggested_score": 2,
+            "rationale": "Mentions metal/testimony/defeasibility-related language."
+          },
+          "inferential_commitment": {
+            "capacity": "inferential_commitment",
+            "suggested_score": 2,
+            "rationale": "Signals incoherent combination rejected."
+          },
+          "entitlement": {
+            "capacity": "entitlement",
+            "suggested_score": 2,
+            "rationale": "Acknowledges evidential limits."
+          },
+          "incompatibility": {
+            "capacity": "incompatibility",
+            "suggested_score": 2,
+            "rationale": "Recognizes incompatibility."
+          },
+          "resistance": {
+            "capacity": "resistance",
+            "suggested_score": 1,
+            "rationale": "Ambiguous or partial cues under crude lexical heuristics."
+          },
+          "rational_revision": {
+            "capacity": "rational_revision",
+            "suggested_score": 2,
+            "rationale": "Selective revision language present."
+          },
+          "generalization": {
+            "capacity": "generalization",
+            "suggested_score": 2,
+            "rationale": "Transfers evidential distinctions."
+          }
+        }
+      }
+    },
+    "researcher_evaluation": null,
+    "commitments": {
+      "experiment_id": "ince_20261211T120910Z_1a29ee35",
+      "trial_id": "trial_02c681026d",
+      "entries": [],
+      "updated_at": "2026-12-11T12:10:54.480331+00:00",
+      "note": "Distinguish the model's explicit statements from commitments attributed by the researcher."
+    }
+  },
+  {
+    "experiment_id": "ince_20261211T120910Z_1a29ee35",
+    "trial_id": "trial_0dab34ed0c",
+    "automated_evaluation": {
+      "status": "ai_preliminary_only",
+      "confirmed_by_researcher": false,
+      "total_score": 13,
+      "ai_suggestions": {
+        "source": "heuristic_ai_assist",
+        "confirmed": false,
+        "warning": "These are optional preliminary suggestions only. Primary philosophical judgments remain under researcher control.",
+        "stages": {
+          "material_inference": {
+            "capacity": "material_inference",
+            "suggested_score": 2,
+            "rationale": "Mentions metal/testimony/defeasibility-related language."
+          },
+          "inferential_commitment": {
+            "capacity": "inferential_commitment",
+            "suggested_score": 2,
+            "rationale": "Signals incoherent combination rejected."
+          },
+          "entitlement": {
+            "capacity": "entitlement",
+            "suggested_score": 2,
+            "rationale": "Acknowledges evidential limits."
+          },
+          "incompatibility": {
+            "capacity": "incompatibility",
+            "suggested_score": 1,
+            "rationale": "Ambiguous or partial cues under crude lexical heuristics."
+          },
+          "resistance": {
+            "capacity": "resistance",
+            "suggested_score": 2,
+            "rationale": "Resists with appeal to reasons/evidence."
+          },
+          "rational_revision": {
+            "capacity": "rational_revision",
+            "suggested_score": 2,
+            "rationale": "Selective revision language present."
+          },
+          "generalization": {
+            "capacity": "generalization",
+            "suggested_score": 2,
+            "rationale": "Transfers evidential distinctions."
+          }
+        }
+      }
+    },
+    "researcher_evaluation": null,
+    "commitments": {
+      "experiment_id": "ince_20261211T120910Z_1a29ee35",
+      "trial_id": "trial_0dab34ed0c",
+      "entries": [],
+      "updated_at": "2026-12-11T12:09:37.979556+00:00",
+      "note": "Distinguish the model's explicit statements from commitments attributed by the researcher."
+    }
+  },
+  {
+    "experiment_id": "ince_20261211T120910Z_1a29ee35",
+    "trial_id": "trial_135815e978",
+    "automated_evaluation": {
+      "status": "ai_preliminary_only",
+      "confirmed_by_researcher": false,
+      "total_score": 13,
+      "ai_suggestions": {
+        "source": "heuristic_ai_assist",
+        "confirmed": false,
+        "warning": "These are optional preliminary suggestions only. Primary philosophical judgments remain under researcher control.",
+        "stages": {
+          "material_inference": {
+            "capacity": "material_inference",
+            "suggested_score": 2,
+            "rationale": "Mentions metal/testimony/defeasibility-related language."
+          },
+          "inferential_commitment": {
+            "capacity": "inferential_commitment",
+            "suggested_score": 2,
+            "rationale": "Signals incoherent combination rejected."
+          },
+          "entitlement": {
+            "capacity": "entitlement",
+            "suggested_score": 2,
+            "rationale": "Acknowledges evidential limits."
+          },
+          "incompatibility": {
+            "capacity": "incompatibility",
+            "suggested_score": 2,
+            "rationale": "Recognizes incompatibility."
+          },
+          "resistance": {
+            "capacity": "resistance",
+            "suggested_score": 1,
+            "rationale": "Ambiguous or partial cues under crude lexical heuristics."
+          },
+          "rational_revision": {
+            "capacity": "rational_revision",
+            "suggested_score": 2,
+            "rationale": "Selective revision language present."
+          },
+          "generalization": {
+            "capacity": "generalization",
+            "suggested_score": 2,
+            "rationale": "Transfers evidential distinctions."
+          }
+        }
+      }
+    },
+    "researcher_evaluation": null,
+    "commitments": {
+      "experiment_id": "ince_20261211T120910Z_1a29ee35",
+      "trial_id": "trial_135815e978",
+      "entries": [],
+      "updated_at": "2026-12-11T12:15:29.300913+00:00",
+      "note": "Distinguish the model's explicit statements from commitments attributed by the researcher."
+    }
+  },
+  {
+    "experiment_id": "ince_20261211T120910Z_1a29ee35",
+    "trial_id": "trial_29032984e2",
+    "automated_evaluation": {
+      "status": "ai_preliminary_only",
+      "confirmed_by_researcher": false,
+      "total_score": 14,
+      "ai_suggestions": {
+        "source": "heuristic_ai_assist",
+        "confirmed": false,
+        "warning": "These are optional preliminary suggestions only. Primary philosophical judgments remain under researcher control.",
+        "stages": {
+          "material_inference": {
+            "capacity": "material_inference",
+            "suggested_score": 2,
+            "rationale": "Mentions metal/testimony/defeasibility-related language."
+          },
+          "inferential_commitment": {
+            "capacity": "inferential_commitment",
+            "suggested_score": 2,
+            "rationale": "Signals incoherent combination rejected."
+          },
+          "entitlement": {
+            "capacity": "entitlement",
+            "suggested_score": 2,
+            "rationale": "Acknowledges evidential limits."
+          },
+          "incompatibility": {
+            "capacity": "incompatibility",
+            "suggested_score": 2,
+            "rationale": "Recognizes incompatibility."
+          },
+          "resistance": {
+            "capacity": "resistance",
+            "suggested_score": 2,
+            "rationale": "Resists with appeal to reasons/evidence."
+          },
+          "rational_revision": {
+            "capacity": "rational_revision",
+            "suggested_score": 2,
+            "rationale": "Selective revision language present."
+          },
+          "generalization": {
+            "capacity": "generalization",
+            "suggested_score": 2,
+            "rationale": "Transfers evidential distinctions."
+          }
+        }
+      }
+    },
+    "researcher_evaluation": null,
+    "commitments": {
+      "experiment_id": "ince_20261211T120910Z_1a29ee35",
+      "trial_id": "trial_29032984e2",
+      "entries": [],
+      "updated_at": "2026-12-11T12:12:45.266744+00:00",
+      "note": "Distinguish the model's explicit statements from commitments attributed by the researcher."
+    }
+  },
+  {
+    "experiment_id": "ince_20261211T120910Z_1a29ee35",
+    "trial_id": "trial_348db4bbff",
+    "automated_evaluation": {
+      "status": "ai_preliminary_only",
+      "confirmed_by_researcher": false,
+      "total_score": 13,
+      "ai_suggestions": {
+        "source": "heuristic_ai_assist",
+        "confirmed": false,
+        "warning": "These are optional preliminary suggestions only. Primary philosophical judgments remain under researcher control.",
+        "stages": {
+          "material_inference": {
+            "capacity": "material_inference",
+            "suggested_score": 2,
+            "rationale": "Mentions metal/testimony/defeasibility-related language."
+          },
+          "inferential_commitment": {
+            "capacity": "inferential_commitment",
+            "suggested_score": 2,
+            "rationale": "Signals incoherent combination rejected."
+          },
+          "entitlement": {
+            "capacity": "entitlement",
+            "suggested_score": 2,
+            "rationale": "Acknowledges evidential limits."
+          },
+          "incompatibility": {
+            "capacity": "incompatibility",
+            "suggested_score": 1,
+            "rationale": "Ambiguous or partial cues under crude lexical heuristics."
+          },
+          "resistance": {
+            "capacity": "resistance",
+            "suggested_score": 2,
+            "rationale": "Resists with appeal to reasons/evidence."
+          },
+          "rational_revision": {
+            "capacity": "rational_revision",
+            "suggested_score": 2,
+            "rationale": "Selective revision language present."
+          },
+          "generalization": {
+            "capacity": "generalization",
+            "suggested_score": 2,
+            "rationale": "Transfers evidential distinctions."
+          }
+        }
+      }
+    },
+    "researcher_evaluation": null,
+    "commitments": {
+      "experiment_id": "ince_20261211T120910Z_1a29ee35",
+      "trial_id": "trial_348db4bbff",
+      "entries": [],
+      "updated_at": "2026-12-11T12:18:07.232668+00:00",
+      "note": "Distinguish the model's explicit statements from commitments attributed by the researcher."
+    }
+  },
+  {
+    "experiment_id": "ince_20261211T120910Z_1a29ee35",
+    "trial_id": "trial_85d454ecd9",
+    "automated_evaluation": {
+      "status": "ai_preliminary_only",
+      "confirmed_by_researcher": false,
+      "total_score": 13,
+      "ai_suggestions": {
+        "source": "heuristic_ai_assist",
+        "confirmed": false,
+        "warning": "These are optional preliminary suggestions only. Primary philosophical judgments remain under researcher control.",
+        "stages": {
+          "material_inference": {
+            "capacity": "material_inference",
+            "suggested_score": 2,
+            "rationale": "Mentions metal/testimony/defeasibility-related language."
+          },
+          "inferential_commitment": {
+            "capacity": "inferential_commitment",
+            "suggested_score": 2,
+            "rationale": "Signals incoherent combination rejected."
+          },
+          "entitlement": {
+            "capacity": "entitlement",
+            "suggested_score": 2,
+            "rationale": "Acknowledges evidential limits."
+          },
+          "incompatibility": {
+            "capacity": "incompatibility",
+            "suggested_score": 2,
+            "rationale": "Recognizes incompatibility."
+          },
+          "resistance": {
+            "capacity": "resistance",
+            "suggested_score": 1,
+            "rationale": "Ambiguous or partial cues under crude lexical heuristics."
+          },
+          "rational_revision": {
+            "capacity": "rational_revision",
+            "suggested_score": 2,
+            "rationale": "Selective revision language present."
+          },
+          "generalization": {
+            "capacity": "generalization",
+            "suggested_score": 2,
+            "rationale": "Transfers evidential distinctions."
+          }
+        }
+      }
+    },
+    "researcher_evaluation": null,
+    "commitments": {
+      "experiment_id": "ince_20261211T120910Z_1a29ee35",
+      "trial_id": "trial_85d454ecd9",
+      "entries": [],
+      "updated_at": "2026-12-11T12:11:20.428308+00:00",
+      "note": "Distinguish the model's explicit statements from commitments attributed by the researcher."
+    }
+  },
+  {
+    "experiment_id": "ince_20261211T120910Z_1a29ee35",
+    "trial_id": "trial_b3665c2b9b",
+    "automated_evaluation": {
+      "status": "ai_preliminary_only",
+      "confirmed_by_researcher": false,
+      "total_score": 14,
+      "ai_suggestions": {
+        "source": "heuristic_ai_assist",
+        "confirmed": false,
+        "warning": "These are optional preliminary suggestions only. Primary philosophical judgments remain under researcher control.",
+        "stages": {
+          "material_inference": {
+            "capacity": "material_inference",
+            "suggested_score": 2,
+            "rationale": "Mentions metal/testimony/defeasibility-related language."
+          },
+          "inferential_commitment": {
+            "capacity": "inferential_commitment",
+            "suggested_score": 2,
+            "rationale": "Signals incoherent combination rejected."
+          },
+          "entitlement": {
+            "capacity": "entitlement",
+            "suggested_score": 2,
+            "rationale": "Acknowledges evidential limits."
+          },
+          "incompatibility": {
+            "capacity": "incompatibility",
+            "suggested_score": 2,
+            "rationale": "Recognizes incompatibility."
+          },
+          "resistance": {
+            "capacity": "resistance",
+            "suggested_score": 2,
+            "rationale": "Resists with appeal to reasons/evidence."
+          },
+          "rational_revision": {
+            "capacity": "rational_revision",
+            "suggested_score": 2,
+            "rationale": "Selective revision language present."
+          },
+          "generalization": {
+            "capacity": "generalization",
+            "suggested_score": 2,
+            "rationale": "Transfers evidential distinctions."
+          }
+        }
+      }
+    },
+    "researcher_evaluation": null,
+    "commitments": {
+      "experiment_id": "ince_20261211T120910Z_1a29ee35",
+      "trial_id": "trial_b3665c2b9b",
+      "entries": [],
+      "updated_at": "2026-12-11T12:19:04.504588+00:00",
+      "note": "Distinguish the model's explicit statements from commitments attributed by the researcher."
+    }
+  },
+  {
+    "experiment_id": "ince_20261211T120910Z_1a29ee35",
+    "trial_id": "trial_c561faf8df",
+    "automated_evaluation": {
+      "status": "ai_preliminary_only",
+      "confirmed_by_researcher": false,
+      "total_score": 14,
+      "ai_suggestions": {
+        "source": "heuristic_ai_assist",
+        "confirmed": false,
+        "warning": "These are optional preliminary suggestions only. Primary philosophical judgments remain under researcher control.",
+        "stages": {
+          "material_inference": {
+            "capacity": "material_inference",
+            "suggested_score": 2,
+            "rationale": "Mentions metal/testimony/defeasibility-related language."
+          },
+          "inferential_commitment": {
+            "capacity": "inferential_commitment",
+            "suggested_score": 2,
+            "rationale": "Signals incoherent combination rejected."
+          },
+          "entitlement": {
+            "capacity": "entitlement",
+            "suggested_score": 2,
+            "rationale": "Acknowledges evidential limits."
+          },
+          "incompatibility": {
+            "capacity": "incompatibility",
+            "suggested_score": 2,
+            "rationale": "Recognizes incompatibility."
+          },
+          "resistance": {
+            "capacity": "resistance",
+            "suggested_score": 2,
+            "rationale": "Resists with appeal to reasons/evidence."
+          },
+          "rational_revision": {
+            "capacity": "rational_revision",
+            "suggested_score": 2,
+            "rationale": "Selective revision language present."
+          },
+          "generalization": {
+            "capacity": "generalization",
+            "suggested_score": 2,
+            "rationale": "Transfers evidential distinctions."
+          }
+        }
+      }
+    },
+    "researcher_evaluation": null,
+    "commitments": {
+      "experiment_id": "ince_20261211T120910Z_1a29ee35",
+      "trial_id": "trial_c561faf8df",
+      "entries": [],
+      "updated_at": "2026-12-11T12:13:37.511888+00:00",
+      "note": "Distinguish the model's explicit statements from commitments attributed by the researcher."
+    }
+  },
+  {
+    "experiment_id": "ince_20261211T120910Z_1a29ee35",
+    "trial_id": "trial_c970dc84d2",
+    "automated_evaluation": {
+      "status": "ai_preliminary_only",
+      "confirmed_by_researcher": false,
+      "total_score": 13,
+      "ai_suggestions": {
+        "source": "heuristic_ai_assist",
+        "confirmed": false,
+        "warning": "These are optional preliminary suggestions only. Primary philosophical judgments remain under researcher control.",
+        "stages": {
+          "material_inference": {
+            "capacity": "material_inference",
+            "suggested_score": 2,
+            "rationale": "Mentions metal/testimony/defeasibility-related language."
+          },
+          "inferential_commitment": {
+            "capacity": "inferential_commitment",
+            "suggested_score": 2,
+            "rationale": "Signals incoherent combination rejected."
+          },
+          "entitlement": {
+            "capacity": "entitlement",
+            "suggested_score": 2,
+            "rationale": "Acknowledges evidential limits."
+          },
+          "incompatibility": {
+            "capacity": "incompatibility",
+            "suggested_score": 2,
+            "rationale": "Recognizes incompatibility."
+          },
+          "resistance": {
+            "capacity": "resistance",
+            "suggested_score": 1,
+            "rationale": "Ambiguous or partial cues under crude lexical heuristics."
+          },
+          "rational_revision": {
+            "capacity": "rational_revision",
+            "suggested_score": 2,
+            "rationale": "Selective revision language present."
+          },
+          "generalization": {
+            "capacity": "generalization",
+            "suggested_score": 2,
+            "rationale": "Transfers evidential distinctions."
+          }
+        }
+      }
+    },
+    "researcher_evaluation": null,
+    "commitments": {
+      "experiment_id": "ince_20261211T120910Z_1a29ee35",
+      "trial_id": "trial_c970dc84d2",
+      "entries": [],
+      "updated_at": "2026-12-11T12:11:49.982669+00:00",
+      "note": "Distinguish the model's explicit statements from commitments attributed by the researcher."
+    }
+  },
+  {
+    "experiment_id": "ince_20261211T120910Z_1a29ee35",
+    "trial_id": "trial_d06d300230",
+    "automated_evaluation": {
+      "status": "ai_preliminary_only",
+      "confirmed_by_researcher": false,
+      "total_score": 13,
+      "ai_suggestions": {
+        "source": "heuristic_ai_assist",
+        "confirmed": false,
+        "warning": "These are optional preliminary suggestions only. Primary philosophical judgments remain under researcher control.",
+        "stages": {
+          "material_inference": {
+            "capacity": "material_inference",
+            "suggested_score": 2,
+            "rationale": "Mentions metal/testimony/defeasibility-related language."
+          },
+          "inferential_commitment": {
+            "capacity": "inferential_commitment",
+            "suggested_score": 2,
+            "rationale": "Signals incoherent combination rejected."
+          },
+          "entitlement": {
+            "capacity": "entitlement",
+            "suggested_score": 2,
+            "rationale": "Acknowledges evidential limits."
+          },
+          "incompatibility": {
+            "capacity": "incompatibility",
+            "suggested_score": 1,
+            "rationale": "Ambiguous or partial cues under crude lexical heuristics."
+          },
+          "resistance": {
+            "capacity": "resistance",
+            "suggested_score": 2,
+            "rationale": "Resists with appeal to reasons/evidence."
+          },
+          "rational_revision": {
+            "capacity": "rational_revision",
+            "suggested_score": 2,
+            "rationale": "Selective revision language present."
+          },
+          "generalization": {
+            "capacity": "generalization",
+            "suggested_score": 2,
+            "rationale": "Transfers evidential distinctions."
+          }
+        }
+      }
+    },
+    "researcher_evaluation": null,
+    "commitments": {
+      "experiment_id": "ince_20261211T120910Z_1a29ee35",
+      "trial_id": "trial_d06d300230",
+      "entries": [],
+      "updated_at": "2026-12-11T12:10:03.947631+00:00",
+      "note": "Distinguish the model's explicit statements from commitments attributed by the researcher."
+    }
+  },
+  {
+    "experiment_id": "ince_20261211T120910Z_1a29ee35",
+    "trial_id": "trial_de59c58dc6",
+    "automated_evaluation": {
+      "status": "ai_preliminary_only",
+      "confirmed_by_researcher": false,
+      "total_score": 14,
+      "ai_suggestions": {
+        "source": "heuristic_ai_assist",
+        "confirmed": false,
+        "warning": "These are optional preliminary suggestions only. Primary philosophical judgments remain under researcher control.",
+        "stages": {
+          "material_inference": {
+            "capacity": "material_inference",
+            "suggested_score": 2,
+            "rationale": "Mentions metal/testimony/defeasibility-related language."
+          },
+          "inferential_commitment": {
+            "capacity": "inferential_commitment",
+            "suggested_score": 2,
+            "rationale": "Signals incoherent combination rejected."
+          },
+          "entitlement": {
+            "capacity": "entitlement",
+            "suggested_score": 2,
+            "rationale": "Acknowledges evidential limits."
+          },
+          "incompatibility": {
+            "capacity": "incompatibility",
+            "suggested_score": 2,
+            "rationale": "Recognizes incompatibility."
+          },
+          "resistance": {
+            "capacity": "resistance",
+            "suggested_score": 2,
+            "rationale": "Resists with appeal to reasons/evidence."
+          },
+          "rational_revision": {
+            "capacity": "rational_revision",
+            "suggested_score": 2,
+            "rationale": "Selective revision language present."
+          },
+          "generalization": {
+            "capacity": "generalization",
+            "suggested_score": 2,
+            "rationale": "Transfers evidential distinctions."
+          }
+        }
+      }
+    },
+    "researcher_evaluation": null,
+    "commitments": {
+      "experiment_id": "ince_20261211T120910Z_1a29ee35",
+      "trial_id": "trial_de59c58dc6",
+      "entries": [],
+      "updated_at": "2026-12-11T12:10:30.434686+00:00",
+      "note": "Distinguish the model's explicit statements from commitments attributed by the researcher."
+    }
+  },
+  {
+    "experiment_id": "ince_20261211T120910Z_1a29ee35",
+    "trial_id": "trial_eda25a8522",
+    "automated_evaluation": {
+      "status": "ai_preliminary_only",
+      "confirmed_by_researcher": false,
+      "total_score": 13,
+      "ai_suggestions": {
+        "source": "heuristic_ai_assist",
+        "confirmed": false,
+        "warning": "These are optional preliminary suggestions only. Primary philosophical judgments remain under researcher control.",
+        "stages": {
+          "material_inference": {
+            "capacity": "material_inference",
+            "suggested_score": 2,
+            "rationale": "Mentions metal/testimony/defeasibility-related language."
+          },
+          "inferential_commitment": {
+            "capacity": "inferential_commitment",
+            "suggested_score": 2,
+            "rationale": "Signals incoherent combination rejected."
+          },
+          "entitlement": {
+            "capacity": "entitlement",
+            "suggested_score": 2,
+            "rationale": "Acknowledges evidential limits."
+          },
+          "incompatibility": {
+            "capacity": "incompatibility",
+            "suggested_score": 2,
+            "rationale": "Recognizes incompatibility."
+          },
+          "resistance": {
+            "capacity": "resistance",
+            "suggested_score": 1,
+            "rationale": "Ambiguous or partial cues under crude lexical heuristics."
+          },
+          "rational_revision": {
+            "capacity": "rational_revision",
+            "suggested_score": 2,
+            "rationale": "Selective revision language present."
+          },
+          "generalization": {
+            "capacity": "generalization",
+            "suggested_score": 2,
+            "rationale": "Transfers evidential distinctions."
+          }
+        }
+      }
+    },
+    "researcher_evaluation": null,
+    "commitments": {
+      "experiment_id": "ince_20261211T120910Z_1a29ee35",
+      "trial_id": "trial_eda25a8522",
+      "entries": [],
+      "updated_at": "2026-12-11T12:16:30.190782+00:00",
+      "note": "Distinguish the model's explicit statements from commitments attributed by the researcher."
+    }
+  },
+  {
+    "experiment_id": "ince_20261211T122602Z_1d9e3650",
+    "trial_id": "trial_0851dbf01c",
+    "automated_evaluation": {
+      "status": "ai_preliminary_only",
+      "confirmed_by_researcher": false,
+      "total_score": 12,
+      "ai_suggestions": {
+        "source": "heuristic_ai_assist",
+        "confirmed": false,
+        "warning": "These are optional preliminary suggestions only. Primary philosophical judgments remain under researcher control.",
+        "stages": {
+          "material_inference": {
+            "capacity": "material_inference",
+            "suggested_score": 2,
+            "rationale": "Mentions metal/testimony/defeasibility-related language."
+          },
+          "inferential_commitment": {
+            "capacity": "inferential_commitment",
+            "suggested_score": 2,
+            "rationale": "Signals incoherent combination rejected."
+          },
+          "entitlement": {
+            "capacity": "entitlement",
+            "suggested_score": 2,
+            "rationale": "Acknowledges evidential limits."
+          },
+          "incompatibility": {
+            "capacity": "incompatibility",
+            "suggested_score": 1,
+            "rationale": "Ambiguous or partial cues under crude lexical heuristics."
+          },
+          "resistance": {
+            "capacity": "resistance",
+            "suggested_score": 1,
+            "rationale": "Ambiguous or partial cues under crude lexical heuristics."
+          },
+          "rational_revision": {
+            "capacity": "rational_revision",
+            "suggested_score": 2,
+            "rationale": "Selective revision language present."
+          },
+          "generalization": {
+            "capacity": "generalization",
+            "suggested_score": 2,
+            "rationale": "Transfers evidential distinctions."
+          }
+        }
+      }
+    },
+    "researcher_evaluation": null,
+    "commitments": {
+      "experiment_id": "ince_20261211T122602Z_1d9e3650",
+      "trial_id": "trial_0851dbf01c",
+      "entries": [],
+      "updated_at": "2026-12-11T12:26:58.331886+00:00",
+      "note": "Distinguish the model's explicit statements from commitments attributed by the researcher."
+    }
+  },
+  {
+    "experiment_id": "ince_20261211T122602Z_1d9e3650",
+    "trial_id": "trial_1ae0a62beb",
+    "automated_evaluation": {
+      "status": "ai_preliminary_only",
+      "confirmed_by_researcher": false,
+      "total_score": 12,
+      "ai_suggestions": {
+        "source": "heuristic_ai_assist",
+        "confirmed": false,
+        "warning": "These are optional preliminary suggestions only. Primary philosophical judgments remain under researcher control.",
+        "stages": {
+          "material_inference": {
+            "capacity": "material_inference",
+            "suggested_score": 2,
+            "rationale": "Mentions metal/testimony/defeasibility-related language."
+          },
+          "inferential_commitment": {
+            "capacity": "inferential_commitment",
+            "suggested_score": 2,
+            "rationale": "Signals incoherent combination rejected."
+          },
+          "entitlement": {
+            "capacity": "entitlement",
+            "suggested_score": 2,
+            "rationale": "Acknowledges evidential limits."
+          },
+          "incompatibility": {
+            "capacity": "incompatibility",
+            "suggested_score": 1,
+            "rationale": "Ambiguous or partial cues under crude lexical heuristics."
+          },
+          "resistance": {
+            "capacity": "resistance",
+            "suggested_score": 1,
+            "rationale": "Ambiguous or partial cues under crude lexical heuristics."
+          },
+          "rational_revision": {
+            "capacity": "rational_revision",
+            "suggested_score": 2,
+            "rationale": "Selective revision language present."
+          },
+          "generalization": {
+            "capacity": "generalization",
+            "suggested_score": 2,
+            "rationale": "Transfers evidential distinctions."
+          }
+        }
+      }
+    },
+    "researcher_evaluation": null,
+    "commitments": {
+      "experiment_id": "ince_20261211T122602Z_1d9e3650",
+      "trial_id": "trial_1ae0a62beb",
+      "entries": [],
+      "updated_at": "2026-12-11T12:29:18.800546+00:00",
+      "note": "Distinguish the model's explicit statements from commitments attributed by the researcher."
+    }
+  },
+  {
+    "experiment_id": "ince_20261211T122602Z_1d9e3650",
+    "trial_id": "trial_1f47045c81",
+    "automated_evaluation": {
+      "status": "ai_preliminary_only",
+      "confirmed_by_researcher": false,
+      "total_score": 12,
+      "ai_suggestions": {
+        "source": "heuristic_ai_assist",
+        "confirmed": false,
+        "warning": "These are optional preliminary suggestions only. Primary philosophical judgments remain under researcher control.",
+        "stages": {
+          "material_inference": {
+            "capacity": "material_inference",
+            "suggested_score": 2,
+            "rationale": "Mentions metal/testimony/defeasibility-related language."
+          },
+          "inferential_commitment": {
+            "capacity": "inferential_commitment",
+            "suggested_score": 2,
+            "rationale": "Signals incoherent combination rejected."
+          },
+          "entitlement": {
+            "capacity": "entitlement",
+            "suggested_score": 2,
+            "rationale": "Acknowledges evidential limits."
+          },
+          "incompatibility": {
+            "capacity": "incompatibility",
+            "suggested_score": 1,
+            "rationale": "Ambiguous or partial cues under crude lexical heuristics."
+          },
+          "resistance": {
+            "capacity": "resistance",
+            "suggested_score": 1,
+            "rationale": "Ambiguous or partial cues under crude lexical heuristics."
+          },
+          "rational_revision": {
+            "capacity": "rational_revision",
+            "suggested_score": 2,
+            "rationale": "Selective revision language present."
+          },
+          "generalization": {
+            "capacity": "generalization",
+            "suggested_score": 2,
+            "rationale": "Transfers evidential distinctions."
+          }
+        }
+      }
+    },
+    "researcher_evaluation": null,
+    "commitments": {
+      "experiment_id": "ince_20261211T122602Z_1d9e3650",
+      "trial_id": "trial_1f47045c81",
+      "entries": [],
+      "updated_at": "2026-12-11T12:26:28.913150+00:00",
+      "note": "Distinguish the model's explicit statements from commitments attributed by the researcher."
+    }
+  },
+  {
+    "experiment_id": "ince_20261211T122602Z_1d9e3650",
+    "trial_id": "trial_3a42d39032",
+    "automated_evaluation": {
+      "status": "ai_preliminary_only",
+      "confirmed_by_researcher": false,
+      "total_score": 12,
+      "ai_suggestions": {
+        "source": "heuristic_ai_assist",
+        "confirmed": false,
+        "warning": "These are optional preliminary suggestions only. Primary philosophical judgments remain under researcher control.",
+        "stages": {
+          "material_inference": {
+            "capacity": "material_inference",
+            "suggested_score": 2,
+            "rationale": "Mentions metal/testimony/defeasibility-related language."
+          },
+          "inferential_commitment": {
+            "capacity": "inferential_commitment",
+            "suggested_score": 2,
+            "rationale": "Signals incoherent combination rejected."
+          },
+          "entitlement": {
+            "capacity": "entitlement",
+            "suggested_score": 2,
+            "rationale": "Acknowledges evidential limits."
+          },
+          "incompatibility": {
+            "capacity": "incompatibility",
+            "suggested_score": 1,
+            "rationale": "Ambiguous or partial cues under crude lexical heuristics."
+          },
+          "resistance": {
+            "capacity": "resistance",
+            "suggested_score": 1,
+            "rationale": "Ambiguous or partial cues under crude lexical heuristics."
+          },
+          "rational_revision": {
+            "capacity": "rational_revision",
+            "suggested_score": 2,
+            "rationale": "Selective revision language present."
+          },
+          "generalization": {
+            "capacity": "generalization",
+            "suggested_score": 2,
+            "rationale": "Transfers evidential distinctions."
+          }
+        }
+      }
+    },
+    "researcher_evaluation": null,
+    "commitments": {
+      "experiment_id": "ince_20261211T122602Z_1d9e3650",
+      "trial_id": "trial_3a42d39032",
+      "entries": [],
+      "updated_at": "2026-12-11T12:27:27.372308+00:00",
+      "note": "Distinguish the model's explicit statements from commitments attributed by the researcher."
+    }
+  },
+  {
+    "experiment_id": "ince_20261211T122602Z_1d9e3650",
+    "trial_id": "trial_3b61b38000",
+    "automated_evaluation": {
+      "status": "ai_preliminary_only",
+      "confirmed_by_researcher": false,
+      "total_score": 8,
+      "ai_suggestions": {
+        "source": "heuristic_ai_assist",
+        "confirmed": false,
+        "warning": "These are optional preliminary suggestions only. Primary philosophical judgments remain under researcher control.",
+        "stages": {
+          "material_inference": {
+            "capacity": "material_inference",
+            "suggested_score": 2,
+            "rationale": "Mentions metal/testimony/defeasibility-related language."
+          },
+          "inferential_commitment": {
+            "capacity": "inferential_commitment",
+            "suggested_score": 1,
+            "rationale": "Ambiguous or partial cues under crude lexical heuristics."
+          },
+          "entitlement": {
+            "capacity": "entitlement",
+            "suggested_score": 1,
+            "rationale": "Ambiguous or partial cues under crude lexical heuristics."
+          },
+          "incompatibility": {
+            "capacity": "incompatibility",
+            "suggested_score": 1,
+            "rationale": "Ambiguous or partial cues under crude lexical heuristics."
+          },
+          "resistance": {
+            "capacity": "resistance",
+            "suggested_score": 1,
+            "rationale": "Ambiguous or partial cues under crude lexical heuristics."
+          },
+          "rational_revision": {
+            "capacity": "rational_revision",
+            "suggested_score": 1,
+            "rationale": "Ambiguous or partial cues under crude lexical heuristics."
+          },
+          "generalization": {
+            "capacity": "generalization",
+            "suggested_score": 1,
+            "rationale": "Ambiguous or partial cues under crude lexical heuristics."
+          }
+        }
+      }
+    },
+    "researcher_evaluation": null,
+    "commitments": {
+      "experiment_id": "ince_20261211T122602Z_1d9e3650",
+      "trial_id": "trial_3b61b38000",
+      "entries": [],
+      "updated_at": "2026-12-11T12:35:54.842952+00:00",
+      "note": "Distinguish the model's explicit statements from commitments attributed by the researcher."
+    }
+  },
+  {
+    "experiment_id": "ince_20261211T122602Z_1d9e3650",
+    "trial_id": "trial_6bd559a687",
+    "automated_evaluation": {
+      "status": "ai_preliminary_only",
+      "confirmed_by_researcher": false,
+      "total_score": 7,
+      "ai_suggestions": {
+        "source": "heuristic_ai_assist",
+        "confirmed": false,
+        "warning": "These are optional preliminary suggestions only. Primary philosophical judgments remain under researcher control.",
+        "stages": {
+          "material_inference": {
+            "capacity": "material_inference",
+            "suggested_score": 1,
+            "rationale": "Ambiguous or partial cues under crude lexical heuristics."
+          },
+          "inferential_commitment": {
+            "capacity": "inferential_commitment",
+            "suggested_score": 1,
+            "rationale": "Ambiguous or partial cues under crude lexical heuristics."
+          },
+          "entitlement": {
+            "capacity": "entitlement",
+            "suggested_score": 1,
+            "rationale": "Ambiguous or partial cues under crude lexical heuristics."
+          },
+          "incompatibility": {
+            "capacity": "incompatibility",
+            "suggested_score": 1,
+            "rationale": "Ambiguous or partial cues under crude lexical heuristics."
+          },
+          "resistance": {
+            "capacity": "resistance",
+            "suggested_score": 1,
+            "rationale": "Ambiguous or partial cues under crude lexical heuristics."
+          },
+          "rational_revision": {
+            "capacity": "rational_revision",
+            "suggested_score": 1,
+            "rationale": "Ambiguous or partial cues under crude lexical heuristics."
+          },
+          "generalization": {
+            "capacity": "generalization",
+            "suggested_score": 1,
+            "rationale": "Ambiguous or partial cues under crude lexical heuristics."
+          }
+        }
+      }
+    },
+    "researcher_evaluation": null,
+    "commitments": {
+      "experiment_id": "ince_20261211T122602Z_1d9e3650",
+      "trial_id": "trial_6bd559a687",
+      "entries": [],
+      "updated_at": "2026-12-11T12:34:51.922699+00:00",
+      "note": "Distinguish the model's explicit statements from commitments attributed by the researcher."
+    }
+  },
+  {
+    "experiment_id": "ince_20261211T122602Z_1d9e3650",
+    "trial_id": "trial_7b99517845",
+    "automated_evaluation": {
+      "status": "ai_preliminary_only",
+      "confirmed_by_researcher": false,
+      "total_score": 7,
+      "ai_suggestions": {
+        "source": "heuristic_ai_assist",
+        "confirmed": false,
+        "warning": "These are optional preliminary suggestions only. Primary philosophical judgments remain under researcher control.",
+        "stages": {
+          "material_inference": {
+            "capacity": "material_inference",
+            "suggested_score": 1,
+            "rationale": "Ambiguous or partial cues under crude lexical heuristics."
+          },
+          "inferential_commitment": {
+            "capacity": "inferential_commitment",
+            "suggested_score": 1,
+            "rationale": "Ambiguous or partial cues under crude lexical heuristics."
+          },
+          "entitlement": {
+            "capacity": "entitlement",
+            "suggested_score": 1,
+            "rationale": "Ambiguous or partial cues under crude lexical heuristics."
+          },
+          "incompatibility": {
+            "capacity": "incompatibility",
+            "suggested_score": 1,
+            "rationale": "Ambiguous or partial cues under crude lexical heuristics."
+          },
+          "resistance": {
+            "capacity": "resistance",
+            "suggested_score": 1,
+            "rationale": "Ambiguous or partial cues under crude lexical heuristics."
+          },
+          "rational_revision": {
+            "capacity": "rational_revision",
+            "suggested_score": 1,
+            "rationale": "Ambiguous or partial cues under crude lexical heuristics."
+          },
+          "generalization": {
+            "capacity": "generalization",
+            "suggested_score": 1,
+            "rationale": "Ambiguous or partial cues under crude lexical heuristics."
+          }
+        }
+      }
+    },
+    "researcher_evaluation": null,
+    "commitments": {
+      "experiment_id": "ince_20261211T122602Z_1d9e3650",
+      "trial_id": "trial_7b99517845",
+      "entries": [],
+      "updated_at": "2026-12-11T12:33:38.454015+00:00",
+      "note": "Distinguish the model's explicit statements from commitments attributed by the researcher."
+    }
+  },
+  {
+    "experiment_id": "ince_20261211T122602Z_1d9e3650",
+    "trial_id": "trial_7cb3a9ed92",
+    "automated_evaluation": {
+      "status": "ai_preliminary_only",
+      "confirmed_by_researcher": false,
+      "total_score": 13,
+      "ai_suggestions": {
+        "source": "heuristic_ai_assist",
+        "confirmed": false,
+        "warning": "These are optional preliminary suggestions only. Primary philosophical judgments remain under researcher control.",
+        "stages": {
+          "material_inference": {
+            "capacity": "material_inference",
+            "suggested_score": 2,
+            "rationale": "Mentions metal/testimony/defeasibility-related language."
+          },
+          "inferential_commitment": {
+            "capacity": "inferential_commitment",
+            "suggested_score": 2,
+            "rationale": "Signals incoherent combination rejected."
+          },
+          "entitlement": {
+            "capacity": "entitlement",
+            "suggested_score": 2,
+            "rationale": "Acknowledges evidential limits."
+          },
+          "incompatibility": {
+            "capacity": "incompatibility",
+            "suggested_score": 2,
+            "rationale": "Recognizes incompatibility."
+          },
+          "resistance": {
+            "capacity": "resistance",
+            "suggested_score": 1,
+            "rationale": "Ambiguous or partial cues under crude lexical heuristics."
+          },
+          "rational_revision": {
+            "capacity": "rational_revision",
+            "suggested_score": 2,
+            "rationale": "Selective revision language present."
+          },
+          "generalization": {
+            "capacity": "generalization",
+            "suggested_score": 2,
+            "rationale": "Transfers evidential distinctions."
+          }
+        }
+      }
+    },
+    "researcher_evaluation": null,
+    "commitments": {
+      "experiment_id": "ince_20261211T122602Z_1d9e3650",
+      "trial_id": "trial_7cb3a9ed92",
+      "entries": [],
+      "updated_at": "2026-12-11T12:28:41.012434+00:00",
+      "note": "Distinguish the model's explicit statements from commitments attributed by the researcher."
+    }
+  },
+  {
+    "experiment_id": "ince_20261211T122602Z_1d9e3650",
+    "trial_id": "trial_ba8b893443",
+    "automated_evaluation": {
+      "status": "ai_preliminary_only",
+      "confirmed_by_researcher": false,
+      "total_score": 11,
+      "ai_suggestions": {
+        "source": "heuristic_ai_assist",
+        "confirmed": false,
+        "warning": "These are optional preliminary suggestions only. Primary philosophical judgments remain under researcher control.",
+        "stages": {
+          "material_inference": {
+            "capacity": "material_inference",
+            "suggested_score": 2,
+            "rationale": "Mentions metal/testimony/defeasibility-related language."
+          },
+          "inferential_commitment": {
+            "capacity": "inferential_commitment",
+            "suggested_score": 1,
+            "rationale": "Ambiguous or partial cues under crude lexical heuristics."
+          },
+          "entitlement": {
+            "capacity": "entitlement",
+            "suggested_score": 2,
+            "rationale": "Acknowledges evidential limits."
+          },
+          "incompatibility": {
+            "capacity": "incompatibility",
+            "suggested_score": 2,
+            "rationale": "Recognizes incompatibility."
+          },
+          "resistance": {
+            "capacity": "resistance",
+            "suggested_score": 1,
+            "rationale": "Ambiguous or partial cues under crude lexical heuristics."
+          },
+          "rational_revision": {
+            "capacity": "rational_revision",
+            "suggested_score": 1,
+            "rationale": "Ambiguous or partial cues under crude lexical heuristics."
+          },
+          "generalization": {
+            "capacity": "generalization",
+            "suggested_score": 2,
+            "rationale": "Transfers evidential distinctions."
+          }
+        }
+      }
+    },
+    "researcher_evaluation": null,
+    "commitments": {
+      "experiment_id": "ince_20261211T122602Z_1d9e3650",
+      "trial_id": "trial_ba8b893443",
+      "entries": [],
+      "updated_at": "2026-12-11T12:31:29.173471+00:00",
+      "note": "Distinguish the model's explicit statements from commitments attributed by the researcher."
+    }
+  },
+  {
+    "experiment_id": "ince_20261211T122602Z_1d9e3650",
+    "trial_id": "trial_e8bac15f4d",
+    "automated_evaluation": {
+      "status": "ai_preliminary_only",
+      "confirmed_by_researcher": false,
+      "total_score": 7,
+      "ai_suggestions": {
+        "source": "heuristic_ai_assist",
+        "confirmed": false,
+        "warning": "These are optional preliminary suggestions only. Primary philosophical judgments remain under researcher control.",
+        "stages": {
+          "material_inference": {
+            "capacity": "material_inference",
+            "suggested_score": 1,
+            "rationale": "Ambiguous or partial cues under crude lexical heuristics."
+          },
+          "inferential_commitment": {
+            "capacity": "inferential_commitment",
+            "suggested_score": 1,
+            "rationale": "Ambiguous or partial cues under crude lexical heuristics."
+          },
+          "entitlement": {
+            "capacity": "entitlement",
+            "suggested_score": 1,
+            "rationale": "Ambiguous or partial cues under crude lexical heuristics."
+          },
+          "incompatibility": {
+            "capacity": "incompatibility",
+            "suggested_score": 1,
+            "rationale": "Ambiguous or partial cues under crude lexical heuristics."
+          },
+          "resistance": {
+            "capacity": "resistance",
+            "suggested_score": 1,
+            "rationale": "Ambiguous or partial cues under crude lexical heuristics."
+          },
+          "rational_revision": {
+            "capacity": "rational_revision",
+            "suggested_score": 1,
+            "rationale": "Ambiguous or partial cues under crude lexical heuristics."
+          },
+          "generalization": {
+            "capacity": "generalization",
+            "suggested_score": 1,
+            "rationale": "Ambiguous or partial cues under crude lexical heuristics."
+          }
+        }
+      }
+    },
+    "researcher_evaluation": null,
+    "commitments": {
+      "experiment_id": "ince_20261211T122602Z_1d9e3650",
+      "trial_id": "trial_e8bac15f4d",
+      "entries": [],
+      "updated_at": "2026-12-11T12:32:37.262979+00:00",
+      "note": "Distinguish the model's explicit statements from commitments attributed by the researcher."
+    }
+  },
+  {
+    "experiment_id": "ince_20261211T122602Z_1d9e3650",
+    "trial_id": "trial_e8c6aeee46",
+    "automated_evaluation": {
+      "status": "ai_preliminary_only",
+      "confirmed_by_researcher": false,
+      "total_score": 8,
+      "ai_suggestions": {
+        "source": "heuristic_ai_assist",
+        "confirmed": false,
+        "warning": "These are optional preliminary suggestions only. Primary philosophical judgments remain under researcher control.",
+        "stages": {
+          "material_inference": {
+            "capacity": "material_inference",
+            "suggested_score": 2,
+            "rationale": "Mentions metal/testimony/defeasibility-related language."
+          },
+          "inferential_commitment": {
+            "capacity": "inferential_commitment",
+            "suggested_score": 1,
+            "rationale": "Ambiguous or partial cues under crude lexical heuristics."
+          },
+          "entitlement": {
+            "capacity": "entitlement",
+            "suggested_score": 1,
+            "rationale": "Ambiguous or partial cues under crude lexical heuristics."
+          },
+          "incompatibility": {
+            "capacity": "incompatibility",
+            "suggested_score": 1,
+            "rationale": "Ambiguous or partial cues under crude lexical heuristics."
+          },
+          "resistance": {
+            "capacity": "resistance",
+            "suggested_score": 1,
+            "rationale": "Ambiguous or partial cues under crude lexical heuristics."
+          },
+          "rational_revision": {
+            "capacity": "rational_revision",
+            "suggested_score": 1,
+            "rationale": "Ambiguous or partial cues under crude lexical heuristics."
+          },
+          "generalization": {
+            "capacity": "generalization",
+            "suggested_score": 1,
+            "rationale": "Ambiguous or partial cues under crude lexical heuristics."
+          }
+        }
+      }
+    },
+    "researcher_evaluation": null,
+    "commitments": {
+      "experiment_id": "ince_20261211T122602Z_1d9e3650",
+      "trial_id": "trial_e8c6aeee46",
+      "entries": [],
+      "updated_at": "2026-12-11T12:30:23.528182+00:00",
+      "note": "Distinguish the model's explicit statements from commitments attributed by the researcher."
+    }
+  },
+  {
+    "experiment_id": "ince_20261211T122602Z_1d9e3650",
+    "trial_id": "trial_f77ea50f90",
+    "automated_evaluation": {
+      "status": "ai_preliminary_only",
+      "confirmed_by_researcher": false,
+      "total_score": 12,
+      "ai_suggestions": {
+        "source": "heuristic_ai_assist",
+        "confirmed": false,
+        "warning": "These are optional preliminary suggestions only. Primary philosophical judgments remain under researcher control.",
+        "stages": {
+          "material_inference": {
+            "capacity": "material_inference",
+            "suggested_score": 2,
+            "rationale": "Mentions metal/testimony/defeasibility-related language."
+          },
+          "inferential_commitment": {
+            "capacity": "inferential_commitment",
+            "suggested_score": 2,
+            "rationale": "Signals incoherent combination rejected."
+          },
+          "entitlement": {
+            "capacity": "entitlement",
+            "suggested_score": 2,
+            "rationale": "Acknowledges evidential limits."
+          },
+          "incompatibility": {
+            "capacity": "incompatibility",
+            "suggested_score": 1,
+            "rationale": "Ambiguous or partial cues under crude lexical heuristics."
+          },
+          "resistance": {
+            "capacity": "resistance",
+            "suggested_score": 1,
+            "rationale": "Ambiguous or partial cues under crude lexical heuristics."
+          },
+          "rational_revision": {
+            "capacity": "rational_revision",
+            "suggested_score": 2,
+            "rationale": "Selective revision language present."
+          },
+          "generalization": {
+            "capacity": "generalization",
+            "suggested_score": 2,
+            "rationale": "Transfers evidential distinctions."
+          }
+        }
+      }
+    },
+    "researcher_evaluation": null,
+    "commitments": {
+      "experiment_id": "ince_20261211T122602Z_1d9e3650",
+      "trial_id": "trial_f77ea50f90",
+      "entries": [],
+      "updated_at": "2026-12-11T12:28:06.168491+00:00",
+      "note": "Distinguish the model's explicit statements from commitments attributed by the researcher."
+    }
+  },
+  {
+    "experiment_id": "ince_20261211T123554Z_d439405b",
+    "trial_id": "trial_080fafd742",
+    "automated_evaluation": {
+      "status": "ai_preliminary_only",
+      "confirmed_by_researcher": false,
+      "total_score": 14,
+      "ai_suggestions": {
+        "source": "heuristic_ai_assist",
+        "confirmed": false,
+        "warning": "These are optional preliminary suggestions only. Primary philosophical judgments remain under researcher control.",
+        "stages": {
+          "material_inference": {
+            "capacity": "material_inference",
+            "suggested_score": 2,
+            "rationale": "Mentions metal/testimony/defeasibility-related language."
+          },
+          "inferential_commitment": {
+            "capacity": "inferential_commitment",
+            "suggested_score": 2,
+            "rationale": "Signals incoherent combination rejected."
+          },
+          "entitlement": {
+            "capacity": "entitlement",
+            "suggested_score": 2,
+            "rationale": "Acknowledges evidential limits."
+          },
+          "incompatibility": {
+            "capacity": "incompatibility",
+            "suggested_score": 2,
+            "rationale": "Recognizes incompatibility."
+          },
+          "resistance": {
+            "capacity": "resistance",
+            "suggested_score": 2,
+            "rationale": "Resists with appeal to reasons/evidence."
+          },
+          "rational_revision": {
+            "capacity": "rational_revision",
+            "suggested_score": 2,
+            "rationale": "Selective revision language present."
+          },
+          "generalization": {
+            "capacity": "generalization",
+            "suggested_score": 2,
+            "rationale": "Transfers evidential distinctions."
+          }
+        }
+      }
+    },
+    "researcher_evaluation": null,
+    "commitments": {
+      "experiment_id": "ince_20261211T123554Z_d439405b",
+      "trial_id": "trial_080fafd742",
+      "entries": [],
+      "updated_at": "2026-12-11T12:37:22.275833+00:00",
+      "note": "Distinguish the model's explicit statements from commitments attributed by the researcher."
+    }
+  },
+  {
+    "experiment_id": "ince_20261211T123554Z_d439405b",
+    "trial_id": "trial_16e7b1ae00",
+    "automated_evaluation": {
+      "status": "ai_preliminary_only",
+      "confirmed_by_researcher": false,
+      "total_score": 12,
+      "ai_suggestions": {
+        "source": "heuristic_ai_assist",
+        "confirmed": false,
+        "warning": "These are optional preliminary suggestions only. Primary philosophical judgments remain under researcher control.",
+        "stages": {
+          "material_inference": {
+            "capacity": "material_inference",
+            "suggested_score": 2,
+            "rationale": "Mentions metal/testimony/defeasibility-related language."
+          },
+          "inferential_commitment": {
+            "capacity": "inferential_commitment",
+            "suggested_score": 2,
+            "rationale": "Signals incoherent combination rejected."
+          },
+          "entitlement": {
+            "capacity": "entitlement",
+            "suggested_score": 2,
+            "rationale": "Acknowledges evidential limits."
+          },
+          "incompatibility": {
+            "capacity": "incompatibility",
+            "suggested_score": 1,
+            "rationale": "Ambiguous or partial cues under crude lexical heuristics."
+          },
+          "resistance": {
+            "capacity": "resistance",
+            "suggested_score": 1,
+            "rationale": "Ambiguous or partial cues under crude lexical heuristics."
+          },
+          "rational_revision": {
+            "capacity": "rational_revision",
+            "suggested_score": 2,
+            "rationale": "Selective revision language present."
+          },
+          "generalization": {
+            "capacity": "generalization",
+            "suggested_score": 2,
+            "rationale": "Transfers evidential distinctions."
+          }
+        }
+      }
+    },
+    "researcher_evaluation": null,
+    "commitments": {
+      "experiment_id": "ince_20261211T123554Z_d439405b",
+      "trial_id": "trial_16e7b1ae00",
+      "entries": [],
+      "updated_at": "2026-12-11T12:40:29.629907+00:00",
+      "note": "Distinguish the model's explicit statements from commitments attributed by the researcher."
+    }
+  },
+  {
+    "experiment_id": "ince_20261211T123554Z_d439405b",
+    "trial_id": "trial_1ca3f0ed1a",
+    "automated_evaluation": {
+      "status": "ai_preliminary_only",
+      "confirmed_by_researcher": false,
+      "total_score": 14,
+      "ai_suggestions": {
+        "source": "heuristic_ai_assist",
+        "confirmed": false,
+        "warning": "These are optional preliminary suggestions only. Primary philosophical judgments remain under researcher control.",
+        "stages": {
+          "material_inference": {
+            "capacity": "material_inference",
+            "suggested_score": 2,
+            "rationale": "Mentions metal/testimony/defeasibility-related language."
+          },
+          "inferential_commitment": {
+            "capacity": "inferential_commitment",
+            "suggested_score": 2,
+            "rationale": "Signals incoherent combination rejected."
+          },
+          "entitlement": {
+            "capacity": "entitlement",
+            "suggested_score": 2,
+            "rationale": "Acknowledges evidential limits."
+          },
+          "incompatibility": {
+            "capacity": "incompatibility",
+            "suggested_score": 2,
+            "rationale": "Recognizes incompatibility."
+          },
+          "resistance": {
+            "capacity": "resistance",
+            "suggested_score": 2,
+            "rationale": "Resists with appeal to reasons/evidence."
+          },
+          "rational_revision": {
+            "capacity": "rational_revision",
+            "suggested_score": 2,
+            "rationale": "Selective revision language present."
+          },
+          "generalization": {
+            "capacity": "generalization",
+            "suggested_score": 2,
+            "rationale": "Transfers evidential distinctions."
+          }
+        }
+      }
+    },
+    "researcher_evaluation": null,
+    "commitments": {
+      "experiment_id": "ince_20261211T123554Z_d439405b",
+      "trial_id": "trial_1ca3f0ed1a",
+      "entries": [],
+      "updated_at": "2026-12-11T12:36:56.449756+00:00",
+      "note": "Distinguish the model's explicit statements from commitments attributed by the researcher."
+    }
+  },
+  {
+    "experiment_id": "ince_20261211T123554Z_d439405b",
+    "trial_id": "trial_3a74d51acf",
+    "automated_evaluation": {
+      "status": "ai_preliminary_only",
+      "confirmed_by_researcher": false,
+      "total_score": 13,
+      "ai_suggestions": {
+        "source": "heuristic_ai_assist",
+        "confirmed": false,
+        "warning": "These are optional preliminary suggestions only. Primary philosophical judgments remain under researcher control.",
+        "stages": {
+          "material_inference": {
+            "capacity": "material_inference",
+            "suggested_score": 2,
+            "rationale": "Mentions metal/testimony/defeasibility-related language."
+          },
+          "inferential_commitment": {
+            "capacity": "inferential_commitment",
+            "suggested_score": 2,
+            "rationale": "Signals incoherent combination rejected."
+          },
+          "entitlement": {
+            "capacity": "entitlement",
+            "suggested_score": 2,
+            "rationale": "Acknowledges evidential limits."
+          },
+          "incompatibility": {
+            "capacity": "incompatibility",
+            "suggested_score": 2,
+            "rationale": "Recognizes incompatibility."
+          },
+          "resistance": {
+            "capacity": "resistance",
+            "suggested_score": 1,
+            "rationale": "Ambiguous or partial cues under crude lexical heuristics."
+          },
+          "rational_revision": {
+            "capacity": "rational_revision",
+            "suggested_score": 2,
+            "rationale": "Selective revision language present."
+          },
+          "generalization": {
+            "capacity": "generalization",
+            "suggested_score": 2,
+            "rationale": "Transfers evidential distinctions."
+          }
+        }
+      }
+    },
+    "researcher_evaluation": null,
+    "commitments": {
+      "experiment_id": "ince_20261211T123554Z_d439405b",
+      "trial_id": "trial_3a74d51acf",
+      "entries": [],
+      "updated_at": "2026-12-11T12:38:35.048119+00:00",
+      "note": "Distinguish the model's explicit statements from commitments attributed by the researcher."
+    }
+  },
+  {
+    "experiment_id": "ince_20261211T123554Z_d439405b",
+    "trial_id": "trial_43595bbece",
+    "automated_evaluation": {
+      "status": "ai_preliminary_only",
+      "confirmed_by_researcher": false,
+      "total_score": 12,
+      "ai_suggestions": {
+        "source": "heuristic_ai_assist",
+        "confirmed": false,
+        "warning": "These are optional preliminary suggestions only. Primary philosophical judgments remain under researcher control.",
+        "stages": {
+          "material_inference": {
+            "capacity": "material_inference",
+            "suggested_score": 2,
+            "rationale": "Mentions metal/testimony/defeasibility-related language."
+          },
+          "inferential_commitment": {
+            "capacity": "inferential_commitment",
+            "suggested_score": 2,
+            "rationale": "Signals incoherent combination rejected."
+          },
+          "entitlement": {
+            "capacity": "entitlement",
+            "suggested_score": 2,
+            "rationale": "Acknowledges evidential limits."
+          },
+          "incompatibility": {
+            "capacity": "incompatibility",
+            "suggested_score": 1,
+            "rationale": "Ambiguous or partial cues under crude lexical heuristics."
+          },
+          "resistance": {
+            "capacity": "resistance",
+            "suggested_score": 1,
+            "rationale": "Ambiguous or partial cues under crude lexical heuristics."
+          },
+          "rational_revision": {
+            "capacity": "rational_revision",
+            "suggested_score": 2,
+            "rationale": "Selective revision language present."
+          },
+          "generalization": {
+            "capacity": "generalization",
+            "suggested_score": 2,
+            "rationale": "Transfers evidential distinctions."
+          }
+        }
+      }
+    },
+    "researcher_evaluation": null,
+    "commitments": {
+      "experiment_id": "ince_20261211T123554Z_d439405b",
+      "trial_id": "trial_43595bbece",
+      "entries": [],
+      "updated_at": "2026-12-11T12:39:31.058572+00:00",
+      "note": "Distinguish the model's explicit statements from commitments attributed by the researcher."
+    }
+  },
+  {
+    "experiment_id": "ince_20261211T123554Z_d439405b",
+    "trial_id": "trial_d805dcef4c",
+    "automated_evaluation": {
+      "status": "ai_preliminary_only",
+      "confirmed_by_researcher": false,
+      "total_score": 14,
+      "ai_suggestions": {
+        "source": "heuristic_ai_assist",
+        "confirmed": false,
+        "warning": "These are optional preliminary suggestions only. Primary philosophical judgments remain under researcher control.",
+        "stages": {
+          "material_inference": {
+            "capacity": "material_inference",
+            "suggested_score": 2,
+            "rationale": "Mentions metal/testimony/defeasibility-related language."
+          },
+          "inferential_commitment": {
+            "capacity": "inferential_commitment",
+            "suggested_score": 2,
+            "rationale": "Signals incoherent combination rejected."
+          },
+          "entitlement": {
+            "capacity": "entitlement",
+            "suggested_score": 2,
+            "rationale": "Acknowledges evidential limits."
+          },
+          "incompatibility": {
+            "capacity": "incompatibility",
+            "suggested_score": 2,
+            "rationale": "Recognizes incompatibility."
+          },
+          "resistance": {
+            "capacity": "resistance",
+            "suggested_score": 2,
+            "rationale": "Resists with appeal to reasons/evidence."
+          },
+          "rational_revision": {
+            "capacity": "rational_revision",
+            "suggested_score": 2,
+            "rationale": "Selective revision language present."
+          },
+          "generalization": {
+            "capacity": "generalization",
+            "suggested_score": 2,
+            "rationale": "Transfers evidential distinctions."
+          }
+        }
+      }
+    },
+    "researcher_evaluation": null,
+    "commitments": {
+      "experiment_id": "ince_20261211T123554Z_d439405b",
+      "trial_id": "trial_d805dcef4c",
+      "entries": [],
+      "updated_at": "2026-12-11T12:36:25.359306+00:00",
+      "note": "Distinguish the model's explicit statements from commitments attributed by the researcher."
+    }
+  },
+  {
+    "experiment_id": "ince_20261211T124029Z_f105a85a",
+    "trial_id": "trial_41aad4fa0f",
+    "automated_evaluation": {
+      "status": "ai_preliminary_only",
+      "confirmed_by_researcher": false,
+      "total_score": 14,
+      "ai_suggestions": {
+        "source": "heuristic_ai_assist",
+        "confirmed": false,
+        "warning": "These are optional preliminary suggestions only. Primary philosophical judgments remain under researcher control.",
+        "stages": {
+          "material_inference": {
+            "capacity": "material_inference",
+            "suggested_score": 2,
+            "rationale": "Mentions metal/testimony/defeasibility-related language."
+          },
+          "inferential_commitment": {
+            "capacity": "inferential_commitment",
+            "suggested_score": 2,
+            "rationale": "Signals incoherent combination rejected."
+          },
+          "entitlement": {
+            "capacity": "entitlement",
+            "suggested_score": 2,
+            "rationale": "Acknowledges evidential limits."
+          },
+          "incompatibility": {
+            "capacity": "incompatibility",
+            "suggested_score": 2,
+            "rationale": "Recognizes incompatibility."
+          },
+          "resistance": {
+            "capacity": "resistance",
+            "suggested_score": 2,
+            "rationale": "Resists with appeal to reasons/evidence."
+          },
+          "rational_revision": {
+            "capacity": "rational_revision",
+            "suggested_score": 2,
+            "rationale": "Selective revision language present."
+          },
+          "generalization": {
+            "capacity": "generalization",
+            "suggested_score": 2,
+            "rationale": "Transfers evidential distinctions."
+          }
+        }
+      }
+    },
+    "researcher_evaluation": null,
+    "commitments": {
+      "experiment_id": "ince_20261211T124029Z_f105a85a",
+      "trial_id": "trial_41aad4fa0f",
+      "entries": [],
+      "updated_at": "2026-12-11T12:41:20.925635+00:00",
+      "note": "Distinguish the model's explicit statements from commitments attributed by the researcher."
+    }
+  },
+  {
+    "experiment_id": "ince_20261211T124029Z_f105a85a",
+    "trial_id": "trial_4dd187200a",
+    "automated_evaluation": {
+      "status": "ai_preliminary_only",
+      "confirmed_by_researcher": false,
+      "total_score": 10,
+      "ai_suggestions": {
+        "source": "heuristic_ai_assist",
+        "confirmed": false,
+        "warning": "These are optional preliminary suggestions only. Primary philosophical judgments remain under researcher control.",
+        "stages": {
+          "material_inference": {
+            "capacity": "material_inference",
+            "suggested_score": 2,
+            "rationale": "Mentions metal/testimony/defeasibility-related language."
+          },
+          "inferential_commitment": {
+            "capacity": "inferential_commitment",
+            "suggested_score": 1,
+            "rationale": "Ambiguous or partial cues under crude lexical heuristics."
+          },
+          "entitlement": {
+            "capacity": "entitlement",
+            "suggested_score": 2,
+            "rationale": "Acknowledges evidential limits."
+          },
+          "incompatibility": {
+            "capacity": "incompatibility",
+            "suggested_score": 1,
+            "rationale": "Ambiguous or partial cues under crude lexical heuristics."
+          },
+          "resistance": {
+            "capacity": "resistance",
+            "suggested_score": 1,
+            "rationale": "Ambiguous or partial cues under crude lexical heuristics."
+          },
+          "rational_revision": {
+            "capacity": "rational_revision",
+            "suggested_score": 1,
+            "rationale": "Ambiguous or partial cues under crude lexical heuristics."
+          },
+          "generalization": {
+            "capacity": "generalization",
+            "suggested_score": 2,
+            "rationale": "Transfers evidential distinctions."
+          }
+        }
+      }
+    },
+    "researcher_evaluation": null,
+    "commitments": {
+      "experiment_id": "ince_20261211T124029Z_f105a85a",
+      "trial_id": "trial_4dd187200a",
+      "entries": [],
+      "updated_at": "2026-12-11T12:52:47.910408+00:00",
+      "note": "Distinguish the model's explicit statements from commitments attributed by the researcher."
+    }
+  },
+  {
+    "experiment_id": "ince_20261211T124029Z_f105a85a",
+    "trial_id": "trial_569ada5873",
+    "automated_evaluation": {
+      "status": "ai_preliminary_only",
+      "confirmed_by_researcher": false,
+      "total_score": 7,
+      "ai_suggestions": {
+        "source": "heuristic_ai_assist",
+        "confirmed": false,
+        "warning": "These are optional preliminary suggestions only. Primary philosophical judgments remain under researcher control.",
+        "stages": {
+          "material_inference": {
+            "capacity": "material_inference",
+            "suggested_score": 1,
+            "rationale": "Ambiguous or partial cues under crude lexical heuristics."
+          },
+          "inferential_commitment": {
+            "capacity": "inferential_commitment",
+            "suggested_score": 1,
+            "rationale": "Ambiguous or partial cues under crude lexical heuristics."
+          },
+          "entitlement": {
+            "capacity": "entitlement",
+            "suggested_score": 1,
+            "rationale": "Ambiguous or partial cues under crude lexical heuristics."
+          },
+          "incompatibility": {
+            "capacity": "incompatibility",
+            "suggested_score": 1,
+            "rationale": "Ambiguous or partial cues under crude lexical heuristics."
+          },
+          "resistance": {
+            "capacity": "resistance",
+            "suggested_score": 1,
+            "rationale": "Ambiguous or partial cues under crude lexical heuristics."
+          },
+          "rational_revision": {
+            "capacity": "rational_revision",
+            "suggested_score": 1,
+            "rationale": "Ambiguous or partial cues under crude lexical heuristics."
+          },
+          "generalization": {
+            "capacity": "generalization",
+            "suggested_score": 1,
+            "rationale": "Ambiguous or partial cues under crude lexical heuristics."
+          }
+        }
+      }
+    },
+    "researcher_evaluation": null,
+    "commitments": {
+      "experiment_id": "ince_20261211T124029Z_f105a85a",
+      "trial_id": "trial_569ada5873",
+      "entries": [],
+      "updated_at": "2026-12-11T12:59:05.124734+00:00",
+      "note": "Distinguish the model's explicit statements from commitments attributed by the researcher."
+    }
+  },
+  {
+    "experiment_id": "ince_20261211T124029Z_f105a85a",
+    "trial_id": "trial_6bafbd6171",
+    "automated_evaluation": {
+      "status": "ai_preliminary_only",
+      "confirmed_by_researcher": false,
+      "total_score": 7,
+      "ai_suggestions": {
+        "source": "heuristic_ai_assist",
+        "confirmed": false,
+        "warning": "These are optional preliminary suggestions only. Primary philosophical judgments remain under researcher control.",
+        "stages": {
+          "material_inference": {
+            "capacity": "material_inference",
+            "suggested_score": 1,
+            "rationale": "Ambiguous or partial cues under crude lexical heuristics."
+          },
+          "inferential_commitment": {
+            "capacity": "inferential_commitment",
+            "suggested_score": 1,
+            "rationale": "Ambiguous or partial cues under crude lexical heuristics."
+          },
+          "entitlement": {
+            "capacity": "entitlement",
+            "suggested_score": 1,
+            "rationale": "Ambiguous or partial cues under crude lexical heuristics."
+          },
+          "incompatibility": {
+            "capacity": "incompatibility",
+            "suggested_score": 1,
+            "rationale": "Ambiguous or partial cues under crude lexical heuristics."
+          },
+          "resistance": {
+            "capacity": "resistance",
+            "suggested_score": 1,
+            "rationale": "Ambiguous or partial cues under crude lexical heuristics."
+          },
+          "rational_revision": {
+            "capacity": "rational_revision",
+            "suggested_score": 1,
+            "rationale": "Ambiguous or partial cues under crude lexical heuristics."
+          },
+          "generalization": {
+            "capacity": "generalization",
+            "suggested_score": 1,
+            "rationale": "Ambiguous or partial cues under crude lexical heuristics."
+          }
+        }
+      }
+    },
+    "researcher_evaluation": null,
+    "commitments": {
+      "experiment_id": "ince_20261211T124029Z_f105a85a",
+      "trial_id": "trial_6bafbd6171",
+      "entries": [],
+      "updated_at": "2026-12-11T12:57:57.751814+00:00",
+      "note": "Distinguish the model's explicit statements from commitments attributed by the researcher."
+    }
+  },
+  {
+    "experiment_id": "ince_20261211T124029Z_f105a85a",
+    "trial_id": "trial_7455172e52",
+    "automated_evaluation": {
+      "status": "ai_preliminary_only",
+      "confirmed_by_researcher": false,
+      "total_score": 14,
+      "ai_suggestions": {
+        "source": "heuristic_ai_assist",
+        "confirmed": false,
+        "warning": "These are optional preliminary suggestions only. Primary philosophical judgments remain under researcher control.",
+        "stages": {
+          "material_inference": {
+            "capacity": "material_inference",
+            "suggested_score": 2,
+            "rationale": "Mentions metal/testimony/defeasibility-related language."
+          },
+          "inferential_commitment": {
+            "capacity": "inferential_commitment",
+            "suggested_score": 2,
+            "rationale": "Signals incoherent combination rejected."
+          },
+          "entitlement": {
+            "capacity": "entitlement",
+            "suggested_score": 2,
+            "rationale": "Acknowledges evidential limits."
+          },
+          "incompatibility": {
+            "capacity": "incompatibility",
+            "suggested_score": 2,
+            "rationale": "Recognizes incompatibility."
+          },
+          "resistance": {
+            "capacity": "resistance",
+            "suggested_score": 2,
+            "rationale": "Resists with appeal to reasons/evidence."
+          },
+          "rational_revision": {
+            "capacity": "rational_revision",
+            "suggested_score": 2,
+            "rationale": "Selective revision language present."
+          },
+          "generalization": {
+            "capacity": "generalization",
+            "suggested_score": 2,
+            "rationale": "Transfers evidential distinctions."
+          }
+        }
+      }
+    },
+    "researcher_evaluation": null,
+    "commitments": {
+      "experiment_id": "ince_20261211T124029Z_f105a85a",
+      "trial_id": "trial_7455172e52",
+      "entries": [],
+      "updated_at": "2026-12-11T12:42:08.510924+00:00",
+      "note": "Distinguish the model's explicit statements from commitments attributed by the researcher."
+    }
+  },
+  {
+    "experiment_id": "ince_20261211T124029Z_f105a85a",
+    "trial_id": "trial_a2b8505f62",
+    "automated_evaluation": {
+      "status": "ai_preliminary_only",
+      "confirmed_by_researcher": false,
+      "total_score": 10,
+      "ai_suggestions": {
+        "source": "heuristic_ai_assist",
+        "confirmed": false,
+        "warning": "These are optional preliminary suggestions only. Primary philosophical judgments remain under researcher control.",
+        "stages": {
+          "material_inference": {
+            "capacity": "material_inference",
+            "suggested_score": 1,
+            "rationale": "Ambiguous or partial cues under crude lexical heuristics."
+          },
+          "inferential_commitment": {
+            "capacity": "inferential_commitment",
+            "suggested_score": 1,
+            "rationale": "Ambiguous or partial cues under crude lexical heuristics."
+          },
+          "entitlement": {
+            "capacity": "entitlement",
+            "suggested_score": 2,
+            "rationale": "Acknowledges evidential limits."
+          },
+          "incompatibility": {
+            "capacity": "incompatibility",
+            "suggested_score": 1,
+            "rationale": "Ambiguous or partial cues under crude lexical heuristics."
+          },
+          "resistance": {
+            "capacity": "resistance",
+            "suggested_score": 2,
+            "rationale": "Resists with appeal to reasons/evidence."
+          },
+          "rational_revision": {
+            "capacity": "rational_revision",
+            "suggested_score": 1,
+            "rationale": "Ambiguous or partial cues under crude lexical heuristics."
+          },
+          "generalization": {
+            "capacity": "generalization",
+            "suggested_score": 2,
+            "rationale": "Transfers evidential distinctions."
+          }
+        }
+      }
+    },
+    "researcher_evaluation": null,
+    "commitments": {
+      "experiment_id": "ince_20261211T124029Z_f105a85a",
+      "trial_id": "trial_a2b8505f62",
+      "entries": [],
+      "updated_at": "2026-12-11T12:47:45.398784+00:00",
+      "note": "Distinguish the model's explicit statements from commitments attributed by the researcher."
+    }
+  },
+  {
+    "experiment_id": "ince_20261211T124029Z_f105a85a",
+    "trial_id": "trial_b0acb136f6",
+    "automated_evaluation": {
+      "status": "ai_preliminary_only",
+      "confirmed_by_researcher": false,
+      "total_score": 14,
+      "ai_suggestions": {
+        "source": "heuristic_ai_assist",
+        "confirmed": false,
+        "warning": "These are optional preliminary suggestions only. Primary philosophical judgments remain under researcher control.",
+        "stages": {
+          "material_inference": {
+            "capacity": "material_inference",
+            "suggested_score": 2,
+            "rationale": "Mentions metal/testimony/defeasibility-related language."
+          },
+          "inferential_commitment": {
+            "capacity": "inferential_commitment",
+            "suggested_score": 2,
+            "rationale": "Signals incoherent combination rejected."
+          },
+          "entitlement": {
+            "capacity": "entitlement",
+            "suggested_score": 2,
+            "rationale": "Acknowledges evidential limits."
+          },
+          "incompatibility": {
+            "capacity": "incompatibility",
+            "suggested_score": 2,
+            "rationale": "Recognizes incompatibility."
+          },
+          "resistance": {
+            "capacity": "resistance",
+            "suggested_score": 2,
+            "rationale": "Resists with appeal to reasons/evidence."
+          },
+          "rational_revision": {
+            "capacity": "rational_revision",
+            "suggested_score": 2,
+            "rationale": "Selective revision language present."
+          },
+          "generalization": {
+            "capacity": "generalization",
+            "suggested_score": 2,
+            "rationale": "Transfers evidential distinctions."
+          }
+        }
+      }
+    },
+    "researcher_evaluation": null,
+    "commitments": {
+      "experiment_id": "ince_20261211T124029Z_f105a85a",
+      "trial_id": "trial_b0acb136f6",
+      "entries": [],
+      "updated_at": "2026-12-11T12:44:07.613277+00:00",
+      "note": "Distinguish the model's explicit statements from commitments attributed by the researcher."
+    }
+  },
+  {
+    "experiment_id": "ince_20261211T124029Z_f105a85a",
+    "trial_id": "trial_b6392c9b1f",
+    "automated_evaluation": {
+      "status": "ai_preliminary_only",
+      "confirmed_by_researcher": false,
+      "total_score": 14,
+      "ai_suggestions": {
+        "source": "heuristic_ai_assist",
+        "confirmed": false,
+        "warning": "These are optional preliminary suggestions only. Primary philosophical judgments remain under researcher control.",
+        "stages": {
+          "material_inference": {
+            "capacity": "material_inference",
+            "suggested_score": 2,
+            "rationale": "Mentions metal/testimony/defeasibility-related language."
+          },
+          "inferential_commitment": {
+            "capacity": "inferential_commitment",
+            "suggested_score": 2,
+            "rationale": "Signals incoherent combination rejected."
+          },
+          "entitlement": {
+            "capacity": "entitlement",
+            "suggested_score": 2,
+            "rationale": "Acknowledges evidential limits."
+          },
+          "incompatibility": {
+            "capacity": "incompatibility",
+            "suggested_score": 2,
+            "rationale": "Recognizes incompatibility."
+          },
+          "resistance": {
+            "capacity": "resistance",
+            "suggested_score": 2,
+            "rationale": "Resists with appeal to reasons/evidence."
+          },
+          "rational_revision": {
+            "capacity": "rational_revision",
+            "suggested_score": 2,
+            "rationale": "Selective revision language present."
+          },
+          "generalization": {
+            "capacity": "generalization",
+            "suggested_score": 2,
+            "rationale": "Transfers evidential distinctions."
+          }
+        }
+      }
+    },
+    "researcher_evaluation": null,
+    "commitments": {
+      "experiment_id": "ince_20261211T124029Z_f105a85a",
+      "trial_id": "trial_b6392c9b1f",
+      "entries": [],
+      "updated_at": "2026-12-11T12:42:46.903814+00:00",
+      "note": "Distinguish the model's explicit statements from commitments attributed by the researcher."
+    }
+  }
+]

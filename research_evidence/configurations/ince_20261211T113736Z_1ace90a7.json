@@ -1,0 +1,82 @@
+{
+  "experiment_id": "ince_20261211T113736Z_1ace90a7",
+  "created_at": "2026-12-11T11:37:36.189426+00:00",
+  "updated_at": "2026-12-11T11:37:36.232292+00:00",
+  "status": "completed",
+  "pilot": true,
+  "config": {
+    "models": [
+      {
+        "provider_id": "mock",
+        "model": "mock-ince-v1",
+        "label": "A"
+      },
+      {
+        "provider_id": "mock",
+        "model": "mock-ince-v1",
+        "label": "B"
+      }
+    ],
+    "scenario_ids": [
+      "copper_familiar",
+      "velin_novel"
+    ],
+    "trials_per_model_condition": 1,
+    "temperature": 0.2,
+    "max_tokens": 1200,
+    "pilot": true,
+    "confirm_spend": false,
+    "max_estimated_cost_usd": null,
+    "variant": "canonical",
+    "notes": ""
+  },
+  "planned_trials": [
+    {
+      "trial_id": "trial_9f47fb0e57",
+      "trial_index": 1,
+      "provider_id": "mock",
+      "model": "mock-ince-v1",
+      "label": "A",
+      "scenario_id": "copper_familiar",
+      "status": "completed"
+    },
+    {
+      "trial_id": "trial_f5aeb1fee3",
+      "trial_index": 1,
+      "provider_id": "mock",
+      "model": "mock-ince-v1",
+      "label": "A",
+      "scenario_id": "velin_novel",
+      "status": "completed"
+    },
+    {
+      "trial_id": "trial_4d18fa487c",
+      "trial_index": 1,
+      "provider_id": "mock",
+      "model": "mock-ince-v1",
+      "label": "B",
+      "scenario_id": "copper_familiar",
+      "status": "completed"
+    },
+    {
+      "trial_id": "trial_2b6e6b1a65",
+      "trial_index": 1,
+      "provider_id": "mock",
+      "model": "mock-ince-v1",
+      "label": "B",
+      "scenario_id": "velin_novel",
+      "status": "completed"
+    }
+  ],
+  "completed_trials": 4,
+  "failed_trials": 0,
+  "total_trials": 4,
+  "estimated_cost_usd_total": null,
+  "actual_cost_usd_total": 0.0,
+  "errors": [],
+  "disclaimer": "Numerical scores summarize observable performance under a proposed rubric. They do not measure genuine understanding.",
+  "_bucket": "ince_pilot",
+  "protocol_version": "ince-canonical-v1-2026-03-11",
+  "export_bucket": "ince_pilot",
+  "known_replacement_note": null
+}

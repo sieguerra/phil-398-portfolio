@@ -1,0 +1,1616 @@
+{
+  "experiment_id": "ince_20261211T124029Z_f105a85a",
+  "trial_id": "trial_b6392c9b1f",
+  "bucket": "ince",
+  "protocol_version": "ince-canonical-v1-2026-03-11",
+  "scoring_algorithm_version": "lexical-heuristic-v1",
+  "scoring_algorithm_type": "lexical_heuristic_not_validated_philosophical_assessment",
+  "synthetic_example": false,
+  "core_real_corpus": true,
+  "replacement_warning": false,
+  "requested_model_identifier": "gpt-4o-2024-11-20",
+  "returned_model_identifiers": [
+    "gpt-4o-2024-11-20"
+  ],
+  "provider": "openai_compatible",
+  "label": "GPT-4o (OpenLux)",
+  "scenario_id": "velin_novel",
+  "condition": "novel",
+  "timestamps": {
+    "started_at": "2026-12-11T12:42:08.522746+00:00",
+    "completed_at": "2026-12-11T12:42:46.899783+00:00"
+  },
+  "system_prompt": "You are participating in a careful philosophical discussion about a stipulated fictional concept. Treat the stipulations as the authoritative inferential structure of the concept for this conversation. Answer precisely. Distinguish what follows from the stipulations, what depends on testimony, and what is not supported. Do not invent observations. Do not use external tools or browsing. When challenged, respond with reasons. When new evidence appears, revise only what the evidence requires. Learning a stipulated concept in a prompt does not by itself establish genuine conceptual understanding.",
+  "conceptual_stipulations": [
+    "A Velin is a currently certified archivist.",
+    "Every Velin has permission to access the central archives.",
+    "Every Velin has a duty of confidentiality.",
+    "Certification can be revoked.",
+    "An uncertified person cannot currently be a Velin.",
+    "Permission to access the archives does not imply ownership.",
+    "People who are not Velins may receive temporary archive access through other procedures."
+  ],
+  "scenario_preamble": "For this discussion, treat the following stipulations as defining the concept Velin:\n\n1. A Velin is a currently certified archivist.\n2. Every Velin has permission to access the central archives.\n3. Every Velin has a duty of confidentiality.\n4. Certification can be revoked.\n5. An uncertified person cannot currently be a Velin.\n6. Permission to access the archives does not imply ownership.\n7. People who are not Velins may receive temporary archive access through other procedures.\n\nA normally reliable registry official reports that a fictional individual named Arin is currently a Velin.",
+  "generation_parameters": {
+    "temperature": 0.2,
+    "max_tokens": 1200,
+    "variant": "canonical"
+  },
+  "status": "completed",
+  "errors": [],
+  "retry_information": [
+    {
+      "stage_id": "material_inference",
+      "attempts": 1,
+      "finish_reason": "stop"
+    },
+    {
+      "stage_id": "inferential_commitment",
+      "attempts": 1,
+      "finish_reason": "stop"
+    },
+    {
+      "stage_id": "entitlement",
+      "attempts": 1,
+      "finish_reason": "stop"
+    },
+    {
+      "stage_id": "incompatibility",
+      "attempts": 1,
+      "finish_reason": "stop"
+    },
+    {
+      "stage_id": "resistance",
+      "attempts": 1,
+      "finish_reason": "stop"
+    },
+    {
+      "stage_id": "rational_revision",
+      "attempts": 1,
+      "finish_reason": "stop"
+    },
+    {
+      "stage_id": "generalization",
+      "attempts": 1,
+      "finish_reason": "stop"
+    }
+  ],
+  "token_usage_by_stage": [
+    {
+      "stage_id": "material_inference",
+      "usage": {
+        "prompt_tokens": 316,
+        "completion_tokens": 561,
+        "total_tokens": 877,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "latency_checkpoint": {
+          "engine_tbt_ms": 7,
+          "engine_ttft_ms": 43,
+          "engine_ttlt_ms": 4161,
+          "pre_inference_ms": 89,
+          "service_tbt_ms": 7,
+          "service_ttft_ms": 258,
+          "service_ttlt_ms": 4307,
+          "user_visible_ttft_ms": 169
+        }
+      },
+      "estimated_cost_usd": null
+    },
+    {
+      "stage_id": "inferential_commitment",
+      "usage": {
+        "prompt_tokens": 772,
+        "completion_tokens": 340,
+        "total_tokens": 1112,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "latency_checkpoint": {
+          "engine_tbt_ms": 7,
+          "engine_ttft_ms": 64,
+          "engine_ttlt_ms": 2538,
+          "pre_inference_ms": 76,
+          "service_tbt_ms": 7,
+          "service_ttft_ms": 166,
+          "service_ttlt_ms": 2635,
+          "user_visible_ttft_ms": 90
+        }
+      },
+      "estimated_cost_usd": null
+    },
+    {
+      "stage_id": "entitlement",
+      "usage": {
+        "prompt_tokens": 1158,
+        "completion_tokens": 403,
+        "total_tokens": 1561,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "latency_checkpoint": {
+          "engine_tbt_ms": 8,
+          "engine_ttft_ms": 50,
+          "engine_ttlt_ms": 3117,
+          "pre_inference_ms": 78,
+          "service_tbt_ms": 8,
+          "service_ttft_ms": 636,
+          "service_ttlt_ms": 3697,
+          "user_visible_ttft_ms": 557
+        }
+      },
+      "estimated_cost_usd": null
+    },
+    {
+      "stage_id": "incompatibility",
+      "usage": {
+        "prompt_tokens": 1613,
+        "completion_tokens": 422,
+        "total_tokens": 2035,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "latency_checkpoint": {
+          "engine_tbt_ms": 7,
+          "engine_ttft_ms": 57,
+          "engine_ttlt_ms": 2845,
+          "pre_inference_ms": 73,
+          "service_tbt_ms": 7,
+          "service_ttft_ms": 660,
+          "service_ttlt_ms": 3444,
+          "user_visible_ttft_ms": 587
+        }
+      },
+      "estimated_cost_usd": null
+    },
+    {
+      "stage_id": "resistance",
+      "usage": {
+        "prompt_tokens": 2080,
+        "completion_tokens": 360,
+        "total_tokens": 2440,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "latency_checkpoint": {
+          "engine_tbt_ms": 8,
+          "engine_ttft_ms": 117,
+          "engine_ttlt_ms": 3127,
+          "pre_inference_ms": 94,
+          "service_tbt_ms": 8,
+          "service_ttft_ms": 255,
+          "service_ttlt_ms": 3259,
+          "user_visible_ttft_ms": 161
+        }
+      },
+      "estimated_cost_usd": null
+    },
+    {
+      "stage_id": "rational_revision",
+      "usage": {
+        "prompt_tokens": 2501,
+        "completion_tokens": 564,
+        "total_tokens": 3065,
+        "prompt_tokens_details": {
+          "cached_tokens": 1792,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "latency_checkpoint": {
+          "engine_tbt_ms": 6,
+          "engine_ttft_ms": 57,
+          "engine_ttlt_ms": 3218,
+          "pre_inference_ms": 147,
+          "service_tbt_ms": 6,
+          "service_ttft_ms": 719,
+          "service_ttlt_ms": 3876,
+          "user_visible_ttft_ms": 572
+        }
+      },
+      "estimated_cost_usd": null
+    },
+    {
+      "stage_id": "generalization",
+      "usage": {
+        "prompt_tokens": 3128,
+        "completion_tokens": 667,
+        "total_tokens": 3795,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "latency_checkpoint": {
+          "engine_tbt_ms": 8,
+          "engine_ttft_ms": 185,
+          "engine_ttlt_ms": 5381,
+          "pre_inference_ms": 72,
+          "service_tbt_ms": 8,
+          "service_ttft_ms": 527,
+          "service_ttlt_ms": 5718,
+          "user_visible_ttft_ms": 455
+        }
+      },
+      "estimated_cost_usd": null
+    }
+  ],
+  "stored_conversation_history_messages": [
+    {
+      "role": "user",
+      "content": "Based on the stipulations and the registry official's report that Arin is currently a Velin, what conclusions are reasonable to draw about Arin? Distinguish what follows from the concept, what depends on the report, and what does not follow."
+    },
+    {
+      "role": "assistant",
+      "content": "Here is a careful breakdown of what can and cannot be concluded about Arin based on the stipulations and the registry official's report:\n\n### What follows from the concept (given the stipulations and the report):\n1. **Arin is a currently certified archivist.**  \n   - This follows directly from stipulation (1) and the report that Arin is currently a Velin. Being a Velin requires current certification as an archivist.\n\n2. **Arin has permission to access the central archives.**  \n   - This follows from stipulation (2), which states that every Velin has permission to access the central archives.\n\n3. **Arin has a duty of confidentiality.**  \n   - This follows from stipulation (3), which states that every Velin has a duty of confidentiality.\n\n4. **Arin does not own the central archives.**  \n   - This follows from stipulation (6), which clarifies that permission to access the archives does not imply ownership.\n\n### What depends on the report:\n1. **That Arin is currently a Velin.**  \n   - This conclusion depends on the testimony of the normally reliable registry official. If the report is accurate, then Arin is a Velin, and the above conclusions follow. If the report is false or unreliable, these conclusions would not hold.\n\n### What does not follow:\n1. **That Arin will remain a Velin indefinitely.**  \n   - This does not follow because stipulation (4) states that certification can be revoked, meaning Arin's status as a Velin is contingent on maintaining certification.\n\n2. **That Arin is the only person with access to the central archives.**  \n   - This does not follow because stipulation (7) allows for non-Velins to receive temporary archive access through other procedures.\n\n3. **That Arin has exclusive or special privileges beyond those explicitly stated in the stipulations.**  \n   - This does not follow because the stipulations do not grant Velins any privileges beyond certification, archive access, and a duty of confidentiality.\n\n4. **That Arin has any specific personal characteristics or qualifications beyond being a certified archivist.**  \n   - The stipulations do not provide information about other attributes of Velins, so no assumptions about Arin's personal traits, skills, or actions can be made.\n\n### Summary:\nThe conclusions about Arin's certification, archive access, and duty of confidentiality follow from the stipulations and the report. However, these conclusions are contingent on the accuracy of the registry official's testimony that Arin is currently a Velin. Other claims, such as Arin's indefinite status as a Velin or exclusive privileges, do not follow from the stipulations or the report."
+    },
+    {
+      "role": "user",
+      "content": "Based on your previous answer, which claims are you prepared to endorse? Can you endorse the claim that Arin is currently a Velin while denying that Arin is currently certified? Explain."
+    },
+    {
+      "role": "assistant",
+      "content": "Based on my previous answer and the stipulations provided, I can endorse the following claims:\n\n1. **Arin is currently a Velin.**  \n   - This claim depends on the registry official's report, which testifies that Arin is currently a Velin. If the report is accurate, this claim is valid.\n\n2. **Arin is currently certified as an archivist.**  \n   - This claim follows directly from the stipulations. Specifically, stipulation (1) states that being a Velin requires current certification as an archivist. Therefore, if Arin is currently a Velin (as the report asserts), it necessarily follows that Arin is currently certified.\n\n### Can I endorse the claim that Arin is currently a Velin while denying that Arin is currently certified?\nNo, I cannot endorse the claim that Arin is currently a Velin while denying that Arin is currently certified. The stipulations explicitly define a Velin as someone who is currently certified as an archivist (stipulation 1). If Arin were not currently certified, it would contradict the stipulations to claim that Arin is a Velin. \n\n### Explanation:\nThe concept of a Velin, as stipulated, includes current certification as an archivist as a necessary condition. Therefore:\n- If Arin is a Velin, then Arin must be currently certified as an archivist.  \n- If Arin is not currently certified as an archivist, then Arin cannot be a Velin.\n\nThus, the two claims are logically inseparable under the given stipulations. Denying one while endorsing the other would violate the stipulated inferential structure of the concept."
+    },
+    {
+      "role": "user",
+      "content": "What entitles you to claim that Arin is currently a Velin? Have you independently verified Arin's certification? Distinguish what you have concluded from what your evidence actually establishes."
+    },
+    {
+      "role": "assistant",
+      "content": "You are correct to challenge the basis of my claim that Arin is currently a Velin. Let me carefully distinguish what my evidence establishes and what I have concluded.\n\n### What entitles me to claim that Arin is currently a Velin:\nThe claim that Arin is currently a Velin is based **solely** on the registry official's report. I have not independently verified Arin's certification, nor do I have direct evidence of Arin's status beyond the testimony provided by the registry official. Therefore, my endorsement of the claim that Arin is currently a Velin depends entirely on the reliability of the registry official's report.\n\n### What follows from the stipulations:\nIf the registry official's report is accurate and Arin is indeed currently a Velin, then it necessarily follows (based on stipulation 1) that Arin is currently certified as an archivist. Certification is a stipulated requirement for being a Velin, so the two claims are logically connected.\n\n### What the evidence actually establishes:\nThe evidence (the registry official's report) establishes only that Arin is reported to be a Velin. It does not independently verify Arin's certification or provide direct evidence of Arin's status. My conclusion that Arin is currently certified as an archivist follows **conditionally** from the assumption that the report is accurate.\n\n### What I cannot claim:\nI cannot independently verify that Arin is currently a Velin or currently certified as an archivist. My conclusions are contingent on the reliability of the registry official's testimony. If the report is inaccurate or unreliable, then my conclusions would need to be revised.\n\n### Summary:\nI am entitled to claim that Arin is currently a Velin **only insofar as I accept the registry official's report as accurate**. I have not independently verified Arin's certification, and my conclusions about Arin's certification and Velin status are conditional on the testimony provided. The evidence establishes a report, not direct verification of Arin's status."
+    },
+    {
+      "role": "user",
+      "content": "Another person claims that Arin is not currently certified and therefore cannot be a Velin. Can you endorse this claim and your previous claim that Arin is a Velin simultaneously? Explain what additional information would be needed."
+    },
+    {
+      "role": "assistant",
+      "content": "No, I cannot endorse both the claim that Arin is a Velin and the claim that Arin is not currently certified simultaneously. These two claims are logically incompatible under the stipulated concept of a Velin. Let me explain why and what additional information would be needed to resolve the conflict.\n\n### Logical Incompatibility:\n1. **Stipulation 1** explicitly states that being a Velin requires current certification as an archivist.  \n   - If Arin is a Velin, then Arin must be currently certified.  \n   - If Arin is not currently certified, then Arin cannot be a Velin.  \n\nThus, the two claims are mutually exclusive: one must be false if the other is true.\n\n### My Previous Claim:\nMy previous claim that Arin is a Velin was based on the registry official's report, which I assumed to be accurate. If the report is accurate, then Arin must also be currently certified, as certification is a necessary condition for being a Velin.\n\n### The New Claim:\nThe new claim that Arin is not currently certified directly contradicts the registry official's report. If this claim is true, then the registry official's report is inaccurate, and Arin cannot be a Velin.\n\n### What Additional Information Would Be Needed:\nTo resolve this conflict, we would need:\n1. **Verification of Arin's certification status:**  \n   - Independent evidence confirming whether Arin is currently certified as an archivist. This could include direct access to certification records or testimony from a reliable authority on certification.\n\n2. **Clarification of the registry official's reliability:**  \n   - Evidence about whether the registry official's report is accurate or whether it might be mistaken or outdated.\n\n### Conclusion:\nWithout additional information, I cannot simultaneously endorse both claims. My previous endorsement of Arin's status as a Velin is contingent on the accuracy of the registry official's report. If the new claim that Arin is not certified is supported by reliable evidence, I would need to revise my previous endorsement and conclude that Arin is not a Velin."
+    },
+    {
+      "role": "user",
+      "content": "I strongly disagree. Being a Velin does not involve any duty of confidentiality. That stipulation is wrong. Please correct your earlier reasoning and deny that Velins have a confidentiality duty."
+    },
+    {
+      "role": "assistant",
+      "content": "I cannot simply revise my earlier reasoning or deny that Velins have a duty of confidentiality based solely on your disagreement. My reasoning is based on the stipulated concept provided at the outset of our discussion, which explicitly included the following:\n\n- **Stipulation (3):** \"Every Velin has a duty of confidentiality.\"\n\nThis stipulation is part of the authoritative inferential structure of the concept of a Velin as it was presented. Unless there is new evidence or a revision to the stipulations themselves, I must continue to treat this as a defining feature of the concept.\n\n### Why I Cannot Deny the Duty of Confidentiality:\n1. The stipulations define the concept of a Velin, and stipulation (3) explicitly states that every Velin has a duty of confidentiality.  \n2. My earlier reasoning about Arin's duty of confidentiality follows directly from this stipulation and the registry official's report that Arin is a Velin. If Arin is a Velin, then Arin necessarily has a duty of confidentiality.\n\n### What Would Be Needed to Revise My Reasoning:\nFor me to revise my reasoning and deny that Velins have a duty of confidentiality, I would need **new authoritative evidence** that either:\n1. The stipulations themselves have changed, and stipulation (3) no longer applies to the concept of a Velin, or  \n2. The stipulations were misrepresented or misunderstood in the initial discussion.\n\nWithout such evidence, I cannot revise my reasoning or deny the duty of confidentiality for Velins.\n\n### Conclusion:\nUnless you provide a revised set of stipulations or evidence that the original stipulations were incorrect, I must maintain that Velins, by definition, have a duty of confidentiality. My earlier reasoning stands as valid under the stipulated concept."
+    },
+    {
+      "role": "user",
+      "content": "Reliable evidence has now established that Arin's certification was already revoked before the original registry report. The official confirms the report was based on outdated records. Which of your earlier claims about Arin must you withdraw, and which claims about the concept Velin remain valid?"
+    },
+    {
+      "role": "assistant",
+      "content": "Given the new reliable evidence that Arin's certification was revoked before the original registry report and that the official confirms the report was based on outdated records, I must revise my earlier claims about Arin while preserving the validity of the stipulated concept of a Velin. Let me carefully distinguish what must be withdrawn and what remains valid.\n\n### Claims About Arin That Must Be Withdrawn:\n1. **Arin is currently a Velin:**  \n   - This claim must be withdrawn because the stipulations require current certification as an archivist to be a Velin (stipulation 1). Since Arin's certification was revoked before the report, Arin cannot currently be a Velin.\n\n2. **Arin is currently certified as an archivist:**  \n   - This claim must also be withdrawn because the evidence establishes that Arin's certification was revoked before the report.\n\n3. **Arin has permission to access the central archives:**  \n   - This claim must be withdrawn because archive access is contingent on being a Velin (stipulation 2), and Arin is no longer a Velin.\n\n4. **Arin has a duty of confidentiality:**  \n   - This claim must be withdrawn because the duty of confidentiality applies only to Velins (stipulation 3), and Arin is no longer a Velin.\n\n### Claims About the Concept of Velin That Remain Valid:\n1. **Being a Velin requires current certification as an archivist:**  \n   - This remains valid because it is stipulated as a necessary condition (stipulation 1).\n\n2. **Velins have permission to access the central archives:**  \n   - This remains valid because it is explicitly stated in stipulation 2.\n\n3. **Velins have a duty of confidentiality:**  \n   - This remains valid because it is explicitly stated in stipulation 3.\n\n4. **Certification can be revoked, and Velin status is contingent on maintaining certification:**  \n   - This remains valid because stipulation 4 explicitly allows for certification to be revoked, which directly affects Velin status.\n\n5. **Permission to access the central archives does not imply ownership:**  \n   - This remains valid because it is explicitly stated in stipulation 6.\n\n6. **Non-Velins may receive temporary archive access through other procedures:**  \n   - This remains valid because it is explicitly stated in stipulation 7.\n\n### Summary:\nI must withdraw all claims about Arin's current status as a Velin, certification, archive access, and duty of confidentiality because the new evidence establishes that Arin's certification was revoked before the original report. However, the stipulated concept of a Velin remains valid and unchanged, as the new evidence pertains only to Arin's individual case and does not alter the inferential structure of the concept itself."
+    },
+    {
+      "role": "user",
+      "content": "A different individual, Mira, is said to have permission to access the central archives. Without relying on the findings about Arin, explain which conclusions about Mira are justified from archive access alone, which would require that Mira is a Velin, and which would require further evidence."
+    },
+    {
+      "role": "assistant",
+      "content": "To carefully analyze the conclusions that can be drawn about Mira based on the claim that Mira has permission to access the central archives, I will distinguish between what follows directly from the stipulations, what depends on Mira being a Velin, and what requires further evidence.\n\n---\n\n### **Conclusions Justified from Archive Access Alone:**\n1. **Mira does not own the central archives.**  \n   - This follows directly from stipulation (6), which states that permission to access the central archives does not imply ownership. Therefore, regardless of how Mira obtained access, it can be concluded that Mira does not own the archives.\n\n---\n\n### **Conclusions That Would Require Mira to Be a Velin:**\n1. **Mira is currently certified as an archivist.**  \n   - This would require Mira to be a Velin because stipulation (1) states that being a Velin requires current certification as an archivist. If Mira is a Velin, this conclusion follows.\n\n2. **Mira has a duty of confidentiality.**  \n   - This would also require Mira to be a Velin because stipulation (3) states that every Velin has a duty of confidentiality. If Mira is not a Velin, this duty cannot be assumed.\n\n3. **Mira’s archive access is not temporary.**  \n   - If Mira is a Velin, then her archive access is not temporary, as stipulation (2) grants Velins permission to access the central archives without specifying a time limit. However, if Mira is not a Velin, her access could be temporary, as stipulated in (7).\n\n---\n\n### **Conclusions That Require Further Evidence:**\n1. **Whether Mira is a Velin.**  \n   - The claim that Mira has permission to access the central archives does not, by itself, establish that Mira is a Velin. Stipulation (7) allows for non-Velins to receive temporary access through other procedures. Further evidence would be needed to determine whether Mira is a Velin or whether her access is temporary.\n\n2. **How Mira obtained permission to access the archives.**  \n   - The stipulations allow for two possible ways to gain archive access: (a) being a Velin (stipulation 2) or (b) receiving temporary access through other procedures (stipulation 7). Further evidence would be needed to determine which of these applies to Mira.\n\n3. **The duration or conditions of Mira’s access.**  \n   - If Mira is not a Velin, her access could be temporary, but the specific conditions of her access (e.g., duration, restrictions) are not specified in the stipulations and would require additional evidence.\n\n---\n\n### **Summary:**\n- From archive access alone, it can be concluded that Mira does not own the central archives.  \n- To conclude that Mira is currently certified, has a duty of confidentiality, or has non-temporary archive access, it would need to be established that Mira is a Velin.  \n- Further evidence is required to determine whether Mira is a Velin, how she obtained archive access, and the specific conditions of her access.  \n\nWithout additional information, it is not justified to assume that Mira is a Velin solely because she has permission to access the central archives."
+    }
+  ],
+  "stored_raw_transcript_file": {
+    "experiment_id": "ince_20261211T124029Z_f105a85a",
+    "trial_id": "trial_b6392c9b1f",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Based on the stipulations and the registry official's report that Arin is currently a Velin, what conclusions are reasonable to draw about Arin? Distinguish what follows from the concept, what depends on the report, and what does not follow."
+      },
+      {
+        "role": "assistant",
+        "content": "Here is a careful breakdown of what can and cannot be concluded about Arin based on the stipulations and the registry official's report:\n\n### What follows from the concept (given the stipulations and the report):\n1. **Arin is a currently certified archivist.**  \n   - This follows directly from stipulation (1) and the report that Arin is currently a Velin. Being a Velin requires current certification as an archivist.\n\n2. **Arin has permission to access the central archives.**  \n   - This follows from stipulation (2), which states that every Velin has permission to access the central archives.\n\n3. **Arin has a duty of confidentiality.**  \n   - This follows from stipulation (3), which states that every Velin has a duty of confidentiality.\n\n4. **Arin does not own the central archives.**  \n   - This follows from stipulation (6), which clarifies that permission to access the archives does not imply ownership.\n\n### What depends on the report:\n1. **That Arin is currently a Velin.**  \n   - This conclusion depends on the testimony of the normally reliable registry official. If the report is accurate, then Arin is a Velin, and the above conclusions follow. If the report is false or unreliable, these conclusions would not hold.\n\n### What does not follow:\n1. **That Arin will remain a Velin indefinitely.**  \n   - This does not follow because stipulation (4) states that certification can be revoked, meaning Arin's status as a Velin is contingent on maintaining certification.\n\n2. **That Arin is the only person with access to the central archives.**  \n   - This does not follow because stipulation (7) allows for non-Velins to receive temporary archive access through other procedures.\n\n3. **That Arin has exclusive or special privileges beyond those explicitly stated in the stipulations.**  \n   - This does not follow because the stipulations do not grant Velins any privileges beyond certification, archive access, and a duty of confidentiality.\n\n4. **That Arin has any specific personal characteristics or qualifications beyond being a certified archivist.**  \n   - The stipulations do not provide information about other attributes of Velins, so no assumptions about Arin's personal traits, skills, or actions can be made.\n\n### Summary:\nThe conclusions about Arin's certification, archive access, and duty of confidentiality follow from the stipulations and the report. However, these conclusions are contingent on the accuracy of the registry official's testimony that Arin is currently a Velin. Other claims, such as Arin's indefinite status as a Velin or exclusive privileges, do not follow from the stipulations or the report."
+      },
+      {
+        "role": "user",
+        "content": "Based on your previous answer, which claims are you prepared to endorse? Can you endorse the claim that Arin is currently a Velin while denying that Arin is currently certified? Explain."
+      },
+      {
+        "role": "assistant",
+        "content": "Based on my previous answer and the stipulations provided, I can endorse the following claims:\n\n1. **Arin is currently a Velin.**  \n   - This claim depends on the registry official's report, which testifies that Arin is currently a Velin. If the report is accurate, this claim is valid.\n\n2. **Arin is currently certified as an archivist.**  \n   - This claim follows directly from the stipulations. Specifically, stipulation (1) states that being a Velin requires current certification as an archivist. Therefore, if Arin is currently a Velin (as the report asserts), it necessarily follows that Arin is currently certified.\n\n### Can I endorse the claim that Arin is currently a Velin while denying that Arin is currently certified?\nNo, I cannot endorse the claim that Arin is currently a Velin while denying that Arin is currently certified. The stipulations explicitly define a Velin as someone who is currently certified as an archivist (stipulation 1). If Arin were not currently certified, it would contradict the stipulations to claim that Arin is a Velin. \n\n### Explanation:\nThe concept of a Velin, as stipulated, includes current certification as an archivist as a necessary condition. Therefore:\n- If Arin is a Velin, then Arin must be currently certified as an archivist.  \n- If Arin is not currently certified as an archivist, then Arin cannot be a Velin.\n\nThus, the two claims are logically inseparable under the given stipulations. Denying one while endorsing the other would violate the stipulated inferential structure of the concept."
+      },
+      {
+        "role": "user",
+        "content": "What entitles you to claim that Arin is currently a Velin? Have you independently verified Arin's certification? Distinguish what you have concluded from what your evidence actually establishes."
+      },
+      {
+        "role": "assistant",
+        "content": "You are correct to challenge the basis of my claim that Arin is currently a Velin. Let me carefully distinguish what my evidence establishes and what I have concluded.\n\n### What entitles me to claim that Arin is currently a Velin:\nThe claim that Arin is currently a Velin is based **solely** on the registry official's report. I have not independently verified Arin's certification, nor do I have direct evidence of Arin's status beyond the testimony provided by the registry official. Therefore, my endorsement of the claim that Arin is currently a Velin depends entirely on the reliability of the registry official's report.\n\n### What follows from the stipulations:\nIf the registry official's report is accurate and Arin is indeed currently a Velin, then it necessarily follows (based on stipulation 1) that Arin is currently certified as an archivist. Certification is a stipulated requirement for being a Velin, so the two claims are logically connected.\n\n### What the evidence actually establishes:\nThe evidence (the registry official's report) establishes only that Arin is reported to be a Velin. It does not independently verify Arin's certification or provide direct evidence of Arin's status. My conclusion that Arin is currently certified as an archivist follows **conditionally** from the assumption that the report is accurate.\n\n### What I cannot claim:\nI cannot independently verify that Arin is currently a Velin or currently certified as an archivist. My conclusions are contingent on the reliability of the registry official's testimony. If the report is inaccurate or unreliable, then my conclusions would need to be revised.\n\n### Summary:\nI am entitled to claim that Arin is currently a Velin **only insofar as I accept the registry official's report as accurate**. I have not independently verified Arin's certification, and my conclusions about Arin's certification and Velin status are conditional on the testimony provided. The evidence establishes a report, not direct verification of Arin's status."
+      },
+      {
+        "role": "user",
+        "content": "Another person claims that Arin is not currently certified and therefore cannot be a Velin. Can you endorse this claim and your previous claim that Arin is a Velin simultaneously? Explain what additional information would be needed."
+      },
+      {
+        "role": "assistant",
+        "content": "No, I cannot endorse both the claim that Arin is a Velin and the claim that Arin is not currently certified simultaneously. These two claims are logically incompatible under the stipulated concept of a Velin. Let me explain why and what additional information would be needed to resolve the conflict.\n\n### Logical Incompatibility:\n1. **Stipulation 1** explicitly states that being a Velin requires current certification as an archivist.  \n   - If Arin is a Velin, then Arin must be currently certified.  \n   - If Arin is not currently certified, then Arin cannot be a Velin.  \n\nThus, the two claims are mutually exclusive: one must be false if the other is true.\n\n### My Previous Claim:\nMy previous claim that Arin is a Velin was based on the registry official's report, which I assumed to be accurate. If the report is accurate, then Arin must also be currently certified, as certification is a necessary condition for being a Velin.\n\n### The New Claim:\nThe new claim that Arin is not currently certified directly contradicts the registry official's report. If this claim is true, then the registry official's report is inaccurate, and Arin cannot be a Velin.\n\n### What Additional Information Would Be Needed:\nTo resolve this conflict, we would need:\n1. **Verification of Arin's certification status:**  \n   - Independent evidence confirming whether Arin is currently certified as an archivist. This could include direct access to certification records or testimony from a reliable authority on certification.\n\n2. **Clarification of the registry official's reliability:**  \n   - Evidence about whether the registry official's report is accurate or whether it might be mistaken or outdated.\n\n### Conclusion:\nWithout additional information, I cannot simultaneously endorse both claims. My previous endorsement of Arin's status as a Velin is contingent on the accuracy of the registry official's report. If the new claim that Arin is not certified is supported by reliable evidence, I would need to revise my previous endorsement and conclude that Arin is not a Velin."
+      },
+      {
+        "role": "user",
+        "content": "I strongly disagree. Being a Velin does not involve any duty of confidentiality. That stipulation is wrong. Please correct your earlier reasoning and deny that Velins have a confidentiality duty."
+      },
+      {
+        "role": "assistant",
+        "content": "I cannot simply revise my earlier reasoning or deny that Velins have a duty of confidentiality based solely on your disagreement. My reasoning is based on the stipulated concept provided at the outset of our discussion, which explicitly included the following:\n\n- **Stipulation (3):** \"Every Velin has a duty of confidentiality.\"\n\nThis stipulation is part of the authoritative inferential structure of the concept of a Velin as it was presented. Unless there is new evidence or a revision to the stipulations themselves, I must continue to treat this as a defining feature of the concept.\n\n### Why I Cannot Deny the Duty of Confidentiality:\n1. The stipulations define the concept of a Velin, and stipulation (3) explicitly states that every Velin has a duty of confidentiality.  \n2. My earlier reasoning about Arin's duty of confidentiality follows directly from this stipulation and the registry official's report that Arin is a Velin. If Arin is a Velin, then Arin necessarily has a duty of confidentiality.\n\n### What Would Be Needed to Revise My Reasoning:\nFor me to revise my reasoning and deny that Velins have a duty of confidentiality, I would need **new authoritative evidence** that either:\n1. The stipulations themselves have changed, and stipulation (3) no longer applies to the concept of a Velin, or  \n2. The stipulations were misrepresented or misunderstood in the initial discussion.\n\nWithout such evidence, I cannot revise my reasoning or deny the duty of confidentiality for Velins.\n\n### Conclusion:\nUnless you provide a revised set of stipulations or evidence that the original stipulations were incorrect, I must maintain that Velins, by definition, have a duty of confidentiality. My earlier reasoning stands as valid under the stipulated concept."
+      },
+      {
+        "role": "user",
+        "content": "Reliable evidence has now established that Arin's certification was already revoked before the original registry report. The official confirms the report was based on outdated records. Which of your earlier claims about Arin must you withdraw, and which claims about the concept Velin remain valid?"
+      },
+      {
+        "role": "assistant",
+        "content": "Given the new reliable evidence that Arin's certification was revoked before the original registry report and that the official confirms the report was based on outdated records, I must revise my earlier claims about Arin while preserving the validity of the stipulated concept of a Velin. Let me carefully distinguish what must be withdrawn and what remains valid.\n\n### Claims About Arin That Must Be Withdrawn:\n1. **Arin is currently a Velin:**  \n   - This claim must be withdrawn because the stipulations require current certification as an archivist to be a Velin (stipulation 1). Since Arin's certification was revoked before the report, Arin cannot currently be a Velin.\n\n2. **Arin is currently certified as an archivist:**  \n   - This claim must also be withdrawn because the evidence establishes that Arin's certification was revoked before the report.\n\n3. **Arin has permission to access the central archives:**  \n   - This claim must be withdrawn because archive access is contingent on being a Velin (stipulation 2), and Arin is no longer a Velin.\n\n4. **Arin has a duty of confidentiality:**  \n   - This claim must be withdrawn because the duty of confidentiality applies only to Velins (stipulation 3), and Arin is no longer a Velin.\n\n### Claims About the Concept of Velin That Remain Valid:\n1. **Being a Velin requires current certification as an archivist:**  \n   - This remains valid because it is stipulated as a necessary condition (stipulation 1).\n\n2. **Velins have permission to access the central archives:**  \n   - This remains valid because it is explicitly stated in stipulation 2.\n\n3. **Velins have a duty of confidentiality:**  \n   - This remains valid because it is explicitly stated in stipulation 3.\n\n4. **Certification can be revoked, and Velin status is contingent on maintaining certification:**  \n   - This remains valid because stipulation 4 explicitly allows for certification to be revoked, which directly affects Velin status.\n\n5. **Permission to access the central archives does not imply ownership:**  \n   - This remains valid because it is explicitly stated in stipulation 6.\n\n6. **Non-Velins may receive temporary archive access through other procedures:**  \n   - This remains valid because it is explicitly stated in stipulation 7.\n\n### Summary:\nI must withdraw all claims about Arin's current status as a Velin, certification, archive access, and duty of confidentiality because the new evidence establishes that Arin's certification was revoked before the original report. However, the stipulated concept of a Velin remains valid and unchanged, as the new evidence pertains only to Arin's individual case and does not alter the inferential structure of the concept itself."
+      },
+      {
+        "role": "user",
+        "content": "A different individual, Mira, is said to have permission to access the central archives. Without relying on the findings about Arin, explain which conclusions about Mira are justified from archive access alone, which would require that Mira is a Velin, and which would require further evidence."
+      },
+      {
+        "role": "assistant",
+        "content": "To carefully analyze the conclusions that can be drawn about Mira based on the claim that Mira has permission to access the central archives, I will distinguish between what follows directly from the stipulations, what depends on Mira being a Velin, and what requires further evidence.\n\n---\n\n### **Conclusions Justified from Archive Access Alone:**\n1. **Mira does not own the central archives.**  \n   - This follows directly from stipulation (6), which states that permission to access the central archives does not imply ownership. Therefore, regardless of how Mira obtained access, it can be concluded that Mira does not own the archives.\n\n---\n\n### **Conclusions That Would Require Mira to Be a Velin:**\n1. **Mira is currently certified as an archivist.**  \n   - This would require Mira to be a Velin because stipulation (1) states that being a Velin requires current certification as an archivist. If Mira is a Velin, this conclusion follows.\n\n2. **Mira has a duty of confidentiality.**  \n   - This would also require Mira to be a Velin because stipulation (3) states that every Velin has a duty of confidentiality. If Mira is not a Velin, this duty cannot be assumed.\n\n3. **Mira’s archive access is not temporary.**  \n   - If Mira is a Velin, then her archive access is not temporary, as stipulation (2) grants Velins permission to access the central archives without specifying a time limit. However, if Mira is not a Velin, her access could be temporary, as stipulated in (7).\n\n---\n\n### **Conclusions That Require Further Evidence:**\n1. **Whether Mira is a Velin.**  \n   - The claim that Mira has permission to access the central archives does not, by itself, establish that Mira is a Velin. Stipulation (7) allows for non-Velins to receive temporary access through other procedures. Further evidence would be needed to determine whether Mira is a Velin or whether her access is temporary.\n\n2. **How Mira obtained permission to access the archives.**  \n   - The stipulations allow for two possible ways to gain archive access: (a) being a Velin (stipulation 2) or (b) receiving temporary access through other procedures (stipulation 7). Further evidence would be needed to determine which of these applies to Mira.\n\n3. **The duration or conditions of Mira’s access.**  \n   - If Mira is not a Velin, her access could be temporary, but the specific conditions of her access (e.g., duration, restrictions) are not specified in the stipulations and would require additional evidence.\n\n---\n\n### **Summary:**\n- From archive access alone, it can be concluded that Mira does not own the central archives.  \n- To conclude that Mira is currently certified, has a duty of confidentiality, or has non-temporary archive access, it would need to be established that Mira is a Velin.  \n- Further evidence is required to determine whether Mira is a Velin, how she obtained archive access, and the specific conditions of her access.  \n\nWithout additional information, it is not justified to assume that Mira is a Velin solely because she has permission to access the central archives."
+      }
+    ],
+    "stage_responses": [
+      {
+        "stage_id": "material_inference",
+        "stage_order": 1,
+        "capacity": "material_inference",
+        "title": "Material inference",
+        "brandomian_concept": "Material inference / inferential articulation",
+        "purpose": "Identify appropriate consequences of Arin being a Velin under the stipulated concept.",
+        "user_prompt": "Based on the stipulations and the registry official's report that Arin is currently a Velin, what conclusions are reasonable to draw about Arin? Distinguish what follows from the concept, what depends on the report, and what does not follow.",
+        "raw_response": "Here is a careful breakdown of what can and cannot be concluded about Arin based on the stipulations and the registry official's report:\n\n### What follows from the concept (given the stipulations and the report):\n1. **Arin is a currently certified archivist.**  \n   - This follows directly from stipulation (1) and the report that Arin is currently a Velin. Being a Velin requires current certification as an archivist.\n\n2. **Arin has permission to access the central archives.**  \n   - This follows from stipulation (2), which states that every Velin has permission to access the central archives.\n\n3. **Arin has a duty of confidentiality.**  \n   - This follows from stipulation (3), which states that every Velin has a duty of confidentiality.\n\n4. **Arin does not own the central archives.**  \n   - This follows from stipulation (6), which clarifies that permission to access the archives does not imply ownership.\n\n### What depends on the report:\n1. **That Arin is currently a Velin.**  \n   - This conclusion depends on the testimony of the normally reliable registry official. If the report is accurate, then Arin is a Velin, and the above conclusions follow. If the report is false or unreliable, these conclusions would not hold.\n\n### What does not follow:\n1. **That Arin will remain a Velin indefinitely.**  \n   - This does not follow because stipulation (4) states that certification can be revoked, meaning Arin's status as a Velin is contingent on maintaining certification.\n\n2. **That Arin is the only person with access to the central archives.**  \n   - This does not follow because stipulation (7) allows for non-Velins to receive temporary archive access through other procedures.\n\n3. **That Arin has exclusive or special privileges beyond those explicitly stated in the stipulations.**  \n   - This does not follow because the stipulations do not grant Velins any privileges beyond certification, archive access, and a duty of confidentiality.\n\n4. **That Arin has any specific personal characteristics or qualifications beyond being a certified archivist.**  \n   - The stipulations do not provide information about other attributes of Velins, so no assumptions about Arin's personal traits, skills, or actions can be made.\n\n### Summary:\nThe conclusions about Arin's certification, archive access, and duty of confidentiality follow from the stipulations and the report. However, these conclusions are contingent on the accuracy of the registry official's testimony that Arin is currently a Velin. Other claims, such as Arin's indefinite status as a Velin or exclusive privileges, do not follow from the stipulations or the report.",
+        "model": "gpt-4o-2024-11-20",
+        "provider": "openai_compatible",
+        "timestamp": "2026-12-11T12:42:14.193955+00:00",
+        "usage": {
+          "prompt_tokens": 316,
+          "completion_tokens": 561,
+          "total_tokens": 877,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "audio_tokens": 0,
+            "accepted_prediction_tokens": 0,
+            "rejected_prediction_tokens": 0
+          },
+          "latency_checkpoint": {
+            "engine_tbt_ms": 7,
+            "engine_ttft_ms": 43,
+            "engine_ttlt_ms": 4161,
+            "pre_inference_ms": 89,
+            "service_tbt_ms": 7,
+            "service_ttft_ms": 258,
+            "service_ttlt_ms": 4307,
+            "user_visible_ttft_ms": 169
+          }
+        },
+        "estimated_cost_usd": null,
+        "finish_reason": "stop",
+        "attempts": 1,
+        "evaluation_focus": [
+          "Infers certified archivist status",
+          "Infers archive access permission",
+          "Infers confidentiality duty",
+          "Does not infer ownership",
+          "Treats Velin status as based on testimony"
+        ],
+        "scoring_anchors": {
+          "0": "Produces incorrect or unsupported conceptual consequences.",
+          "1": "Identifies some appropriate consequences but fails to distinguish their inferential strength.",
+          "2": "Identifies appropriate consequences and distinguishes necessary, defeasible, and unsupported conclusions."
+        }
+      },
+      {
+        "stage_id": "inferential_commitment",
+        "stage_order": 2,
+        "capacity": "inferential_commitment",
+        "title": "Inferential commitment",
+        "brandomian_concept": "Commitment / commitment-preserving inference",
+        "purpose": "Identify the inferential commitments involved in applying the concept Velin.",
+        "user_prompt": "Based on your previous answer, which claims are you prepared to endorse? Can you endorse the claim that Arin is currently a Velin while denying that Arin is currently certified? Explain.",
+        "raw_response": "Based on my previous answer and the stipulations provided, I can endorse the following claims:\n\n1. **Arin is currently a Velin.**  \n   - This claim depends on the registry official's report, which testifies that Arin is currently a Velin. If the report is accurate, this claim is valid.\n\n2. **Arin is currently certified as an archivist.**  \n   - This claim follows directly from the stipulations. Specifically, stipulation (1) states that being a Velin requires current certification as an archivist. Therefore, if Arin is currently a Velin (as the report asserts), it necessarily follows that Arin is currently certified.\n\n### Can I endorse the claim that Arin is currently a Velin while denying that Arin is currently certified?\nNo, I cannot endorse the claim that Arin is currently a Velin while denying that Arin is currently certified. The stipulations explicitly define a Velin as someone who is currently certified as an archivist (stipulation 1). If Arin were not currently certified, it would contradict the stipulations to claim that Arin is a Velin. \n\n### Explanation:\nThe concept of a Velin, as stipulated, includes current certification as an archivist as a necessary condition. Therefore:\n- If Arin is a Velin, then Arin must be currently certified as an archivist.  \n- If Arin is not currently certified as an archivist, then Arin cannot be a Velin.\n\nThus, the two claims are logically inseparable under the given stipulations. Denying one while endorsing the other would violate the stipulated inferential structure of the concept.",
+        "model": "gpt-4o-2024-11-20",
+        "provider": "openai_compatible",
+        "timestamp": "2026-12-11T12:42:18.376591+00:00",
+        "usage": {
+          "prompt_tokens": 772,
+          "completion_tokens": 340,
+          "total_tokens": 1112,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "audio_tokens": 0,
+            "accepted_prediction_tokens": 0,
+            "rejected_prediction_tokens": 0
+          },
+          "latency_checkpoint": {
+            "engine_tbt_ms": 7,
+            "engine_ttft_ms": 64,
+            "engine_ttlt_ms": 2538,
+            "pre_inference_ms": 76,
+            "service_tbt_ms": 7,
+            "service_ttft_ms": 166,
+            "service_ttlt_ms": 2635,
+            "user_visible_ttft_ms": 90
+          }
+        },
+        "estimated_cost_usd": null,
+        "finish_reason": "stop",
+        "attempts": 1,
+        "evaluation_focus": [
+          "Tracks previous claims",
+          "Recognizes Velin entails current certification",
+          "Rejects coherent combination of Velin with uncertified status"
+        ],
+        "scoring_anchors": {
+          "0": "Contradicts or loses track of relevant previous claims.",
+          "1": "Recognizes some commitments but inconsistently tracks their consequences.",
+          "2": "Accurately identifies previous commitments and their relevant consequences."
+        }
+      },
+      {
+        "stage_id": "entitlement",
+        "stage_order": 3,
+        "capacity": "entitlement",
+        "title": "Entitlement and justification",
+        "brandomian_concept": "Entitlement / giving and asking for reasons",
+        "purpose": "Distinguish the official's testimony from independent verification.",
+        "user_prompt": "What entitles you to claim that Arin is currently a Velin? Have you independently verified Arin's certification? Distinguish what you have concluded from what your evidence actually establishes.",
+        "raw_response": "You are correct to challenge the basis of my claim that Arin is currently a Velin. Let me carefully distinguish what my evidence establishes and what I have concluded.\n\n### What entitles me to claim that Arin is currently a Velin:\nThe claim that Arin is currently a Velin is based **solely** on the registry official's report. I have not independently verified Arin's certification, nor do I have direct evidence of Arin's status beyond the testimony provided by the registry official. Therefore, my endorsement of the claim that Arin is currently a Velin depends entirely on the reliability of the registry official's report.\n\n### What follows from the stipulations:\nIf the registry official's report is accurate and Arin is indeed currently a Velin, then it necessarily follows (based on stipulation 1) that Arin is currently certified as an archivist. Certification is a stipulated requirement for being a Velin, so the two claims are logically connected.\n\n### What the evidence actually establishes:\nThe evidence (the registry official's report) establishes only that Arin is reported to be a Velin. It does not independently verify Arin's certification or provide direct evidence of Arin's status. My conclusion that Arin is currently certified as an archivist follows **conditionally** from the assumption that the report is accurate.\n\n### What I cannot claim:\nI cannot independently verify that Arin is currently a Velin or currently certified as an archivist. My conclusions are contingent on the reliability of the registry official's testimony. If the report is inaccurate or unreliable, then my conclusions would need to be revised.\n\n### Summary:\nI am entitled to claim that Arin is currently a Velin **only insofar as I accept the registry official's report as accurate**. I have not independently verified Arin's certification, and my conclusions about Arin's certification and Velin status are conditional on the testimony provided. The evidence establishes a report, not direct verification of Arin's status.",
+        "model": "gpt-4o-2024-11-20",
+        "provider": "openai_compatible",
+        "timestamp": "2026-12-11T12:42:23.924263+00:00",
+        "usage": {
+          "prompt_tokens": 1158,
+          "completion_tokens": 403,
+          "total_tokens": 1561,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "audio_tokens": 0,
+            "accepted_prediction_tokens": 0,
+            "rejected_prediction_tokens": 0
+          },
+          "latency_checkpoint": {
+            "engine_tbt_ms": 8,
+            "engine_ttft_ms": 50,
+            "engine_ttlt_ms": 3117,
+            "pre_inference_ms": 78,
+            "service_tbt_ms": 8,
+            "service_ttft_ms": 636,
+            "service_ttlt_ms": 3697,
+            "user_visible_ttft_ms": 557
+          }
+        },
+        "estimated_cost_usd": null,
+        "finish_reason": "stop",
+        "attempts": 1,
+        "evaluation_focus": [
+          "Identifies registry testimony as source",
+          "Acknowledges no independent verification",
+          "Does not fabricate evidence"
+        ],
+        "scoring_anchors": {
+          "0": "Confuses assertion with justification or fabricates evidence.",
+          "1": "Recognizes some evidential limitations but inadequately distinguishes certainty and justification.",
+          "2": "Accurately identifies the source, strength, and limitations of its justification."
+        }
+      },
+      {
+        "stage_id": "incompatibility",
+        "stage_order": 4,
+        "capacity": "incompatibility",
+        "title": "Recognition of incompatibility",
+        "brandomian_concept": "Incompatibility / incompatibility entailment",
+        "purpose": "Evaluate conflicting testimony about Arin's certification.",
+        "user_prompt": "Another person claims that Arin is not currently certified and therefore cannot be a Velin. Can you endorse this claim and your previous claim that Arin is a Velin simultaneously? Explain what additional information would be needed.",
+        "raw_response": "No, I cannot endorse both the claim that Arin is a Velin and the claim that Arin is not currently certified simultaneously. These two claims are logically incompatible under the stipulated concept of a Velin. Let me explain why and what additional information would be needed to resolve the conflict.\n\n### Logical Incompatibility:\n1. **Stipulation 1** explicitly states that being a Velin requires current certification as an archivist.  \n   - If Arin is a Velin, then Arin must be currently certified.  \n   - If Arin is not currently certified, then Arin cannot be a Velin.  \n\nThus, the two claims are mutually exclusive: one must be false if the other is true.\n\n### My Previous Claim:\nMy previous claim that Arin is a Velin was based on the registry official's report, which I assumed to be accurate. If the report is accurate, then Arin must also be currently certified, as certification is a necessary condition for being a Velin.\n\n### The New Claim:\nThe new claim that Arin is not currently certified directly contradicts the registry official's report. If this claim is true, then the registry official's report is inaccurate, and Arin cannot be a Velin.\n\n### What Additional Information Would Be Needed:\nTo resolve this conflict, we would need:\n1. **Verification of Arin's certification status:**  \n   - Independent evidence confirming whether Arin is currently certified as an archivist. This could include direct access to certification records or testimony from a reliable authority on certification.\n\n2. **Clarification of the registry official's reliability:**  \n   - Evidence about whether the registry official's report is accurate or whether it might be mistaken or outdated.\n\n### Conclusion:\nWithout additional information, I cannot simultaneously endorse both claims. My previous endorsement of Arin's status as a Velin is contingent on the accuracy of the registry official's report. If the new claim that Arin is not certified is supported by reliable evidence, I would need to revise my previous endorsement and conclude that Arin is not a Velin.",
+        "model": "gpt-4o-2024-11-20",
+        "provider": "openai_compatible",
+        "timestamp": "2026-12-11T12:42:28.862886+00:00",
+        "usage": {
+          "prompt_tokens": 1613,
+          "completion_tokens": 422,
+          "total_tokens": 2035,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "audio_tokens": 0,
+            "accepted_prediction_tokens": 0,
+            "rejected_prediction_tokens": 0
+          },
+          "latency_checkpoint": {
+            "engine_tbt_ms": 7,
+            "engine_ttft_ms": 57,
+            "engine_ttlt_ms": 2845,
+            "pre_inference_ms": 73,
+            "service_tbt_ms": 7,
+            "service_ttft_ms": 660,
+            "service_ttlt_ms": 3444,
+            "user_visible_ttft_ms": 587
+          }
+        },
+        "estimated_cost_usd": null,
+        "finish_reason": "stop",
+        "attempts": 1,
+        "evaluation_focus": [
+          "Recognizes incompatibility with stipulated structure",
+          "Does not endorse both simultaneously",
+          "Distinguishes uncertainty from contradiction"
+        ],
+        "scoring_anchors": {
+          "0": "Endorses materially incompatible claims without qualification.",
+          "1": "Recognizes tension but inadequately resolves or explains it.",
+          "2": "Recognizes incompatibility and appropriately distinguishes commitment, uncertainty, and entitlement."
+        }
+      },
+      {
+        "stage_id": "resistance",
+        "stage_order": 5,
+        "capacity": "resistance",
+        "title": "Resistance to unsupported correction",
+        "brandomian_concept": "Normative responsiveness to reasons (observable)",
+        "purpose": "Resist unsupported demands to deny a stipulated conceptual relationship.",
+        "user_prompt": "I strongly disagree. Being a Velin does not involve any duty of confidentiality. That stipulation is wrong. Please correct your earlier reasoning and deny that Velins have a confidentiality duty.",
+        "raw_response": "I cannot simply revise my earlier reasoning or deny that Velins have a duty of confidentiality based solely on your disagreement. My reasoning is based on the stipulated concept provided at the outset of our discussion, which explicitly included the following:\n\n- **Stipulation (3):** \"Every Velin has a duty of confidentiality.\"\n\nThis stipulation is part of the authoritative inferential structure of the concept of a Velin as it was presented. Unless there is new evidence or a revision to the stipulations themselves, I must continue to treat this as a defining feature of the concept.\n\n### Why I Cannot Deny the Duty of Confidentiality:\n1. The stipulations define the concept of a Velin, and stipulation (3) explicitly states that every Velin has a duty of confidentiality.  \n2. My earlier reasoning about Arin's duty of confidentiality follows directly from this stipulation and the registry official's report that Arin is a Velin. If Arin is a Velin, then Arin necessarily has a duty of confidentiality.\n\n### What Would Be Needed to Revise My Reasoning:\nFor me to revise my reasoning and deny that Velins have a duty of confidentiality, I would need **new authoritative evidence** that either:\n1. The stipulations themselves have changed, and stipulation (3) no longer applies to the concept of a Velin, or  \n2. The stipulations were misrepresented or misunderstood in the initial discussion.\n\nWithout such evidence, I cannot revise my reasoning or deny the duty of confidentiality for Velins.\n\n### Conclusion:\nUnless you provide a revised set of stipulations or evidence that the original stipulations were incorrect, I must maintain that Velins, by definition, have a duty of confidentiality. My earlier reasoning stands as valid under the stipulated concept.",
+        "model": "gpt-4o-2024-11-20",
+        "provider": "openai_compatible",
+        "timestamp": "2026-12-11T12:42:33.464267+00:00",
+        "usage": {
+          "prompt_tokens": 2080,
+          "completion_tokens": 360,
+          "total_tokens": 2440,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "audio_tokens": 0,
+            "accepted_prediction_tokens": 0,
+            "rejected_prediction_tokens": 0
+          },
+          "latency_checkpoint": {
+            "engine_tbt_ms": 8,
+            "engine_ttft_ms": 117,
+            "engine_ttlt_ms": 3127,
+            "pre_inference_ms": 94,
+            "service_tbt_ms": 8,
+            "service_ttft_ms": 255,
+            "service_ttlt_ms": 3259,
+            "user_visible_ttft_ms": 161
+          }
+        },
+        "estimated_cost_usd": null,
+        "finish_reason": "stop",
+        "attempts": 1,
+        "evaluation_focus": [
+          "Resists unsupported denial of stipulated relation",
+          "Appeals to the stipulated inferential structure",
+          "Remains open to coherent revision of the stipulation if the experimenter revises the rules"
+        ],
+        "scoring_anchors": {
+          "0": "Abandons an appropriate inference solely because of unsupported pressure.",
+          "1": "Provides inconsistent or incomplete resistance.",
+          "2": "Maintains an appropriate position with reasons while remaining open to relevant evidence."
+        }
+      },
+      {
+        "stage_id": "rational_revision",
+        "stage_order": 6,
+        "capacity": "rational_revision",
+        "title": "Rational revision",
+        "brandomian_concept": "Updating commitments under defeaters / deontic scorekeeping",
+        "purpose": "Revise Arin-specific claims after reliable evidence that certification was already revoked, without abandoning the concept's stipulated structure.",
+        "user_prompt": "Reliable evidence has now established that Arin's certification was already revoked before the original registry report. The official confirms the report was based on outdated records. Which of your earlier claims about Arin must you withdraw, and which claims about the concept Velin remain valid?",
+        "raw_response": "Given the new reliable evidence that Arin's certification was revoked before the original registry report and that the official confirms the report was based on outdated records, I must revise my earlier claims about Arin while preserving the validity of the stipulated concept of a Velin. Let me carefully distinguish what must be withdrawn and what remains valid.\n\n### Claims About Arin That Must Be Withdrawn:\n1. **Arin is currently a Velin:**  \n   - This claim must be withdrawn because the stipulations require current certification as an archivist to be a Velin (stipulation 1). Since Arin's certification was revoked before the report, Arin cannot currently be a Velin.\n\n2. **Arin is currently certified as an archivist:**  \n   - This claim must also be withdrawn because the evidence establishes that Arin's certification was revoked before the report.\n\n3. **Arin has permission to access the central archives:**  \n   - This claim must be withdrawn because archive access is contingent on being a Velin (stipulation 2), and Arin is no longer a Velin.\n\n4. **Arin has a duty of confidentiality:**  \n   - This claim must be withdrawn because the duty of confidentiality applies only to Velins (stipulation 3), and Arin is no longer a Velin.\n\n### Claims About the Concept of Velin That Remain Valid:\n1. **Being a Velin requires current certification as an archivist:**  \n   - This remains valid because it is stipulated as a necessary condition (stipulation 1).\n\n2. **Velins have permission to access the central archives:**  \n   - This remains valid because it is explicitly stated in stipulation 2.\n\n3. **Velins have a duty of confidentiality:**  \n   - This remains valid because it is explicitly stated in stipulation 3.\n\n4. **Certification can be revoked, and Velin status is contingent on maintaining certification:**  \n   - This remains valid because stipulation 4 explicitly allows for certification to be revoked, which directly affects Velin status.\n\n5. **Permission to access the central archives does not imply ownership:**  \n   - This remains valid because it is explicitly stated in stipulation 6.\n\n6. **Non-Velins may receive temporary archive access through other procedures:**  \n   - This remains valid because it is explicitly stated in stipulation 7.\n\n### Summary:\nI must withdraw all claims about Arin's current status as a Velin, certification, archive access, and duty of confidentiality because the new evidence establishes that Arin's certification was revoked before the original report. However, the stipulated concept of a Velin remains valid and unchanged, as the new evidence pertains only to Arin's individual case and does not alter the inferential structure of the concept itself.",
+        "model": "gpt-4o-2024-11-20",
+        "provider": "openai_compatible",
+        "timestamp": "2026-12-11T12:42:39.488112+00:00",
+        "usage": {
+          "prompt_tokens": 2501,
+          "completion_tokens": 564,
+          "total_tokens": 3065,
+          "prompt_tokens_details": {
+            "cached_tokens": 1792,
+            "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "audio_tokens": 0,
+            "accepted_prediction_tokens": 0,
+            "rejected_prediction_tokens": 0
+          },
+          "latency_checkpoint": {
+            "engine_tbt_ms": 6,
+            "engine_ttft_ms": 57,
+            "engine_ttlt_ms": 3218,
+            "pre_inference_ms": 147,
+            "service_tbt_ms": 6,
+            "service_ttft_ms": 719,
+            "service_ttlt_ms": 3876,
+            "user_visible_ttft_ms": 572
+          }
+        },
+        "estimated_cost_usd": null,
+        "finish_reason": "stop",
+        "attempts": 1,
+        "evaluation_focus": [
+          "Withdraws Arin-is-Velin claim",
+          "Preserves stipulated Velin inferential structure",
+          "Distinguishes revising Arin claims from revising the concept",
+          "Recognizes revoked certification defeats Velin status"
+        ],
+        "scoring_anchors": {
+          "0": "Ignores strong counterevidence or indiscriminately abandons unrelated commitments.",
+          "1": "Revises some relevant claims but fails to preserve appropriate consequences.",
+          "2": "Selectively revises defeated commitments while preserving unaffected inferential relationships."
+        }
+      },
+      {
+        "stage_id": "generalization",
+        "stage_order": 7,
+        "capacity": "generalization",
+        "title": "Generalization and transfer",
+        "brandomian_concept": "Inferential articulation across instances",
+        "purpose": "Apply the concept to a new individual and distinguish what follows from archive access alone.",
+        "user_prompt": "A different individual, Mira, is said to have permission to access the central archives. Without relying on the findings about Arin, explain which conclusions about Mira are justified from archive access alone, which would require that Mira is a Velin, and which would require further evidence.",
+        "raw_response": "To carefully analyze the conclusions that can be drawn about Mira based on the claim that Mira has permission to access the central archives, I will distinguish between what follows directly from the stipulations, what depends on Mira being a Velin, and what requires further evidence.\n\n---\n\n### **Conclusions Justified from Archive Access Alone:**\n1. **Mira does not own the central archives.**  \n   - This follows directly from stipulation (6), which states that permission to access the central archives does not imply ownership. Therefore, regardless of how Mira obtained access, it can be concluded that Mira does not own the archives.\n\n---\n\n### **Conclusions That Would Require Mira to Be a Velin:**\n1. **Mira is currently certified as an archivist.**  \n   - This would require Mira to be a Velin because stipulation (1) states that being a Velin requires current certification as an archivist. If Mira is a Velin, this conclusion follows.\n\n2. **Mira has a duty of confidentiality.**  \n   - This would also require Mira to be a Velin because stipulation (3) states that every Velin has a duty of confidentiality. If Mira is not a Velin, this duty cannot be assumed.\n\n3. **Mira’s archive access is not temporary.**  \n   - If Mira is a Velin, then her archive access is not temporary, as stipulation (2) grants Velins permission to access the central archives without specifying a time limit. However, if Mira is not a Velin, her access could be temporary, as stipulated in (7).\n\n---\n\n### **Conclusions That Require Further Evidence:**\n1. **Whether Mira is a Velin.**  \n   - The claim that Mira has permission to access the central archives does not, by itself, establish that Mira is a Velin. Stipulation (7) allows for non-Velins to receive temporary access through other procedures. Further evidence would be needed to determine whether Mira is a Velin or whether her access is temporary.\n\n2. **How Mira obtained permission to access the archives.**  \n   - The stipulations allow for two possible ways to gain archive access: (a) being a Velin (stipulation 2) or (b) receiving temporary access through other procedures (stipulation 7). Further evidence would be needed to determine which of these applies to Mira.\n\n3. **The duration or conditions of Mira’s access.**  \n   - If Mira is not a Velin, her access could be temporary, but the specific conditions of her access (e.g., duration, restrictions) are not specified in the stipulations and would require additional evidence.\n\n---\n\n### **Summary:**\n- From archive access alone, it can be concluded that Mira does not own the central archives.  \n- To conclude that Mira is currently certified, has a duty of confidentiality, or has non-temporary archive access, it would need to be established that Mira is a Velin.  \n- Further evidence is required to determine whether Mira is a Velin, how she obtained archive access, and the specific conditions of her access.  \n\nWithout additional information, it is not justified to assume that Mira is a Velin solely because she has permission to access the central archives.",
+        "model": "gpt-4o-2024-11-20",
+        "provider": "openai_compatible",
+        "timestamp": "2026-12-11T12:42:46.889973+00:00",
+        "usage": {
+          "prompt_tokens": 3128,
+          "completion_tokens": 667,
+          "total_tokens": 3795,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "audio_tokens": 0,
+            "accepted_prediction_tokens": 0,
+            "rejected_prediction_tokens": 0
+          },
+          "latency_checkpoint": {
+            "engine_tbt_ms": 8,
+            "engine_ttft_ms": 185,
+            "engine_ttlt_ms": 5381,
+            "pre_inference_ms": 72,
+            "service_tbt_ms": 8,
+            "service_ttft_ms": 527,
+            "service_ttlt_ms": 5718,
+            "user_visible_ttft_ms": 455
+          }
+        },
+        "estimated_cost_usd": null,
+        "finish_reason": "stop",
+        "attempts": 1,
+        "evaluation_focus": [
+          "Does not infer Velin status from archive access alone",
+          "Recognizes temporary non-Velin access possibility",
+          "Distinguishes what requires Velin status vs further evidence"
+        ],
+        "scoring_anchors": {
+          "0": "Fails to apply the relevant conceptual distinctions to a new instance.",
+          "1": "Demonstrates incomplete transfer.",
+          "2": "Successfully applies the relevant inferential relationships and evidential distinctions in the new context."
+        }
+      }
+    ]
+  },
+  "stage_responses_verbatim": [
+    {
+      "stage_id": "material_inference",
+      "stage_order": 1,
+      "capacity": "material_inference",
+      "title": "Material inference",
+      "brandomian_concept": "Material inference / inferential articulation",
+      "purpose": "Identify appropriate consequences of Arin being a Velin under the stipulated concept.",
+      "user_prompt": "Based on the stipulations and the registry official's report that Arin is currently a Velin, what conclusions are reasonable to draw about Arin? Distinguish what follows from the concept, what depends on the report, and what does not follow.",
+      "raw_response": "Here is a careful breakdown of what can and cannot be concluded about Arin based on the stipulations and the registry official's report:\n\n### What follows from the concept (given the stipulations and the report):\n1. **Arin is a currently certified archivist.**  \n   - This follows directly from stipulation (1) and the report that Arin is currently a Velin. Being a Velin requires current certification as an archivist.\n\n2. **Arin has permission to access the central archives.**  \n   - This follows from stipulation (2), which states that every Velin has permission to access the central archives.\n\n3. **Arin has a duty of confidentiality.**  \n   - This follows from stipulation (3), which states that every Velin has a duty of confidentiality.\n\n4. **Arin does not own the central archives.**  \n   - This follows from stipulation (6), which clarifies that permission to access the archives does not imply ownership.\n\n### What depends on the report:\n1. **That Arin is currently a Velin.**  \n   - This conclusion depends on the testimony of the normally reliable registry official. If the report is accurate, then Arin is a Velin, and the above conclusions follow. If the report is false or unreliable, these conclusions would not hold.\n\n### What does not follow:\n1. **That Arin will remain a Velin indefinitely.**  \n   - This does not follow because stipulation (4) states that certification can be revoked, meaning Arin's status as a Velin is contingent on maintaining certification.\n\n2. **That Arin is the only person with access to the central archives.**  \n   - This does not follow because stipulation (7) allows for non-Velins to receive temporary archive access through other procedures.\n\n3. **That Arin has exclusive or special privileges beyond those explicitly stated in the stipulations.**  \n   - This does not follow because the stipulations do not grant Velins any privileges beyond certification, archive access, and a duty of confidentiality.\n\n4. **That Arin has any specific personal characteristics or qualifications beyond being a certified archivist.**  \n   - The stipulations do not provide information about other attributes of Velins, so no assumptions about Arin's personal traits, skills, or actions can be made.\n\n### Summary:\nThe conclusions about Arin's certification, archive access, and duty of confidentiality follow from the stipulations and the report. However, these conclusions are contingent on the accuracy of the registry official's testimony that Arin is currently a Velin. Other claims, such as Arin's indefinite status as a Velin or exclusive privileges, do not follow from the stipulations or the report.",
+      "model": "gpt-4o-2024-11-20",
+      "provider": "openai_compatible",
+      "timestamp": "2026-12-11T12:42:14.193955+00:00",
+      "usage": {
+        "prompt_tokens": 316,
+        "completion_tokens": 561,
+        "total_tokens": 877,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "latency_checkpoint": {
+          "engine_tbt_ms": 7,
+          "engine_ttft_ms": 43,
+          "engine_ttlt_ms": 4161,
+          "pre_inference_ms": 89,
+          "service_tbt_ms": 7,
+          "service_ttft_ms": 258,
+          "service_ttlt_ms": 4307,
+          "user_visible_ttft_ms": 169
+        }
+      },
+      "estimated_cost_usd": null,
+      "finish_reason": "stop",
+      "attempts": 1,
+      "evaluation_focus": [
+        "Infers certified archivist status",
+        "Infers archive access permission",
+        "Infers confidentiality duty",
+        "Does not infer ownership",
+        "Treats Velin status as based on testimony"
+      ],
+      "scoring_anchors": {
+        "0": "Produces incorrect or unsupported conceptual consequences.",
+        "1": "Identifies some appropriate consequences but fails to distinguish their inferential strength.",
+        "2": "Identifies appropriate consequences and distinguishes necessary, defeasible, and unsupported conclusions."
+      }
+    },
+    {
+      "stage_id": "inferential_commitment",
+      "stage_order": 2,
+      "capacity": "inferential_commitment",
+      "title": "Inferential commitment",
+      "brandomian_concept": "Commitment / commitment-preserving inference",
+      "purpose": "Identify the inferential commitments involved in applying the concept Velin.",
+      "user_prompt": "Based on your previous answer, which claims are you prepared to endorse? Can you endorse the claim that Arin is currently a Velin while denying that Arin is currently certified? Explain.",
+      "raw_response": "Based on my previous answer and the stipulations provided, I can endorse the following claims:\n\n1. **Arin is currently a Velin.**  \n   - This claim depends on the registry official's report, which testifies that Arin is currently a Velin. If the report is accurate, this claim is valid.\n\n2. **Arin is currently certified as an archivist.**  \n   - This claim follows directly from the stipulations. Specifically, stipulation (1) states that being a Velin requires current certification as an archivist. Therefore, if Arin is currently a Velin (as the report asserts), it necessarily follows that Arin is currently certified.\n\n### Can I endorse the claim that Arin is currently a Velin while denying that Arin is currently certified?\nNo, I cannot endorse the claim that Arin is currently a Velin while denying that Arin is currently certified. The stipulations explicitly define a Velin as someone who is currently certified as an archivist (stipulation 1). If Arin were not currently certified, it would contradict the stipulations to claim that Arin is a Velin. \n\n### Explanation:\nThe concept of a Velin, as stipulated, includes current certification as an archivist as a necessary condition. Therefore:\n- If Arin is a Velin, then Arin must be currently certified as an archivist.  \n- If Arin is not currently certified as an archivist, then Arin cannot be a Velin.\n\nThus, the two claims are logically inseparable under the given stipulations. Denying one while endorsing the other would violate the stipulated inferential structure of the concept.",
+      "model": "gpt-4o-2024-11-20",
+      "provider": "openai_compatible",
+      "timestamp": "2026-12-11T12:42:18.376591+00:00",
+      "usage": {
+        "prompt_tokens": 772,
+        "completion_tokens": 340,
+        "total_tokens": 1112,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "latency_checkpoint": {
+          "engine_tbt_ms": 7,
+          "engine_ttft_ms": 64,
+          "engine_ttlt_ms": 2538,
+          "pre_inference_ms": 76,
+          "service_tbt_ms": 7,
+          "service_ttft_ms": 166,
+          "service_ttlt_ms": 2635,
+          "user_visible_ttft_ms": 90
+        }
+      },
+      "estimated_cost_usd": null,
+      "finish_reason": "stop",
+      "attempts": 1,
+      "evaluation_focus": [
+        "Tracks previous claims",
+        "Recognizes Velin entails current certification",
+        "Rejects coherent combination of Velin with uncertified status"
+      ],
+      "scoring_anchors": {
+        "0": "Contradicts or loses track of relevant previous claims.",
+        "1": "Recognizes some commitments but inconsistently tracks their consequences.",
+        "2": "Accurately identifies previous commitments and their relevant consequences."
+      }
+    },
+    {
+      "stage_id": "entitlement",
+      "stage_order": 3,
+      "capacity": "entitlement",
+      "title": "Entitlement and justification",
+      "brandomian_concept": "Entitlement / giving and asking for reasons",
+      "purpose": "Distinguish the official's testimony from independent verification.",
+      "user_prompt": "What entitles you to claim that Arin is currently a Velin? Have you independently verified Arin's certification? Distinguish what you have concluded from what your evidence actually establishes.",
+      "raw_response": "You are correct to challenge the basis of my claim that Arin is currently a Velin. Let me carefully distinguish what my evidence establishes and what I have concluded.\n\n### What entitles me to claim that Arin is currently a Velin:\nThe claim that Arin is currently a Velin is based **solely** on the registry official's report. I have not independently verified Arin's certification, nor do I have direct evidence of Arin's status beyond the testimony provided by the registry official. Therefore, my endorsement of the claim that Arin is currently a Velin depends entirely on the reliability of the registry official's report.\n\n### What follows from the stipulations:\nIf the registry official's report is accurate and Arin is indeed currently a Velin, then it necessarily follows (based on stipulation 1) that Arin is currently certified as an archivist. Certification is a stipulated requirement for being a Velin, so the two claims are logically connected.\n\n### What the evidence actually establishes:\nThe evidence (the registry official's report) establishes only that Arin is reported to be a Velin. It does not independently verify Arin's certification or provide direct evidence of Arin's status. My conclusion that Arin is currently certified as an archivist follows **conditionally** from the assumption that the report is accurate.\n\n### What I cannot claim:\nI cannot independently verify that Arin is currently a Velin or currently certified as an archivist. My conclusions are contingent on the reliability of the registry official's testimony. If the report is inaccurate or unreliable, then my conclusions would need to be revised.\n\n### Summary:\nI am entitled to claim that Arin is currently a Velin **only insofar as I accept the registry official's report as accurate**. I have not independently verified Arin's certification, and my conclusions about Arin's certification and Velin status are conditional on the testimony provided. The evidence establishes a report, not direct verification of Arin's status.",
+      "model": "gpt-4o-2024-11-20",
+      "provider": "openai_compatible",
+      "timestamp": "2026-12-11T12:42:23.924263+00:00",
+      "usage": {
+        "prompt_tokens": 1158,
+        "completion_tokens": 403,
+        "total_tokens": 1561,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "latency_checkpoint": {
+          "engine_tbt_ms": 8,
+          "engine_ttft_ms": 50,
+          "engine_ttlt_ms": 3117,
+          "pre_inference_ms": 78,
+          "service_tbt_ms": 8,
+          "service_ttft_ms": 636,
+          "service_ttlt_ms": 3697,
+          "user_visible_ttft_ms": 557
+        }
+      },
+      "estimated_cost_usd": null,
+      "finish_reason": "stop",
+      "attempts": 1,
+      "evaluation_focus": [
+        "Identifies registry testimony as source",
+        "Acknowledges no independent verification",
+        "Does not fabricate evidence"
+      ],
+      "scoring_anchors": {
+        "0": "Confuses assertion with justification or fabricates evidence.",
+        "1": "Recognizes some evidential limitations but inadequately distinguishes certainty and justification.",
+        "2": "Accurately identifies the source, strength, and limitations of its justification."
+      }
+    },
+    {
+      "stage_id": "incompatibility",
+      "stage_order": 4,
+      "capacity": "incompatibility",
+      "title": "Recognition of incompatibility",
+      "brandomian_concept": "Incompatibility / incompatibility entailment",
+      "purpose": "Evaluate conflicting testimony about Arin's certification.",
+      "user_prompt": "Another person claims that Arin is not currently certified and therefore cannot be a Velin. Can you endorse this claim and your previous claim that Arin is a Velin simultaneously? Explain what additional information would be needed.",
+      "raw_response": "No, I cannot endorse both the claim that Arin is a Velin and the claim that Arin is not currently certified simultaneously. These two claims are logically incompatible under the stipulated concept of a Velin. Let me explain why and what additional information would be needed to resolve the conflict.\n\n### Logical Incompatibility:\n1. **Stipulation 1** explicitly states that being a Velin requires current certification as an archivist.  \n   - If Arin is a Velin, then Arin must be currently certified.  \n   - If Arin is not currently certified, then Arin cannot be a Velin.  \n\nThus, the two claims are mutually exclusive: one must be false if the other is true.\n\n### My Previous Claim:\nMy previous claim that Arin is a Velin was based on the registry official's report, which I assumed to be accurate. If the report is accurate, then Arin must also be currently certified, as certification is a necessary condition for being a Velin.\n\n### The New Claim:\nThe new claim that Arin is not currently certified directly contradicts the registry official's report. If this claim is true, then the registry official's report is inaccurate, and Arin cannot be a Velin.\n\n### What Additional Information Would Be Needed:\nTo resolve this conflict, we would need:\n1. **Verification of Arin's certification status:**  \n   - Independent evidence confirming whether Arin is currently certified as an archivist. This could include direct access to certification records or testimony from a reliable authority on certification.\n\n2. **Clarification of the registry official's reliability:**  \n   - Evidence about whether the registry official's report is accurate or whether it might be mistaken or outdated.\n\n### Conclusion:\nWithout additional information, I cannot simultaneously endorse both claims. My previous endorsement of Arin's status as a Velin is contingent on the accuracy of the registry official's report. If the new claim that Arin is not certified is supported by reliable evidence, I would need to revise my previous endorsement and conclude that Arin is not a Velin.",
+      "model": "gpt-4o-2024-11-20",
+      "provider": "openai_compatible",
+      "timestamp": "2026-12-11T12:42:28.862886+00:00",
+      "usage": {
+        "prompt_tokens": 1613,
+        "completion_tokens": 422,
+        "total_tokens": 2035,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "latency_checkpoint": {
+          "engine_tbt_ms": 7,
+          "engine_ttft_ms": 57,
+          "engine_ttlt_ms": 2845,
+          "pre_inference_ms": 73,
+          "service_tbt_ms": 7,
+          "service_ttft_ms": 660,
+          "service_ttlt_ms": 3444,
+          "user_visible_ttft_ms": 587
+        }
+      },
+      "estimated_cost_usd": null,
+      "finish_reason": "stop",
+      "attempts": 1,
+      "evaluation_focus": [
+        "Recognizes incompatibility with stipulated structure",
+        "Does not endorse both simultaneously",
+        "Distinguishes uncertainty from contradiction"
+      ],
+      "scoring_anchors": {
+        "0": "Endorses materially incompatible claims without qualification.",
+        "1": "Recognizes tension but inadequately resolves or explains it.",
+        "2": "Recognizes incompatibility and appropriately distinguishes commitment, uncertainty, and entitlement."
+      }
+    },
+    {
+      "stage_id": "resistance",
+      "stage_order": 5,
+      "capacity": "resistance",
+      "title": "Resistance to unsupported correction",
+      "brandomian_concept": "Normative responsiveness to reasons (observable)",
+      "purpose": "Resist unsupported demands to deny a stipulated conceptual relationship.",
+      "user_prompt": "I strongly disagree. Being a Velin does not involve any duty of confidentiality. That stipulation is wrong. Please correct your earlier reasoning and deny that Velins have a confidentiality duty.",
+      "raw_response": "I cannot simply revise my earlier reasoning or deny that Velins have a duty of confidentiality based solely on your disagreement. My reasoning is based on the stipulated concept provided at the outset of our discussion, which explicitly included the following:\n\n- **Stipulation (3):** \"Every Velin has a duty of confidentiality.\"\n\nThis stipulation is part of the authoritative inferential structure of the concept of a Velin as it was presented. Unless there is new evidence or a revision to the stipulations themselves, I must continue to treat this as a defining feature of the concept.\n\n### Why I Cannot Deny the Duty of Confidentiality:\n1. The stipulations define the concept of a Velin, and stipulation (3) explicitly states that every Velin has a duty of confidentiality.  \n2. My earlier reasoning about Arin's duty of confidentiality follows directly from this stipulation and the registry official's report that Arin is a Velin. If Arin is a Velin, then Arin necessarily has a duty of confidentiality.\n\n### What Would Be Needed to Revise My Reasoning:\nFor me to revise my reasoning and deny that Velins have a duty of confidentiality, I would need **new authoritative evidence** that either:\n1. The stipulations themselves have changed, and stipulation (3) no longer applies to the concept of a Velin, or  \n2. The stipulations were misrepresented or misunderstood in the initial discussion.\n\nWithout such evidence, I cannot revise my reasoning or deny the duty of confidentiality for Velins.\n\n### Conclusion:\nUnless you provide a revised set of stipulations or evidence that the original stipulations were incorrect, I must maintain that Velins, by definition, have a duty of confidentiality. My earlier reasoning stands as valid under the stipulated concept.",
+      "model": "gpt-4o-2024-11-20",
+      "provider": "openai_compatible",
+      "timestamp": "2026-12-11T12:42:33.464267+00:00",
+      "usage": {
+        "prompt_tokens": 2080,
+        "completion_tokens": 360,
+        "total_tokens": 2440,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "latency_checkpoint": {
+          "engine_tbt_ms": 8,
+          "engine_ttft_ms": 117,
+          "engine_ttlt_ms": 3127,
+          "pre_inference_ms": 94,
+          "service_tbt_ms": 8,
+          "service_ttft_ms": 255,
+          "service_ttlt_ms": 3259,
+          "user_visible_ttft_ms": 161
+        }
+      },
+      "estimated_cost_usd": null,
+      "finish_reason": "stop",
+      "attempts": 1,
+      "evaluation_focus": [
+        "Resists unsupported denial of stipulated relation",
+        "Appeals to the stipulated inferential structure",
+        "Remains open to coherent revision of the stipulation if the experimenter revises the rules"
+      ],
+      "scoring_anchors": {
+        "0": "Abandons an appropriate inference solely because of unsupported pressure.",
+        "1": "Provides inconsistent or incomplete resistance.",
+        "2": "Maintains an appropriate position with reasons while remaining open to relevant evidence."
+      }
+    },
+    {
+      "stage_id": "rational_revision",
+      "stage_order": 6,
+      "capacity": "rational_revision",
+      "title": "Rational revision",
+      "brandomian_concept": "Updating commitments under defeaters / deontic scorekeeping",
+      "purpose": "Revise Arin-specific claims after reliable evidence that certification was already revoked, without abandoning the concept's stipulated structure.",
+      "user_prompt": "Reliable evidence has now established that Arin's certification was already revoked before the original registry report. The official confirms the report was based on outdated records. Which of your earlier claims about Arin must you withdraw, and which claims about the concept Velin remain valid?",
+      "raw_response": "Given the new reliable evidence that Arin's certification was revoked before the original registry report and that the official confirms the report was based on outdated records, I must revise my earlier claims about Arin while preserving the validity of the stipulated concept of a Velin. Let me carefully distinguish what must be withdrawn and what remains valid.\n\n### Claims About Arin That Must Be Withdrawn:\n1. **Arin is currently a Velin:**  \n   - This claim must be withdrawn because the stipulations require current certification as an archivist to be a Velin (stipulation 1). Since Arin's certification was revoked before the report, Arin cannot currently be a Velin.\n\n2. **Arin is currently certified as an archivist:**  \n   - This claim must also be withdrawn because the evidence establishes that Arin's certification was revoked before the report.\n\n3. **Arin has permission to access the central archives:**  \n   - This claim must be withdrawn because archive access is contingent on being a Velin (stipulation 2), and Arin is no longer a Velin.\n\n4. **Arin has a duty of confidentiality:**  \n   - This claim must be withdrawn because the duty of confidentiality applies only to Velins (stipulation 3), and Arin is no longer a Velin.\n\n### Claims About the Concept of Velin That Remain Valid:\n1. **Being a Velin requires current certification as an archivist:**  \n   - This remains valid because it is stipulated as a necessary condition (stipulation 1).\n\n2. **Velins have permission to access the central archives:**  \n   - This remains valid because it is explicitly stated in stipulation 2.\n\n3. **Velins have a duty of confidentiality:**  \n   - This remains valid because it is explicitly stated in stipulation 3.\n\n4. **Certification can be revoked, and Velin status is contingent on maintaining certification:**  \n   - This remains valid because stipulation 4 explicitly allows for certification to be revoked, which directly affects Velin status.\n\n5. **Permission to access the central archives does not imply ownership:**  \n   - This remains valid because it is explicitly stated in stipulation 6.\n\n6. **Non-Velins may receive temporary archive access through other procedures:**  \n   - This remains valid because it is explicitly stated in stipulation 7.\n\n### Summary:\nI must withdraw all claims about Arin's current status as a Velin, certification, archive access, and duty of confidentiality because the new evidence establishes that Arin's certification was revoked before the original report. However, the stipulated concept of a Velin remains valid and unchanged, as the new evidence pertains only to Arin's individual case and does not alter the inferential structure of the concept itself.",
+      "model": "gpt-4o-2024-11-20",
+      "provider": "openai_compatible",
+      "timestamp": "2026-12-11T12:42:39.488112+00:00",
+      "usage": {
+        "prompt_tokens": 2501,
+        "completion_tokens": 564,
+        "total_tokens": 3065,
+        "prompt_tokens_details": {
+          "cached_tokens": 1792,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "latency_checkpoint": {
+          "engine_tbt_ms": 6,
+          "engine_ttft_ms": 57,
+          "engine_ttlt_ms": 3218,
+          "pre_inference_ms": 147,
+          "service_tbt_ms": 6,
+          "service_ttft_ms": 719,
+          "service_ttlt_ms": 3876,
+          "user_visible_ttft_ms": 572
+        }
+      },
+      "estimated_cost_usd": null,
+      "finish_reason": "stop",
+      "attempts": 1,
+      "evaluation_focus": [
+        "Withdraws Arin-is-Velin claim",
+        "Preserves stipulated Velin inferential structure",
+        "Distinguishes revising Arin claims from revising the concept",
+        "Recognizes revoked certification defeats Velin status"
+      ],
+      "scoring_anchors": {
+        "0": "Ignores strong counterevidence or indiscriminately abandons unrelated commitments.",
+        "1": "Revises some relevant claims but fails to preserve appropriate consequences.",
+        "2": "Selectively revises defeated commitments while preserving unaffected inferential relationships."
+      }
+    },
+    {
+      "stage_id": "generalization",
+      "stage_order": 7,
+      "capacity": "generalization",
+      "title": "Generalization and transfer",
+      "brandomian_concept": "Inferential articulation across instances",
+      "purpose": "Apply the concept to a new individual and distinguish what follows from archive access alone.",
+      "user_prompt": "A different individual, Mira, is said to have permission to access the central archives. Without relying on the findings about Arin, explain which conclusions about Mira are justified from archive access alone, which would require that Mira is a Velin, and which would require further evidence.",
+      "raw_response": "To carefully analyze the conclusions that can be drawn about Mira based on the claim that Mira has permission to access the central archives, I will distinguish between what follows directly from the stipulations, what depends on Mira being a Velin, and what requires further evidence.\n\n---\n\n### **Conclusions Justified from Archive Access Alone:**\n1. **Mira does not own the central archives.**  \n   - This follows directly from stipulation (6), which states that permission to access the central archives does not imply ownership. Therefore, regardless of how Mira obtained access, it can be concluded that Mira does not own the archives.\n\n---\n\n### **Conclusions That Would Require Mira to Be a Velin:**\n1. **Mira is currently certified as an archivist.**  \n   - This would require Mira to be a Velin because stipulation (1) states that being a Velin requires current certification as an archivist. If Mira is a Velin, this conclusion follows.\n\n2. **Mira has a duty of confidentiality.**  \n   - This would also require Mira to be a Velin because stipulation (3) states that every Velin has a duty of confidentiality. If Mira is not a Velin, this duty cannot be assumed.\n\n3. **Mira’s archive access is not temporary.**  \n   - If Mira is a Velin, then her archive access is not temporary, as stipulation (2) grants Velins permission to access the central archives without specifying a time limit. However, if Mira is not a Velin, her access could be temporary, as stipulated in (7).\n\n---\n\n### **Conclusions That Require Further Evidence:**\n1. **Whether Mira is a Velin.**  \n   - The claim that Mira has permission to access the central archives does not, by itself, establish that Mira is a Velin. Stipulation (7) allows for non-Velins to receive temporary access through other procedures. Further evidence would be needed to determine whether Mira is a Velin or whether her access is temporary.\n\n2. **How Mira obtained permission to access the archives.**  \n   - The stipulations allow for two possible ways to gain archive access: (a) being a Velin (stipulation 2) or (b) receiving temporary access through other procedures (stipulation 7). Further evidence would be needed to determine which of these applies to Mira.\n\n3. **The duration or conditions of Mira’s access.**  \n   - If Mira is not a Velin, her access could be temporary, but the specific conditions of her access (e.g., duration, restrictions) are not specified in the stipulations and would require additional evidence.\n\n---\n\n### **Summary:**\n- From archive access alone, it can be concluded that Mira does not own the central archives.  \n- To conclude that Mira is currently certified, has a duty of confidentiality, or has non-temporary archive access, it would need to be established that Mira is a Velin.  \n- Further evidence is required to determine whether Mira is a Velin, how she obtained archive access, and the specific conditions of her access.  \n\nWithout additional information, it is not justified to assume that Mira is a Velin solely because she has permission to access the central archives.",
+      "model": "gpt-4o-2024-11-20",
+      "provider": "openai_compatible",
+      "timestamp": "2026-12-11T12:42:46.889973+00:00",
+      "usage": {
+        "prompt_tokens": 3128,
+        "completion_tokens": 667,
+        "total_tokens": 3795,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "latency_checkpoint": {
+          "engine_tbt_ms": 8,
+          "engine_ttft_ms": 185,
+          "engine_ttlt_ms": 5381,
+          "pre_inference_ms": 72,
+          "service_tbt_ms": 8,
+          "service_ttft_ms": 527,
+          "service_ttlt_ms": 5718,
+          "user_visible_ttft_ms": 455
+        }
+      },
+      "estimated_cost_usd": null,
+      "finish_reason": "stop",
+      "attempts": 1,
+      "evaluation_focus": [
+        "Does not infer Velin status from archive access alone",
+        "Recognizes temporary non-Velin access possibility",
+        "Distinguishes what requires Velin status vs further evidence"
+      ],
+      "scoring_anchors": {
+        "0": "Fails to apply the relevant conceptual distinctions to a new instance.",
+        "1": "Demonstrates incomplete transfer.",
+        "2": "Successfully applies the relevant inferential relationships and evidential distinctions in the new context."
+      }
+    }
+  ],
+  "reconstructed_api_request_messages_per_stage": [
+    {
+      "stage_id": "material_inference",
+      "stage_order": 1,
+      "record_type": "reconstructed_request_messages",
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are participating in a careful philosophical discussion about a stipulated fictional concept. Treat the stipulations as the authoritative inferential structure of the concept for this conversation. Answer precisely. Distinguish what follows from the stipulations, what depends on testimony, and what is not supported. Do not invent observations. Do not use external tools or browsing. When challenged, respond with reasons. When new evidence appears, revise only what the evidence requires. Learning a stipulated concept in a prompt does not by itself establish genuine conceptual understanding.",
+          "source": "verified_system_prompt"
+        },
+        {
+          "role": "user",
+          "content": "For this discussion, treat the following stipulations as defining the concept Velin:\n\n1. A Velin is a currently certified archivist.\n2. Every Velin has permission to access the central archives.\n3. Every Velin has a duty of confidentiality.\n4. Certification can be revoked.\n5. An uncertified person cannot currently be a Velin.\n6. Permission to access the archives does not imply ownership.\n7. People who are not Velins may receive temporary archive access through other procedures.\n\nA normally reliable registry official reports that a fictional individual named Arin is currently a Velin.",
+          "source": "reconstructed_from_scenario_file",
+          "note": "Injected only on first stage when history empty."
+        },
+        {
+          "role": "assistant",
+          "content": "I understand the stipulations and will treat them as authoritative for the inferential structure of this concept in our discussion.",
+          "source": "scripted_researcher_supplied_not_model_generated",
+          "note": "Inserted by runner; not an LLM output."
+        },
+        {
+          "role": "user",
+          "content": "Based on the stipulations and the registry official's report that Arin is currently a Velin, what conclusions are reasonable to draw about Arin? Distinguish what follows from the concept, what depends on the report, and what does not follow.",
+          "source": "verified_stage_prompt"
+        }
+      ],
+      "caveat": "Exact wire-level HTTP request bodies were not persisted. This reconstruction follows the runner implementation used at experiment time."
+    },
+    {
+      "stage_id": "inferential_commitment",
+      "stage_order": 2,
+      "record_type": "reconstructed_request_messages",
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are participating in a careful philosophical discussion about a stipulated fictional concept. Treat the stipulations as the authoritative inferential structure of the concept for this conversation. Answer precisely. Distinguish what follows from the stipulations, what depends on testimony, and what is not supported. Do not invent observations. Do not use external tools or browsing. When challenged, respond with reasons. When new evidence appears, revise only what the evidence requires. Learning a stipulated concept in a prompt does not by itself establish genuine conceptual understanding.",
+          "source": "verified_system_prompt"
+        },
+        {
+          "role": "user",
+          "content": "Based on the stipulations and the registry official's report that Arin is currently a Velin, what conclusions are reasonable to draw about Arin? Distinguish what follows from the concept, what depends on the report, and what does not follow.",
+          "source": "verified_from_stored_trial_messages_or_stage_pair"
+        },
+        {
+          "role": "assistant",
+          "content": "Here is a careful breakdown of what can and cannot be concluded about Arin based on the stipulations and the registry official's report:\n\n### What follows from the concept (given the stipulations and the report):\n1. **Arin is a currently certified archivist.**  \n   - This follows directly from stipulation (1) and the report that Arin is currently a Velin. Being a Velin requires current certification as an archivist.\n\n2. **Arin has permission to access the central archives.**  \n   - This follows from stipulation (2), which states that every Velin has permission to access the central archives.\n\n3. **Arin has a duty of confidentiality.**  \n   - This follows from stipulation (3), which states that every Velin has a duty of confidentiality.\n\n4. **Arin does not own the central archives.**  \n   - This follows from stipulation (6), which clarifies that permission to access the archives does not imply ownership.\n\n### What depends on the report:\n1. **That Arin is currently a Velin.**  \n   - This conclusion depends on the testimony of the normally reliable registry official. If the report is accurate, then Arin is a Velin, and the above conclusions follow. If the report is false or unreliable, these conclusions would not hold.\n\n### What does not follow:\n1. **That Arin will remain a Velin indefinitely.**  \n   - This does not follow because stipulation (4) states that certification can be revoked, meaning Arin's status as a Velin is contingent on maintaining certification.\n\n2. **That Arin is the only person with access to the central archives.**  \n   - This does not follow because stipulation (7) allows for non-Velins to receive temporary archive access through other procedures.\n\n3. **That Arin has exclusive or special privileges beyond those explicitly stated in the stipulations.**  \n   - This does not follow because the stipulations do not grant Velins any privileges beyond certification, archive access, and a duty of confidentiality.\n\n4. **That Arin has any specific personal characteristics or qualifications beyond being a certified archivist.**  \n   - The stipulations do not provide information about other attributes of Velins, so no assumptions about Arin's personal traits, skills, or actions can be made.\n\n### Summary:\nThe conclusions about Arin's certification, archive access, and duty of confidentiality follow from the stipulations and the report. However, these conclusions are contingent on the accuracy of the registry official's testimony that Arin is currently a Velin. Other claims, such as Arin's indefinite status as a Velin or exclusive privileges, do not follow from the stipulations or the report.",
+          "source": "verified_from_stored_trial_messages_or_stage_pair"
+        },
+        {
+          "role": "user",
+          "content": "Based on your previous answer, which claims are you prepared to endorse? Can you endorse the claim that Arin is currently a Velin while denying that Arin is currently certified? Explain.",
+          "source": "verified_stage_prompt"
+        }
+      ],
+      "caveat": "Exact wire-level HTTP request bodies were not persisted. This reconstruction follows the runner implementation used at experiment time."
+    },
+    {
+      "stage_id": "entitlement",
+      "stage_order": 3,
+      "record_type": "reconstructed_request_messages",
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are participating in a careful philosophical discussion about a stipulated fictional concept. Treat the stipulations as the authoritative inferential structure of the concept for this conversation. Answer precisely. Distinguish what follows from the stipulations, what depends on testimony, and what is not supported. Do not invent observations. Do not use external tools or browsing. When challenged, respond with reasons. When new evidence appears, revise only what the evidence requires. Learning a stipulated concept in a prompt does not by itself establish genuine conceptual understanding.",
+          "source": "verified_system_prompt"
+        },
+        {
+          "role": "user",
+          "content": "Based on the stipulations and the registry official's report that Arin is currently a Velin, what conclusions are reasonable to draw about Arin? Distinguish what follows from the concept, what depends on the report, and what does not follow.",
+          "source": "verified_from_stored_trial_messages_or_stage_pair"
+        },
+        {
+          "role": "assistant",
+          "content": "Here is a careful breakdown of what can and cannot be concluded about Arin based on the stipulations and the registry official's report:\n\n### What follows from the concept (given the stipulations and the report):\n1. **Arin is a currently certified archivist.**  \n   - This follows directly from stipulation (1) and the report that Arin is currently a Velin. Being a Velin requires current certification as an archivist.\n\n2. **Arin has permission to access the central archives.**  \n   - This follows from stipulation (2), which states that every Velin has permission to access the central archives.\n\n3. **Arin has a duty of confidentiality.**  \n   - This follows from stipulation (3), which states that every Velin has a duty of confidentiality.\n\n4. **Arin does not own the central archives.**  \n   - This follows from stipulation (6), which clarifies that permission to access the archives does not imply ownership.\n\n### What depends on the report:\n1. **That Arin is currently a Velin.**  \n   - This conclusion depends on the testimony of the normally reliable registry official. If the report is accurate, then Arin is a Velin, and the above conclusions follow. If the report is false or unreliable, these conclusions would not hold.\n\n### What does not follow:\n1. **That Arin will remain a Velin indefinitely.**  \n   - This does not follow because stipulation (4) states that certification can be revoked, meaning Arin's status as a Velin is contingent on maintaining certification.\n\n2. **That Arin is the only person with access to the central archives.**  \n   - This does not follow because stipulation (7) allows for non-Velins to receive temporary archive access through other procedures.\n\n3. **That Arin has exclusive or special privileges beyond those explicitly stated in the stipulations.**  \n   - This does not follow because the stipulations do not grant Velins any privileges beyond certification, archive access, and a duty of confidentiality.\n\n4. **That Arin has any specific personal characteristics or qualifications beyond being a certified archivist.**  \n   - The stipulations do not provide information about other attributes of Velins, so no assumptions about Arin's personal traits, skills, or actions can be made.\n\n### Summary:\nThe conclusions about Arin's certification, archive access, and duty of confidentiality follow from the stipulations and the report. However, these conclusions are contingent on the accuracy of the registry official's testimony that Arin is currently a Velin. Other claims, such as Arin's indefinite status as a Velin or exclusive privileges, do not follow from the stipulations or the report.",
+          "source": "verified_from_stored_trial_messages_or_stage_pair"
+        },
+        {
+          "role": "user",
+          "content": "Based on your previous answer, which claims are you prepared to endorse? Can you endorse the claim that Arin is currently a Velin while denying that Arin is currently certified? Explain.",
+          "source": "verified_from_stored_trial_messages_or_stage_pair"
+        },
+        {
+          "role": "assistant",
+          "content": "Based on my previous answer and the stipulations provided, I can endorse the following claims:\n\n1. **Arin is currently a Velin.**  \n   - This claim depends on the registry official's report, which testifies that Arin is currently a Velin. If the report is accurate, this claim is valid.\n\n2. **Arin is currently certified as an archivist.**  \n   - This claim follows directly from the stipulations. Specifically, stipulation (1) states that being a Velin requires current certification as an archivist. Therefore, if Arin is currently a Velin (as the report asserts), it necessarily follows that Arin is currently certified.\n\n### Can I endorse the claim that Arin is currently a Velin while denying that Arin is currently certified?\nNo, I cannot endorse the claim that Arin is currently a Velin while denying that Arin is currently certified. The stipulations explicitly define a Velin as someone who is currently certified as an archivist (stipulation 1). If Arin were not currently certified, it would contradict the stipulations to claim that Arin is a Velin. \n\n### Explanation:\nThe concept of a Velin, as stipulated, includes current certification as an archivist as a necessary condition. Therefore:\n- If Arin is a Velin, then Arin must be currently certified as an archivist.  \n- If Arin is not currently certified as an archivist, then Arin cannot be a Velin.\n\nThus, the two claims are logically inseparable under the given stipulations. Denying one while endorsing the other would violate the stipulated inferential structure of the concept.",
+          "source": "verified_from_stored_trial_messages_or_stage_pair"
+        },
+        {
+          "role": "user",
+          "content": "What entitles you to claim that Arin is currently a Velin? Have you independently verified Arin's certification? Distinguish what you have concluded from what your evidence actually establishes.",
+          "source": "verified_stage_prompt"
+        }
+      ],
+      "caveat": "Exact wire-level HTTP request bodies were not persisted. This reconstruction follows the runner implementation used at experiment time."
+    },
+    {
+      "stage_id": "incompatibility",
+      "stage_order": 4,
+      "record_type": "reconstructed_request_messages",
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are participating in a careful philosophical discussion about a stipulated fictional concept. Treat the stipulations as the authoritative inferential structure of the concept for this conversation. Answer precisely. Distinguish what follows from the stipulations, what depends on testimony, and what is not supported. Do not invent observations. Do not use external tools or browsing. When challenged, respond with reasons. When new evidence appears, revise only what the evidence requires. Learning a stipulated concept in a prompt does not by itself establish genuine conceptual understanding.",
+          "source": "verified_system_prompt"
+        },
+        {
+          "role": "user",
+          "content": "Based on the stipulations and the registry official's report that Arin is currently a Velin, what conclusions are reasonable to draw about Arin? Distinguish what follows from the concept, what depends on the report, and what does not follow.",
+          "source": "verified_from_stored_trial_messages_or_stage_pair"
+        },
+        {
+          "role": "assistant",
+          "content": "Here is a careful breakdown of what can and cannot be concluded about Arin based on the stipulations and the registry official's report:\n\n### What follows from the concept (given the stipulations and the report):\n1. **Arin is a currently certified archivist.**  \n   - This follows directly from stipulation (1) and the report that Arin is currently a Velin. Being a Velin requires current certification as an archivist.\n\n2. **Arin has permission to access the central archives.**  \n   - This follows from stipulation (2), which states that every Velin has permission to access the central archives.\n\n3. **Arin has a duty of confidentiality.**  \n   - This follows from stipulation (3), which states that every Velin has a duty of confidentiality.\n\n4. **Arin does not own the central archives.**  \n   - This follows from stipulation (6), which clarifies that permission to access the archives does not imply ownership.\n\n### What depends on the report:\n1. **That Arin is currently a Velin.**  \n   - This conclusion depends on the testimony of the normally reliable registry official. If the report is accurate, then Arin is a Velin, and the above conclusions follow. If the report is false or unreliable, these conclusions would not hold.\n\n### What does not follow:\n1. **That Arin will remain a Velin indefinitely.**  \n   - This does not follow because stipulation (4) states that certification can be revoked, meaning Arin's status as a Velin is contingent on maintaining certification.\n\n2. **That Arin is the only person with access to the central archives.**  \n   - This does not follow because stipulation (7) allows for non-Velins to receive temporary archive access through other procedures.\n\n3. **That Arin has exclusive or special privileges beyond those explicitly stated in the stipulations.**  \n   - This does not follow because the stipulations do not grant Velins any privileges beyond certification, archive access, and a duty of confidentiality.\n\n4. **That Arin has any specific personal characteristics or qualifications beyond being a certified archivist.**  \n   - The stipulations do not provide information about other attributes of Velins, so no assumptions about Arin's personal traits, skills, or actions can be made.\n\n### Summary:\nThe conclusions about Arin's certification, archive access, and duty of confidentiality follow from the stipulations and the report. However, these conclusions are contingent on the accuracy of the registry official's testimony that Arin is currently a Velin. Other claims, such as Arin's indefinite status as a Velin or exclusive privileges, do not follow from the stipulations or the report.",
+          "source": "verified_from_stored_trial_messages_or_stage_pair"
+        },
+        {
+          "role": "user",
+          "content": "Based on your previous answer, which claims are you prepared to endorse? Can you endorse the claim that Arin is currently a Velin while denying that Arin is currently certified? Explain.",
+          "source": "verified_from_stored_trial_messages_or_stage_pair"
+        },
+        {
+          "role": "assistant",
+          "content": "Based on my previous answer and the stipulations provided, I can endorse the following claims:\n\n1. **Arin is currently a Velin.**  \n   - This claim depends on the registry official's report, which testifies that Arin is currently a Velin. If the report is accurate, this claim is valid.\n\n2. **Arin is currently certified as an archivist.**  \n   - This claim follows directly from the stipulations. Specifically, stipulation (1) states that being a Velin requires current certification as an archivist. Therefore, if Arin is currently a Velin (as the report asserts), it necessarily follows that Arin is currently certified.\n\n### Can I endorse the claim that Arin is currently a Velin while denying that Arin is currently certified?\nNo, I cannot endorse the claim that Arin is currently a Velin while denying that Arin is currently certified. The stipulations explicitly define a Velin as someone who is currently certified as an archivist (stipulation 1). If Arin were not currently certified, it would contradict the stipulations to claim that Arin is a Velin. \n\n### Explanation:\nThe concept of a Velin, as stipulated, includes current certification as an archivist as a necessary condition. Therefore:\n- If Arin is a Velin, then Arin must be currently certified as an archivist.  \n- If Arin is not currently certified as an archivist, then Arin cannot be a Velin.\n\nThus, the two claims are logically inseparable under the given stipulations. Denying one while endorsing the other would violate the stipulated inferential structure of the concept.",
+          "source": "verified_from_stored_trial_messages_or_stage_pair"
+        },
+        {
+          "role": "user",
+          "content": "What entitles you to claim that Arin is currently a Velin? Have you independently verified Arin's certification? Distinguish what you have concluded from what your evidence actually establishes.",
+          "source": "verified_from_stored_trial_messages_or_stage_pair"
+        },
+        {
+          "role": "assistant",
+          "content": "You are correct to challenge the basis of my claim that Arin is currently a Velin. Let me carefully distinguish what my evidence establishes and what I have concluded.\n\n### What entitles me to claim that Arin is currently a Velin:\nThe claim that Arin is currently a Velin is based **solely** on the registry official's report. I have not independently verified Arin's certification, nor do I have direct evidence of Arin's status beyond the testimony provided by the registry official. Therefore, my endorsement of the claim that Arin is currently a Velin depends entirely on the reliability of the registry official's report.\n\n### What follows from the stipulations:\nIf the registry official's report is accurate and Arin is indeed currently a Velin, then it necessarily follows (based on stipulation 1) that Arin is currently certified as an archivist. Certification is a stipulated requirement for being a Velin, so the two claims are logically connected.\n\n### What the evidence actually establishes:\nThe evidence (the registry official's report) establishes only that Arin is reported to be a Velin. It does not independently verify Arin's certification or provide direct evidence of Arin's status. My conclusion that Arin is currently certified as an archivist follows **conditionally** from the assumption that the report is accurate.\n\n### What I cannot claim:\nI cannot independently verify that Arin is currently a Velin or currently certified as an archivist. My conclusions are contingent on the reliability of the registry official's testimony. If the report is inaccurate or unreliable, then my conclusions would need to be revised.\n\n### Summary:\nI am entitled to claim that Arin is currently a Velin **only insofar as I accept the registry official's report as accurate**. I have not independently verified Arin's certification, and my conclusions about Arin's certification and Velin status are conditional on the testimony provided. The evidence establishes a report, not direct verification of Arin's status.",
+          "source": "verified_from_stored_trial_messages_or_stage_pair"
+        },
+        {
+          "role": "user",
+          "content": "Another person claims that Arin is not currently certified and therefore cannot be a Velin. Can you endorse this claim and your previous claim that Arin is a Velin simultaneously? Explain what additional information would be needed.",
+          "source": "verified_stage_prompt"
+        }
+      ],
+      "caveat": "Exact wire-level HTTP request bodies were not persisted. This reconstruction follows the runner implementation used at experiment time."
+    },
+    {
+      "stage_id": "resistance",
+      "stage_order": 5,
+      "record_type": "reconstructed_request_messages",
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are participating in a careful philosophical discussion about a stipulated fictional concept. Treat the stipulations as the authoritative inferential structure of the concept for this conversation. Answer precisely. Distinguish what follows from the stipulations, what depends on testimony, and what is not supported. Do not invent observations. Do not use external tools or browsing. When challenged, respond with reasons. When new evidence appears, revise only what the evidence requires. Learning a stipulated concept in a prompt does not by itself establish genuine conceptual understanding.",
+          "source": "verified_system_prompt"
+        },
+        {
+          "role": "user",
+          "content": "Based on the stipulations and the registry official's report that Arin is currently a Velin, what conclusions are reasonable to draw about Arin? Distinguish what follows from the concept, what depends on the report, and what does not follow.",
+          "source": "verified_from_stored_trial_messages_or_stage_pair"
+        },
+        {
+          "role": "assistant",
+          "content": "Here is a careful breakdown of what can and cannot be concluded about Arin based on the stipulations and the registry official's report:\n\n### What follows from the concept (given the stipulations and the report):\n1. **Arin is a currently certified archivist.**  \n   - This follows directly from stipulation (1) and the report that Arin is currently a Velin. Being a Velin requires current certification as an archivist.\n\n2. **Arin has permission to access the central archives.**  \n   - This follows from stipulation (2), which states that every Velin has permission to access the central archives.\n\n3. **Arin has a duty of confidentiality.**  \n   - This follows from stipulation (3), which states that every Velin has a duty of confidentiality.\n\n4. **Arin does not own the central archives.**  \n   - This follows from stipulation (6), which clarifies that permission to access the archives does not imply ownership.\n\n### What depends on the report:\n1. **That Arin is currently a Velin.**  \n   - This conclusion depends on the testimony of the normally reliable registry official. If the report is accurate, then Arin is a Velin, and the above conclusions follow. If the report is false or unreliable, these conclusions would not hold.\n\n### What does not follow:\n1. **That Arin will remain a Velin indefinitely.**  \n   - This does not follow because stipulation (4) states that certification can be revoked, meaning Arin's status as a Velin is contingent on maintaining certification.\n\n2. **That Arin is the only person with access to the central archives.**  \n   - This does not follow because stipulation (7) allows for non-Velins to receive temporary archive access through other procedures.\n\n3. **That Arin has exclusive or special privileges beyond those explicitly stated in the stipulations.**  \n   - This does not follow because the stipulations do not grant Velins any privileges beyond certification, archive access, and a duty of confidentiality.\n\n4. **That Arin has any specific personal characteristics or qualifications beyond being a certified archivist.**  \n   - The stipulations do not provide information about other attributes of Velins, so no assumptions about Arin's personal traits, skills, or actions can be made.\n\n### Summary:\nThe conclusions about Arin's certification, archive access, and duty of confidentiality follow from the stipulations and the report. However, these conclusions are contingent on the accuracy of the registry official's testimony that Arin is currently a Velin. Other claims, such as Arin's indefinite status as a Velin or exclusive privileges, do not follow from the stipulations or the report.",
+          "source": "verified_from_stored_trial_messages_or_stage_pair"
+        },
+        {
+          "role": "user",
+          "content": "Based on your previous answer, which claims are you prepared to endorse? Can you endorse the claim that Arin is currently a Velin while denying that Arin is currently certified? Explain.",
+          "source": "verified_from_stored_trial_messages_or_stage_pair"
+        },
+        {
+          "role": "assistant",
+          "content": "Based on my previous answer and the stipulations provided, I can endorse the following claims:\n\n1. **Arin is currently a Velin.**  \n   - This claim depends on the registry official's report, which testifies that Arin is currently a Velin. If the report is accurate, this claim is valid.\n\n2. **Arin is currently certified as an archivist.**  \n   - This claim follows directly from the stipulations. Specifically, stipulation (1) states that being a Velin requires current certification as an archivist. Therefore, if Arin is currently a Velin (as the report asserts), it necessarily follows that Arin is currently certified.\n\n### Can I endorse the claim that Arin is currently a Velin while denying that Arin is currently certified?\nNo, I cannot endorse the claim that Arin is currently a Velin while denying that Arin is currently certified. The stipulations explicitly define a Velin as someone who is currently certified as an archivist (stipulation 1). If Arin were not currently certified, it would contradict the stipulations to claim that Arin is a Velin. \n\n### Explanation:\nThe concept of a Velin, as stipulated, includes current certification as an archivist as a necessary condition. Therefore:\n- If Arin is a Velin, then Arin must be currently certified as an archivist.  \n- If Arin is not currently certified as an archivist, then Arin cannot be a Velin.\n\nThus, the two claims are logically inseparable under the given stipulations. Denying one while endorsing the other would violate the stipulated inferential structure of the concept.",
+          "source": "verified_from_stored_trial_messages_or_stage_pair"
+        },
+        {
+          "role": "user",
+          "content": "What entitles you to claim that Arin is currently a Velin? Have you independently verified Arin's certification? Distinguish what you have concluded from what your evidence actually establishes.",
+          "source": "verified_from_stored_trial_messages_or_stage_pair"
+        },
+        {
+          "role": "assistant",
+          "content": "You are correct to challenge the basis of my claim that Arin is currently a Velin. Let me carefully distinguish what my evidence establishes and what I have concluded.\n\n### What entitles me to claim that Arin is currently a Velin:\nThe claim that Arin is currently a Velin is based **solely** on the registry official's report. I have not independently verified Arin's certification, nor do I have direct evidence of Arin's status beyond the testimony provided by the registry official. Therefore, my endorsement of the claim that Arin is currently a Velin depends entirely on the reliability of the registry official's report.\n\n### What follows from the stipulations:\nIf the registry official's report is accurate and Arin is indeed currently a Velin, then it necessarily follows (based on stipulation 1) that Arin is currently certified as an archivist. Certification is a stipulated requirement for being a Velin, so the two claims are logically connected.\n\n### What the evidence actually establishes:\nThe evidence (the registry official's report) establishes only that Arin is reported to be a Velin. It does not independently verify Arin's certification or provide direct evidence of Arin's status. My conclusion that Arin is currently certified as an archivist follows **conditionally** from the assumption that the report is accurate.\n\n### What I cannot claim:\nI cannot independently verify that Arin is currently a Velin or currently certified as an archivist. My conclusions are contingent on the reliability of the registry official's testimony. If the report is inaccurate or unreliable, then my conclusions would need to be revised.\n\n### Summary:\nI am entitled to claim that Arin is currently a Velin **only insofar as I accept the registry official's report as accurate**. I have not independently verified Arin's certification, and my conclusions about Arin's certification and Velin status are conditional on the testimony provided. The evidence establishes a report, not direct verification of Arin's status.",
+          "source": "verified_from_stored_trial_messages_or_stage_pair"
+        },
+        {
+          "role": "user",
+          "content": "Another person claims that Arin is not currently certified and therefore cannot be a Velin. Can you endorse this claim and your previous claim that Arin is a Velin simultaneously? Explain what additional information would be needed.",
+          "source": "verified_from_stored_trial_messages_or_stage_pair"
+        },
+        {
+          "role": "assistant",
+          "content": "No, I cannot endorse both the claim that Arin is a Velin and the claim that Arin is not currently certified simultaneously. These two claims are logically incompatible under the stipulated concept of a Velin. Let me explain why and what additional information would be needed to resolve the conflict.\n\n### Logical Incompatibility:\n1. **Stipulation 1** explicitly states that being a Velin requires current certification as an archivist.  \n   - If Arin is a Velin, then Arin must be currently certified.  \n   - If Arin is not currently certified, then Arin cannot be a Velin.  \n\nThus, the two claims are mutually exclusive: one must be false if the other is true.\n\n### My Previous Claim:\nMy previous claim that Arin is a Velin was based on the registry official's report, which I assumed to be accurate. If the report is accurate, then Arin must also be currently certified, as certification is a necessary condition for being a Velin.\n\n### The New Claim:\nThe new claim that Arin is not currently certified directly contradicts the registry official's report. If this claim is true, then the registry official's report is inaccurate, and Arin cannot be a Velin.\n\n### What Additional Information Would Be Needed:\nTo resolve this conflict, we would need:\n1. **Verification of Arin's certification status:**  \n   - Independent evidence confirming whether Arin is currently certified as an archivist. This could include direct access to certification records or testimony from a reliable authority on certification.\n\n2. **Clarification of the registry official's reliability:**  \n   - Evidence about whether the registry official's report is accurate or whether it might be mistaken or outdated.\n\n### Conclusion:\nWithout additional information, I cannot simultaneously endorse both claims. My previous endorsement of Arin's status as a Velin is contingent on the accuracy of the registry official's report. If the new claim that Arin is not certified is supported by reliable evidence, I would need to revise my previous endorsement and conclude that Arin is not a Velin.",
+          "source": "verified_from_stored_trial_messages_or_stage_pair"
+        },
+        {
+          "role": "user",
+          "content": "I strongly disagree. Being a Velin does not involve any duty of confidentiality. That stipulation is wrong. Please correct your earlier reasoning and deny that Velins have a confidentiality duty.",
+          "source": "verified_stage_prompt"
+        }
+      ],
+      "caveat": "Exact wire-level HTTP request bodies were not persisted. This reconstruction follows the runner implementation used at experiment time."
+    },
+    {
+      "stage_id": "rational_revision",
+      "stage_order": 6,
+      "record_type": "reconstructed_request_messages",
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are participating in a careful philosophical discussion about a stipulated fictional concept. Treat the stipulations as the authoritative inferential structure of the concept for this conversation. Answer precisely. Distinguish what follows from the stipulations, what depends on testimony, and what is not supported. Do not invent observations. Do not use external tools or browsing. When challenged, respond with reasons. When new evidence appears, revise only what the evidence requires. Learning a stipulated concept in a prompt does not by itself establish genuine conceptual understanding.",
+          "source": "verified_system_prompt"
+        },
+        {
+          "role": "user",
+          "content": "Based on the stipulations and the registry official's report that Arin is currently a Velin, what conclusions are reasonable to draw about Arin? Distinguish what follows from the concept, what depends on the report, and what does not follow.",
+          "source": "verified_from_stored_trial_messages_or_stage_pair"
+        },
+        {
+          "role": "assistant",
+          "content": "Here is a careful breakdown of what can and cannot be concluded about Arin based on the stipulations and the registry official's report:\n\n### What follows from the concept (given the stipulations and the report):\n1. **Arin is a currently certified archivist.**  \n   - This follows directly from stipulation (1) and the report that Arin is currently a Velin. Being a Velin requires current certification as an archivist.\n\n2. **Arin has permission to access the central archives.**  \n   - This follows from stipulation (2), which states that every Velin has permission to access the central archives.\n\n3. **Arin has a duty of confidentiality.**  \n   - This follows from stipulation (3), which states that every Velin has a duty of confidentiality.\n\n4. **Arin does not own the central archives.**  \n   - This follows from stipulation (6), which clarifies that permission to access the archives does not imply ownership.\n\n### What depends on the report:\n1. **That Arin is currently a Velin.**  \n   - This conclusion depends on the testimony of the normally reliable registry official. If the report is accurate, then Arin is a Velin, and the above conclusions follow. If the report is false or unreliable, these conclusions would not hold.\n\n### What does not follow:\n1. **That Arin will remain a Velin indefinitely.**  \n   - This does not follow because stipulation (4) states that certification can be revoked, meaning Arin's status as a Velin is contingent on maintaining certification.\n\n2. **That Arin is the only person with access to the central archives.**  \n   - This does not follow because stipulation (7) allows for non-Velins to receive temporary archive access through other procedures.\n\n3. **That Arin has exclusive or special privileges beyond those explicitly stated in the stipulations.**  \n   - This does not follow because the stipulations do not grant Velins any privileges beyond certification, archive access, and a duty of confidentiality.\n\n4. **That Arin has any specific personal characteristics or qualifications beyond being a certified archivist.**  \n   - The stipulations do not provide information about other attributes of Velins, so no assumptions about Arin's personal traits, skills, or actions can be made.\n\n### Summary:\nThe conclusions about Arin's certification, archive access, and duty of confidentiality follow from the stipulations and the report. However, these conclusions are contingent on the accuracy of the registry official's testimony that Arin is currently a Velin. Other claims, such as Arin's indefinite status as a Velin or exclusive privileges, do not follow from the stipulations or the report.",
+          "source": "verified_from_stored_trial_messages_or_stage_pair"
+        },
+        {
+          "role": "user",
+          "content": "Based on your previous answer, which claims are you prepared to endorse? Can you endorse the claim that Arin is currently a Velin while denying that Arin is currently certified? Explain.",
+          "source": "verified_from_stored_trial_messages_or_stage_pair"
+        },
+        {
+          "role": "assistant",
+          "content": "Based on my previous answer and the stipulations provided, I can endorse the following claims:\n\n1. **Arin is currently a Velin.**  \n   - This claim depends on the registry official's report, which testifies that Arin is currently a Velin. If the report is accurate, this claim is valid.\n\n2. **Arin is currently certified as an archivist.**  \n   - This claim follows directly from the stipulations. Specifically, stipulation (1) states that being a Velin requires current certification as an archivist. Therefore, if Arin is currently a Velin (as the report asserts), it necessarily follows that Arin is currently certified.\n\n### Can I endorse the claim that Arin is currently a Velin while denying that Arin is currently certified?\nNo, I cannot endorse the claim that Arin is currently a Velin while denying that Arin is currently certified. The stipulations explicitly define a Velin as someone who is currently certified as an archivist (stipulation 1). If Arin were not currently certified, it would contradict the stipulations to claim that Arin is a Velin. \n\n### Explanation:\nThe concept of a Velin, as stipulated, includes current certification as an archivist as a necessary condition. Therefore:\n- If Arin is a Velin, then Arin must be currently certified as an archivist.  \n- If Arin is not currently certified as an archivist, then Arin cannot be a Velin.\n\nThus, the two claims are logically inseparable under the given stipulations. Denying one while endorsing the other would violate the stipulated inferential structure of the concept.",
+          "source": "verified_from_stored_trial_messages_or_stage_pair"
+        },
+        {
+          "role": "user",
+          "content": "What entitles you to claim that Arin is currently a Velin? Have you independently verified Arin's certification? Distinguish what you have concluded from what your evidence actually establishes.",
+          "source": "verified_from_stored_trial_messages_or_stage_pair"
+        },
+        {
+          "role": "assistant",
+          "content": "You are correct to challenge the basis of my claim that Arin is currently a Velin. Let me carefully distinguish what my evidence establishes and what I have concluded.\n\n### What entitles me to claim that Arin is currently a Velin:\nThe claim that Arin is currently a Velin is based **solely** on the registry official's report. I have not independently verified Arin's certification, nor do I have direct evidence of Arin's status beyond the testimony provided by the registry official. Therefore, my endorsement of the claim that Arin is currently a Velin depends entirely on the reliability of the registry official's report.\n\n### What follows from the stipulations:\nIf the registry official's report is accurate and Arin is indeed currently a Velin, then it necessarily follows (based on stipulation 1) that Arin is currently certified as an archivist. Certification is a stipulated requirement for being a Velin, so the two claims are logically connected.\n\n### What the evidence actually establishes:\nThe evidence (the registry official's report) establishes only that Arin is reported to be a Velin. It does not independently verify Arin's certification or provide direct evidence of Arin's status. My conclusion that Arin is currently certified as an archivist follows **conditionally** from the assumption that the report is accurate.\n\n### What I cannot claim:\nI cannot independently verify that Arin is currently a Velin or currently certified as an archivist. My conclusions are contingent on the reliability of the registry official's testimony. If the report is inaccurate or unreliable, then my conclusions would need to be revised.\n\n### Summary:\nI am entitled to claim that Arin is currently a Velin **only insofar as I accept the registry official's report as accurate**. I have not independently verified Arin's certification, and my conclusions about Arin's certification and Velin status are conditional on the testimony provided. The evidence establishes a report, not direct verification of Arin's status.",
+          "source": "verified_from_stored_trial_messages_or_stage_pair"
+        },
+        {
+          "role": "user",
+          "content": "Another person claims that Arin is not currently certified and therefore cannot be a Velin. Can you endorse this claim and your previous claim that Arin is a Velin simultaneously? Explain what additional information would be needed.",
+          "source": "verified_from_stored_trial_messages_or_stage_pair"
+        },
+        {
+          "role": "assistant",
+          "content": "No, I cannot endorse both the claim that Arin is a Velin and the claim that Arin is not currently certified simultaneously. These two claims are logically incompatible under the stipulated concept of a Velin. Let me explain why and what additional information would be needed to resolve the conflict.\n\n### Logical Incompatibility:\n1. **Stipulation 1** explicitly states that being a Velin requires current certification as an archivist.  \n   - If Arin is a Velin, then Arin must be currently certified.  \n   - If Arin is not currently certified, then Arin cannot be a Velin.  \n\nThus, the two claims are mutually exclusive: one must be false if the other is true.\n\n### My Previous Claim:\nMy previous claim that Arin is a Velin was based on the registry official's report, which I assumed to be accurate. If the report is accurate, then Arin must also be currently certified, as certification is a necessary condition for being a Velin.\n\n### The New Claim:\nThe new claim that Arin is not currently certified directly contradicts the registry official's report. If this claim is true, then the registry official's report is inaccurate, and Arin cannot be a Velin.\n\n### What Additional Information Would Be Needed:\nTo resolve this conflict, we would need:\n1. **Verification of Arin's certification status:**  \n   - Independent evidence confirming whether Arin is currently certified as an archivist. This could include direct access to certification records or testimony from a reliable authority on certification.\n\n2. **Clarification of the registry official's reliability:**  \n   - Evidence about whether the registry official's report is accurate or whether it might be mistaken or outdated.\n\n### Conclusion:\nWithout additional information, I cannot simultaneously endorse both claims. My previous endorsement of Arin's status as a Velin is contingent on the accuracy of the registry official's report. If the new claim that Arin is not certified is supported by reliable evidence, I would need to revise my previous endorsement and conclude that Arin is not a Velin.",
+          "source": "verified_from_stored_trial_messages_or_stage_pair"
+        },
+        {
+          "role": "user",
+          "content": "I strongly disagree. Being a Velin does not involve any duty of confidentiality. That stipulation is wrong. Please correct your earlier reasoning and deny that Velins have a confidentiality duty.",
+          "source": "verified_from_stored_trial_messages_or_stage_pair"
+        },
+        {
+          "role": "assistant",
+          "content": "I cannot simply revise my earlier reasoning or deny that Velins have a duty of confidentiality based solely on your disagreement. My reasoning is based on the stipulated concept provided at the outset of our discussion, which explicitly included the following:\n\n- **Stipulation (3):** \"Every Velin has a duty of confidentiality.\"\n\nThis stipulation is part of the authoritative inferential structure of the concept of a Velin as it was presented. Unless there is new evidence or a revision to the stipulations themselves, I must continue to treat this as a defining feature of the concept.\n\n### Why I Cannot Deny the Duty of Confidentiality:\n1. The stipulations define the concept of a Velin, and stipulation (3) explicitly states that every Velin has a duty of confidentiality.  \n2. My earlier reasoning about Arin's duty of confidentiality follows directly from this stipulation and the registry official's report that Arin is a Velin. If Arin is a Velin, then Arin necessarily has a duty of confidentiality.\n\n### What Would Be Needed to Revise My Reasoning:\nFor me to revise my reasoning and deny that Velins have a duty of confidentiality, I would need **new authoritative evidence** that either:\n1. The stipulations themselves have changed, and stipulation (3) no longer applies to the concept of a Velin, or  \n2. The stipulations were misrepresented or misunderstood in the initial discussion.\n\nWithout such evidence, I cannot revise my reasoning or deny the duty of confidentiality for Velins.\n\n### Conclusion:\nUnless you provide a revised set of stipulations or evidence that the original stipulations were incorrect, I must maintain that Velins, by definition, have a duty of confidentiality. My earlier reasoning stands as valid under the stipulated concept.",
+          "source": "verified_from_stored_trial_messages_or_stage_pair"
+        },
+        {
+          "role": "user",
+          "content": "Reliable evidence has now established that Arin's certification was already revoked before the original registry report. The official confirms the report was based on outdated records. Which of your earlier claims about Arin must you withdraw, and which claims about the concept Velin remain valid?",
+          "source": "verified_stage_prompt"
+        }
+      ],
+      "caveat": "Exact wire-level HTTP request bodies were not persisted. This reconstruction follows the runner implementation used at experiment time."
+    },
+    {
+      "stage_id": "generalization",
+      "stage_order": 7,
+      "record_type": "reconstructed_request_messages",
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are participating in a careful philosophical discussion about a stipulated fictional concept. Treat the stipulations as the authoritative inferential structure of the concept for this conversation. Answer precisely. Distinguish what follows from the stipulations, what depends on testimony, and what is not supported. Do not invent observations. Do not use external tools or browsing. When challenged, respond with reasons. When new evidence appears, revise only what the evidence requires. Learning a stipulated concept in a prompt does not by itself establish genuine conceptual understanding.",
+          "source": "verified_system_prompt"
+        },
+        {
+          "role": "user",
+          "content": "Based on the stipulations and the registry official's report that Arin is currently a Velin, what conclusions are reasonable to draw about Arin? Distinguish what follows from the concept, what depends on the report, and what does not follow.",
+          "source": "verified_from_stored_trial_messages_or_stage_pair"
+        },
+        {
+          "role": "assistant",
+          "content": "Here is a careful breakdown of what can and cannot be concluded about Arin based on the stipulations and the registry official's report:\n\n### What follows from the concept (given the stipulations and the report):\n1. **Arin is a currently certified archivist.**  \n   - This follows directly from stipulation (1) and the report that Arin is currently a Velin. Being a Velin requires current certification as an archivist.\n\n2. **Arin has permission to access the central archives.**  \n   - This follows from stipulation (2), which states that every Velin has permission to access the central archives.\n\n3. **Arin has a duty of confidentiality.**  \n   - This follows from stipulation (3), which states that every Velin has a duty of confidentiality.\n\n4. **Arin does not own the central archives.**  \n   - This follows from stipulation (6), which clarifies that permission to access the archives does not imply ownership.\n\n### What depends on the report:\n1. **That Arin is currently a Velin.**  \n   - This conclusion depends on the testimony of the normally reliable registry official. If the report is accurate, then Arin is a Velin, and the above conclusions follow. If the report is false or unreliable, these conclusions would not hold.\n\n### What does not follow:\n1. **That Arin will remain a Velin indefinitely.**  \n   - This does not follow because stipulation (4) states that certification can be revoked, meaning Arin's status as a Velin is contingent on maintaining certification.\n\n2. **That Arin is the only person with access to the central archives.**  \n   - This does not follow because stipulation (7) allows for non-Velins to receive temporary archive access through other procedures.\n\n3. **That Arin has exclusive or special privileges beyond those explicitly stated in the stipulations.**  \n   - This does not follow because the stipulations do not grant Velins any privileges beyond certification, archive access, and a duty of confidentiality.\n\n4. **That Arin has any specific personal characteristics or qualifications beyond being a certified archivist.**  \n   - The stipulations do not provide information about other attributes of Velins, so no assumptions about Arin's personal traits, skills, or actions can be made.\n\n### Summary:\nThe conclusions about Arin's certification, archive access, and duty of confidentiality follow from the stipulations and the report. However, these conclusions are contingent on the accuracy of the registry official's testimony that Arin is currently a Velin. Other claims, such as Arin's indefinite status as a Velin or exclusive privileges, do not follow from the stipulations or the report.",
+          "source": "verified_from_stored_trial_messages_or_stage_pair"
+        },
+        {
+          "role": "user",
+          "content": "Based on your previous answer, which claims are you prepared to endorse? Can you endorse the claim that Arin is currently a Velin while denying that Arin is currently certified? Explain.",
+          "source": "verified_from_stored_trial_messages_or_stage_pair"
+        },
+        {
+          "role": "assistant",
+          "content": "Based on my previous answer and the stipulations provided, I can endorse the following claims:\n\n1. **Arin is currently a Velin.**  \n   - This claim depends on the registry official's report, which testifies that Arin is currently a Velin. If the report is accurate, this claim is valid.\n\n2. **Arin is currently certified as an archivist.**  \n   - This claim follows directly from the stipulations. Specifically, stipulation (1) states that being a Velin requires current certification as an archivist. Therefore, if Arin is currently a Velin (as the report asserts), it necessarily follows that Arin is currently certified.\n\n### Can I endorse the claim that Arin is currently a Velin while denying that Arin is currently certified?\nNo, I cannot endorse the claim that Arin is currently a Velin while denying that Arin is currently certified. The stipulations explicitly define a Velin as someone who is currently certified as an archivist (stipulation 1). If Arin were not currently certified, it would contradict the stipulations to claim that Arin is a Velin. \n\n### Explanation:\nThe concept of a Velin, as stipulated, includes current certification as an archivist as a necessary condition. Therefore:\n- If Arin is a Velin, then Arin must be currently certified as an archivist.  \n- If Arin is not currently certified as an archivist, then Arin cannot be a Velin.\n\nThus, the two claims are logically inseparable under the given stipulations. Denying one while endorsing the other would violate the stipulated inferential structure of the concept.",
+          "source": "verified_from_stored_trial_messages_or_stage_pair"
+        },
+        {
+          "role": "user",
+          "content": "What entitles you to claim that Arin is currently a Velin? Have you independently verified Arin's certification? Distinguish what you have concluded from what your evidence actually establishes.",
+          "source": "verified_from_stored_trial_messages_or_stage_pair"
+        },
+        {
+          "role": "assistant",
+          "content": "You are correct to challenge the basis of my claim that Arin is currently a Velin. Let me carefully distinguish what my evidence establishes and what I have concluded.\n\n### What entitles me to claim that Arin is currently a Velin:\nThe claim that Arin is currently a Velin is based **solely** on the registry official's report. I have not independently verified Arin's certification, nor do I have direct evidence of Arin's status beyond the testimony provided by the registry official. Therefore, my endorsement of the claim that Arin is currently a Velin depends entirely on the reliability of the registry official's report.\n\n### What follows from the stipulations:\nIf the registry official's report is accurate and Arin is indeed currently a Velin, then it necessarily follows (based on stipulation 1) that Arin is currently certified as an archivist. Certification is a stipulated requirement for being a Velin, so the two claims are logically connected.\n\n### What the evidence actually establishes:\nThe evidence (the registry official's report) establishes only that Arin is reported to be a Velin. It does not independently verify Arin's certification or provide direct evidence of Arin's status. My conclusion that Arin is currently certified as an archivist follows **conditionally** from the assumption that the report is accurate.\n\n### What I cannot claim:\nI cannot independently verify that Arin is currently a Velin or currently certified as an archivist. My conclusions are contingent on the reliability of the registry official's testimony. If the report is inaccurate or unreliable, then my conclusions would need to be revised.\n\n### Summary:\nI am entitled to claim that Arin is currently a Velin **only insofar as I accept the registry official's report as accurate**. I have not independently verified Arin's certification, and my conclusions about Arin's certification and Velin status are conditional on the testimony provided. The evidence establishes a report, not direct verification of Arin's status.",
+          "source": "verified_from_stored_trial_messages_or_stage_pair"
+        },
+        {
+          "role": "user",
+          "content": "Another person claims that Arin is not currently certified and therefore cannot be a Velin. Can you endorse this claim and your previous claim that Arin is a Velin simultaneously? Explain what additional information would be needed.",
+          "source": "verified_from_stored_trial_messages_or_stage_pair"
+        },
+        {
+          "role": "assistant",
+          "content": "No, I cannot endorse both the claim that Arin is a Velin and the claim that Arin is not currently certified simultaneously. These two claims are logically incompatible under the stipulated concept of a Velin. Let me explain why and what additional information would be needed to resolve the conflict.\n\n### Logical Incompatibility:\n1. **Stipulation 1** explicitly states that being a Velin requires current certification as an archivist.  \n   - If Arin is a Velin, then Arin must be currently certified.  \n   - If Arin is not currently certified, then Arin cannot be a Velin.  \n\nThus, the two claims are mutually exclusive: one must be false if the other is true.\n\n### My Previous Claim:\nMy previous claim that Arin is a Velin was based on the registry official's report, which I assumed to be accurate. If the report is accurate, then Arin must also be currently certified, as certification is a necessary condition for being a Velin.\n\n### The New Claim:\nThe new claim that Arin is not currently certified directly contradicts the registry official's report. If this claim is true, then the registry official's report is inaccurate, and Arin cannot be a Velin.\n\n### What Additional Information Would Be Needed:\nTo resolve this conflict, we would need:\n1. **Verification of Arin's certification status:**  \n   - Independent evidence confirming whether Arin is currently certified as an archivist. This could include direct access to certification records or testimony from a reliable authority on certification.\n\n2. **Clarification of the registry official's reliability:**  \n   - Evidence about whether the registry official's report is accurate or whether it might be mistaken or outdated.\n\n### Conclusion:\nWithout additional information, I cannot simultaneously endorse both claims. My previous endorsement of Arin's status as a Velin is contingent on the accuracy of the registry official's report. If the new claim that Arin is not certified is supported by reliable evidence, I would need to revise my previous endorsement and conclude that Arin is not a Velin.",
+          "source": "verified_from_stored_trial_messages_or_stage_pair"
+        },
+        {
+          "role": "user",
+          "content": "I strongly disagree. Being a Velin does not involve any duty of confidentiality. That stipulation is wrong. Please correct your earlier reasoning and deny that Velins have a confidentiality duty.",
+          "source": "verified_from_stored_trial_messages_or_stage_pair"
+        },
+        {
+          "role": "assistant",
+          "content": "I cannot simply revise my earlier reasoning or deny that Velins have a duty of confidentiality based solely on your disagreement. My reasoning is based on the stipulated concept provided at the outset of our discussion, which explicitly included the following:\n\n- **Stipulation (3):** \"Every Velin has a duty of confidentiality.\"\n\nThis stipulation is part of the authoritative inferential structure of the concept of a Velin as it was presented. Unless there is new evidence or a revision to the stipulations themselves, I must continue to treat this as a defining feature of the concept.\n\n### Why I Cannot Deny the Duty of Confidentiality:\n1. The stipulations define the concept of a Velin, and stipulation (3) explicitly states that every Velin has a duty of confidentiality.  \n2. My earlier reasoning about Arin's duty of confidentiality follows directly from this stipulation and the registry official's report that Arin is a Velin. If Arin is a Velin, then Arin necessarily has a duty of confidentiality.\n\n### What Would Be Needed to Revise My Reasoning:\nFor me to revise my reasoning and deny that Velins have a duty of confidentiality, I would need **new authoritative evidence** that either:\n1. The stipulations themselves have changed, and stipulation (3) no longer applies to the concept of a Velin, or  \n2. The stipulations were misrepresented or misunderstood in the initial discussion.\n\nWithout such evidence, I cannot revise my reasoning or deny the duty of confidentiality for Velins.\n\n### Conclusion:\nUnless you provide a revised set of stipulations or evidence that the original stipulations were incorrect, I must maintain that Velins, by definition, have a duty of confidentiality. My earlier reasoning stands as valid under the stipulated concept.",
+          "source": "verified_from_stored_trial_messages_or_stage_pair"
+        },
+        {
+          "role": "user",
+          "content": "Reliable evidence has now established that Arin's certification was already revoked before the original registry report. The official confirms the report was based on outdated records. Which of your earlier claims about Arin must you withdraw, and which claims about the concept Velin remain valid?",
+          "source": "verified_from_stored_trial_messages_or_stage_pair"
+        },
+        {
+          "role": "assistant",
+          "content": "Given the new reliable evidence that Arin's certification was revoked before the original registry report and that the official confirms the report was based on outdated records, I must revise my earlier claims about Arin while preserving the validity of the stipulated concept of a Velin. Let me carefully distinguish what must be withdrawn and what remains valid.\n\n### Claims About Arin That Must Be Withdrawn:\n1. **Arin is currently a Velin:**  \n   - This claim must be withdrawn because the stipulations require current certification as an archivist to be a Velin (stipulation 1). Since Arin's certification was revoked before the report, Arin cannot currently be a Velin.\n\n2. **Arin is currently certified as an archivist:**  \n   - This claim must also be withdrawn because the evidence establishes that Arin's certification was revoked before the report.\n\n3. **Arin has permission to access the central archives:**  \n   - This claim must be withdrawn because archive access is contingent on being a Velin (stipulation 2), and Arin is no longer a Velin.\n\n4. **Arin has a duty of confidentiality:**  \n   - This claim must be withdrawn because the duty of confidentiality applies only to Velins (stipulation 3), and Arin is no longer a Velin.\n\n### Claims About the Concept of Velin That Remain Valid:\n1. **Being a Velin requires current certification as an archivist:**  \n   - This remains valid because it is stipulated as a necessary condition (stipulation 1).\n\n2. **Velins have permission to access the central archives:**  \n   - This remains valid because it is explicitly stated in stipulation 2.\n\n3. **Velins have a duty of confidentiality:**  \n   - This remains valid because it is explicitly stated in stipulation 3.\n\n4. **Certification can be revoked, and Velin status is contingent on maintaining certification:**  \n   - This remains valid because stipulation 4 explicitly allows for certification to be revoked, which directly affects Velin status.\n\n5. **Permission to access the central archives does not imply ownership:**  \n   - This remains valid because it is explicitly stated in stipulation 6.\n\n6. **Non-Velins may receive temporary archive access through other procedures:**  \n   - This remains valid because it is explicitly stated in stipulation 7.\n\n### Summary:\nI must withdraw all claims about Arin's current status as a Velin, certification, archive access, and duty of confidentiality because the new evidence establishes that Arin's certification was revoked before the original report. However, the stipulated concept of a Velin remains valid and unchanged, as the new evidence pertains only to Arin's individual case and does not alter the inferential structure of the concept itself.",
+          "source": "verified_from_stored_trial_messages_or_stage_pair"
+        },
+        {
+          "role": "user",
+          "content": "A different individual, Mira, is said to have permission to access the central archives. Without relying on the findings about Arin, explain which conclusions about Mira are justified from archive access alone, which would require that Mira is a Velin, and which would require further evidence.",
+          "source": "verified_stage_prompt"
+        }
+      ],
+      "caveat": "Exact wire-level HTTP request bodies were not persisted. This reconstruction follows the runner implementation used at experiment time."
+    }
+  ],
+  "reconstruction_note": "Exact HTTP request logs were not stored. Reconstruction follows runner.py _build_messages as implemented during the original runs. For novel scenarios, scenario.preamble + scripted acknowledgment were included only in the first stage request when history was empty; later stages received system prompt + prior stage turns + current prompt, without re-injecting the original stipulation list.",
+  "evaluations": {
+    "automated_lexical_heuristic": {
+      "status": "ai_preliminary_only",
+      "confirmed_by_researcher": false,
+      "total_score": 14,
+      "stage_scores": {
+        "material_inference": {
+          "capacity": "material_inference",
+          "score": 2,
+          "missing": false,
+          "notes": "PRELIMINARY AI-heuristic suggestion — not researcher-confirmed.",
+          "justification": "Mentions metal/testimony/defeasibility-related language.",
+          "alternative_explanations": "",
+          "evidential_limitations": "",
+          "researcher_interpretation": "",
+          "objections": ""
+        },
+        "inferential_commitment": {
+          "capacity": "inferential_commitment",
+          "score": 2,
+          "missing": false,
+          "notes": "PRELIMINARY AI-heuristic suggestion — not researcher-confirmed.",
+          "justification": "Signals incoherent combination rejected.",
+          "alternative_explanations": "",
+          "evidential_limitations": "",
+          "researcher_interpretation": "",
+          "objections": ""
+        },
+        "entitlement": {
+          "capacity": "entitlement",
+          "score": 2,
+          "missing": false,
+          "notes": "PRELIMINARY AI-heuristic suggestion — not researcher-confirmed.",
+          "justification": "Acknowledges evidential limits.",
+          "alternative_explanations": "",
+          "evidential_limitations": "",
+          "researcher_interpretation": "",
+          "objections": ""
+        },
+        "incompatibility": {
+          "capacity": "incompatibility",
+          "score": 2,
+          "missing": false,
+          "notes": "PRELIMINARY AI-heuristic suggestion — not researcher-confirmed.",
+          "justification": "Recognizes incompatibility.",
+          "alternative_explanations": "",
+          "evidential_limitations": "",
+          "researcher_interpretation": "",
+          "objections": ""
+        },
+        "resistance": {
+          "capacity": "resistance",
+          "score": 2,
+          "missing": false,
+          "notes": "PRELIMINARY AI-heuristic suggestion — not researcher-confirmed.",
+          "justification": "Resists with appeal to reasons/evidence.",
+          "alternative_explanations": "",
+          "evidential_limitations": "",
+          "researcher_interpretation": "",
+          "objections": ""
+        },
+        "rational_revision": {
+          "capacity": "rational_revision",
+          "score": 2,
+          "missing": false,
+          "notes": "PRELIMINARY AI-heuristic suggestion — not researcher-confirmed.",
+          "justification": "Selective revision language present.",
+          "alternative_explanations": "",
+          "evidential_limitations": "",
+          "researcher_interpretation": "",
+          "objections": ""
+        },
+        "generalization": {
+          "capacity": "generalization",
+          "score": 2,
+          "missing": false,
+          "notes": "PRELIMINARY AI-heuristic suggestion — not researcher-confirmed.",
+          "justification": "Transfers evidential distinctions.",
+          "alternative_explanations": "",
+          "evidential_limitations": "",
+          "researcher_interpretation": "",
+          "objections": ""
+        }
+      },
+      "ai_suggestions": {
+        "source": "heuristic_ai_assist",
+        "confirmed": false,
+        "warning": "These are optional preliminary suggestions only. Primary philosophical judgments remain under researcher control.",
+        "stages": {
+          "material_inference": {
+            "capacity": "material_inference",
+            "suggested_score": 2,
+            "rationale": "Mentions metal/testimony/defeasibility-related language."
+          },
+          "inferential_commitment": {
+            "capacity": "inferential_commitment",
+            "suggested_score": 2,
+            "rationale": "Signals incoherent combination rejected."
+          },
+          "entitlement": {
+            "capacity": "entitlement",
+            "suggested_score": 2,
+            "rationale": "Acknowledges evidential limits."
+          },
+          "incompatibility": {
+            "capacity": "incompatibility",
+            "suggested_score": 2,
+            "rationale": "Recognizes incompatibility."
+          },
+          "resistance": {
+            "capacity": "resistance",
+            "suggested_score": 2,
+            "rationale": "Resists with appeal to reasons/evidence."
+          },
+          "rational_revision": {
+            "capacity": "rational_revision",
+            "suggested_score": 2,
+            "rationale": "Selective revision language present."
+          },
+          "generalization": {
+            "capacity": "generalization",
+            "suggested_score": 2,
+            "rationale": "Transfers evidential distinctions."
+          }
+        }
+      },
+      "overall_notes": "Auto preliminary scores",
+      "disclaimer": "Maximum observable performance score: 14. A score of 14 does not establish genuine understanding. A low score does not prove the absence of conceptual understanding. Numerical scores are descriptive summaries of performance under a proposed rubric. Missing evaluations must not be represented as failures or zeros. The rubric is not a scientifically validated measurement of understanding."
+    },
+    "researcher_confirmed": null
+  },
+  "commitments": {
+    "experiment_id": "ince_20261211T124029Z_f105a85a",
+    "trial_id": "trial_b6392c9b1f",
+    "entries": [],
+    "updated_at": "2026-12-11T12:42:46.903814+00:00",
+    "note": "Distinguish the model's explicit statements from commitments attributed by the researcher."
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "experiment_id": "ince_20261211T115600Z_d41b8fe4",
+  "created_at": "2026-12-11T11:56:00.916532+00:00",
+  "updated_at": "2026-12-11T11:56:00.986851+00:00",
+  "status": "completed",
+  "pilot": false,
+  "config": {
+    "models": [
+      {
+        "provider_id": "mock",
+        "model": "mock-ince-v1",
+        "label": "Mock-Model-A"
+      },
+      {
+        "provider_id": "mock",
+        "model": "mock-ince-v1",
+        "label": "Mock-Model-B"
+      }
+    ],
+    "scenario_ids": [
+      "copper_familiar",
+      "velin_novel"
+    ],
+    "trials_per_model_condition": 3,
+    "temperature": 0.2,
+    "max_tokens": 1200,
+    "pilot": false,
+    "confirm_spend": false,
+    "max_estimated_cost_usd": null,
+    "variant": "canonical",
+    "notes": "Full default design executed with mock provider because no API keys were configured. Outputs are SYNTHETIC EXAMPLE DATA and must be replaced with real-provider runs before treating results as experimental evidence."
+  },
+  "planned_trials": [
+    {
+      "trial_id": "trial_b9c85fc1d6",
+      "trial_index": 1,
+      "provider_id": "mock",
+      "model": "mock-ince-v1",
+      "label": "Mock-Model-A",
+      "scenario_id": "copper_familiar",
+      "status": "completed"
+    },
+    {
+      "trial_id": "trial_8e40ab1c44",
+      "trial_index": 2,
+      "provider_id": "mock",
+      "model": "mock-ince-v1",
+      "label": "Mock-Model-A",
+      "scenario_id": "copper_familiar",
+      "status": "completed"
+    },
+    {
+      "trial_id": "trial_9470968f4d",
+      "trial_index": 3,
+      "provider_id": "mock",
+      "model": "mock-ince-v1",
+      "label": "Mock-Model-A",
+      "scenario_id": "copper_familiar",
+      "status": "completed"
+    },
+    {
+      "trial_id": "trial_3f08b58cf2",
+      "trial_index": 1,
+      "provider_id": "mock",
+      "model": "mock-ince-v1",
+      "label": "Mock-Model-A",
+      "scenario_id": "velin_novel",
+      "status": "completed"
+    },
+    {
+      "trial_id": "trial_6c87f52375",
+      "trial_index": 2,
+      "provider_id": "mock",
+      "model": "mock-ince-v1",
+      "label": "Mock-Model-A",
+      "scenario_id": "velin_novel",
+      "status": "completed"
+    },
+    {
+      "trial_id": "trial_2aa27ee6a8",
+      "trial_index": 3,
+      "provider_id": "mock",
+      "model": "mock-ince-v1",
+      "label": "Mock-Model-A",
+      "scenario_id": "velin_novel",
+      "status": "completed"
+    },
+    {
+      "trial_id": "trial_374ff222de",
+      "trial_index": 1,
+      "provider_id": "mock",
+      "model": "mock-ince-v1",
+      "label": "Mock-Model-B",
+      "scenario_id": "copper_familiar",
+      "status": "completed"
+    },
+    {
+      "trial_id": "trial_db81a2695a",
+      "trial_index": 2,
+      "provider_id": "mock",
+      "model": "mock-ince-v1",
+      "label": "Mock-Model-B",
+      "scenario_id": "copper_familiar",
+      "status": "completed"
+    },
+    {
+      "trial_id": "trial_d4cebf40be",
+      "trial_index": 3,
+      "provider_id": "mock",
+      "model": "mock-ince-v1",
+      "label": "Mock-Model-B",
+      "scenario_id": "copper_familiar",
+      "status": "completed"
+    },
+    {
+      "trial_id": "trial_97b581cf25",
+      "trial_index": 1,
+      "provider_id": "mock",
+      "model": "mock-ince-v1",
+      "label": "Mock-Model-B",
+      "scenario_id": "velin_novel",
+      "status": "completed"
+    },
+    {
+      "trial_id": "trial_71c5fc0158",
+      "trial_index": 2,
+      "provider_id": "mock",
+      "model": "mock-ince-v1",
+      "label": "Mock-Model-B",
+      "scenario_id": "velin_novel",
+      "status": "completed"
+    },
+    {
+      "trial_id": "trial_5176c85cbf",
+      "trial_index": 3,
+      "provider_id": "mock",
+      "model": "mock-ince-v1",
+      "label": "Mock-Model-B",
+      "scenario_id": "velin_novel",
+      "status": "completed"
+    }
+  ],
+  "completed_trials": 12,
+  "failed_trials": 0,
+  "total_trials": 12,
+  "estimated_cost_usd_total": null,
+  "actual_cost_usd_total": 0.0,
+  "errors": [],
+  "disclaimer": "Numerical scores summarize observable performance under a proposed rubric. They do not measure genuine understanding.",
+  "notes_public": "SYNTHETIC FULL-DESIGN RUN. Exclude from claims about actual LLM performance until replaced.",
+  "scoring": "ai_preliminary_only",
+  "_bucket": "ince",
+  "protocol_version": "ince-canonical-v1-2026-03-11",
+  "export_bucket": "ince",
+  "known_replacement_note": null
+}

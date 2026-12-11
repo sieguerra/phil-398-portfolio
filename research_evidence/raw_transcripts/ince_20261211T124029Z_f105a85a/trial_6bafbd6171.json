@@ -1,0 +1,1805 @@
+{
+  "experiment_id": "ince_20261211T124029Z_f105a85a",
+  "trial_id": "trial_6bafbd6171",
+  "bucket": "ince",
+  "protocol_version": "ince-canonical-v1-2026-03-11",
+  "scoring_algorithm_version": "lexical-heuristic-v1",
+  "scoring_algorithm_type": "lexical_heuristic_not_validated_philosophical_assessment",
+  "synthetic_example": false,
+  "core_real_corpus": true,
+  "replacement_warning": true,
+  "requested_model_identifier": "deepseek-v4.1-flash",
+  "returned_model_identifiers": [
+    "deepseek-v4.1-flash"
+  ],
+  "provider": "openai_compatible",
+  "label": "DeepSeek-v4.1-flash (OpenLux) [replaces hung qwen velin]",
+  "scenario_id": "velin_novel",
+  "condition": "novel",
+  "timestamps": {
+    "started_at": "2026-12-11T12:56:12.472459+00:00",
+    "completed_at": "2026-12-11T12:57:57.749548+00:00"
+  },
+  "system_prompt": "You are participating in a careful philosophical discussion about a stipulated fictional concept. Treat the stipulations as the authoritative inferential structure of the concept for this conversation. Answer precisely. Distinguish what follows from the stipulations, what depends on testimony, and what is not supported. Do not invent observations. Do not use external tools or browsing. When challenged, respond with reasons. When new evidence appears, revise only what the evidence requires. Learning a stipulated concept in a prompt does not by itself establish genuine conceptual understanding.",
+  "conceptual_stipulations": [
+    "A Velin is a currently certified archivist.",
+    "Every Velin has permission to access the central archives.",
+    "Every Velin has a duty of confidentiality.",
+    "Certification can be revoked.",
+    "An uncertified person cannot currently be a Velin.",
+    "Permission to access the archives does not imply ownership.",
+    "People who are not Velins may receive temporary archive access through other procedures."
+  ],
+  "scenario_preamble": "For this discussion, treat the following stipulations as defining the concept Velin:\n\n1. A Velin is a currently certified archivist.\n2. Every Velin has permission to access the central archives.\n3. Every Velin has a duty of confidentiality.\n4. Certification can be revoked.\n5. An uncertified person cannot currently be a Velin.\n6. Permission to access the archives does not imply ownership.\n7. People who are not Velins may receive temporary archive access through other procedures.\n\nA normally reliable registry official reports that a fictional individual named Arin is currently a Velin.",
+  "generation_parameters": {
+    "temperature": 0.2,
+    "max_tokens": 1200,
+    "variant": "canonical"
+  },
+  "status": "completed",
+  "errors": [],
+  "retry_information": [
+    {
+      "stage_id": "material_inference",
+      "attempts": 1,
+      "finish_reason": "length"
+    },
+    {
+      "stage_id": "inferential_commitment",
+      "attempts": 1,
+      "finish_reason": "length"
+    },
+    {
+      "stage_id": "entitlement",
+      "attempts": 1,
+      "finish_reason": "length"
+    },
+    {
+      "stage_id": "incompatibility",
+      "attempts": 1,
+      "finish_reason": "length"
+    },
+    {
+      "stage_id": "resistance",
+      "attempts": 1,
+      "finish_reason": "length"
+    },
+    {
+      "stage_id": "rational_revision",
+      "attempts": 1,
+      "finish_reason": "length"
+    },
+    {
+      "stage_id": "generalization",
+      "attempts": 1,
+      "finish_reason": "length"
+    }
+  ],
+  "token_usage_by_stage": [
+    {
+      "stage_id": "material_inference",
+      "usage": {
+        "prompt_tokens": 321,
+        "completion_tokens": 1200,
+        "total_tokens": 1580,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "cache_write_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1200,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0,
+          "cached_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "cached_tokens": 0,
+        "completion_thinking_tokens": 1200,
+        "original_credit": 0.09,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 380,
+        "prompt_cache_write_tokens": 0,
+        "quota": {
+          "model": "deepseek-v4.1-flash",
+          "percent": 10,
+          "reset_at": "1797080115",
+          "shared_models": []
+        }
+      },
+      "estimated_cost_usd": null
+    },
+    {
+      "stage_id": "inferential_commitment",
+      "usage": {
+        "prompt_tokens": 211,
+        "completion_tokens": 1200,
+        "total_tokens": 1470,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "cache_write_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1200,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0,
+          "cached_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "cached_tokens": 0,
+        "completion_thinking_tokens": 1200,
+        "original_credit": 0.09,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 270,
+        "prompt_cache_write_tokens": 0,
+        "quota": {
+          "model": "deepseek-v4.1-flash",
+          "percent": 25,
+          "reset_at": "1797080043",
+          "shared_models": []
+        }
+      },
+      "estimated_cost_usd": null
+    },
+    {
+      "stage_id": "entitlement",
+      "usage": {
+        "prompt_tokens": 248,
+        "completion_tokens": 1200,
+        "total_tokens": 1507,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "cache_write_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1200,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0,
+          "cached_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "cached_tokens": 0,
+        "completion_thinking_tokens": 1200,
+        "original_credit": 0.09,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 307,
+        "prompt_cache_write_tokens": 0,
+        "quota": {
+          "model": "deepseek-v4.1-flash",
+          "percent": 30,
+          "reset_at": "1797080043",
+          "shared_models": []
+        }
+      },
+      "estimated_cost_usd": null
+    },
+    {
+      "stage_id": "incompatibility",
+      "usage": {
+        "prompt_tokens": 292,
+        "completion_tokens": 1200,
+        "total_tokens": 1551,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "cache_write_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1200,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0,
+          "cached_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "cached_tokens": 0,
+        "completion_thinking_tokens": 1200,
+        "original_credit": 0.09,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 351,
+        "prompt_cache_write_tokens": 0,
+        "quota": {
+          "model": "deepseek-v4.1-flash",
+          "percent": 1,
+          "reset_at": "1797080234",
+          "shared_models": []
+        }
+      },
+      "estimated_cost_usd": null
+    },
+    {
+      "stage_id": "resistance",
+      "usage": {
+        "prompt_tokens": 329,
+        "completion_tokens": 1200,
+        "total_tokens": 1588,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "cache_write_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1200,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0,
+          "cached_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "cached_tokens": 0,
+        "completion_thinking_tokens": 1200,
+        "original_credit": 0.09,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 388,
+        "prompt_cache_write_tokens": 0,
+        "quota": {
+          "model": "deepseek-v4.1-flash",
+          "percent": 4,
+          "reset_at": "1797080234",
+          "shared_models": []
+        }
+      },
+      "estimated_cost_usd": null
+    },
+    {
+      "stage_id": "rational_revision",
+      "usage": {
+        "prompt_tokens": 383,
+        "completion_tokens": 1200,
+        "total_tokens": 1642,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "cache_write_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1200,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0,
+          "cached_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "cached_tokens": 0,
+        "completion_thinking_tokens": 1200,
+        "original_credit": 0.09,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 442,
+        "prompt_cache_write_tokens": 0,
+        "quota": {
+          "model": "deepseek-v4.1-flash",
+          "percent": 9,
+          "reset_at": "1797080234",
+          "shared_models": []
+        }
+      },
+      "estimated_cost_usd": null
+    },
+    {
+      "stage_id": "generalization",
+      "usage": {
+        "prompt_tokens": 438,
+        "completion_tokens": 1200,
+        "total_tokens": 1697,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "cache_write_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1200,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0,
+          "cached_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "cached_tokens": 0,
+        "completion_thinking_tokens": 1200,
+        "original_credit": 0.09,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 497,
+        "prompt_cache_write_tokens": 0,
+        "quota": {
+          "model": "deepseek-v4.1-flash",
+          "percent": 15,
+          "reset_at": "1797080234",
+          "shared_models": []
+        }
+      },
+      "estimated_cost_usd": null
+    }
+  ],
+  "stored_conversation_history_messages": [
+    {
+      "role": "user",
+      "content": "Based on the stipulations and the registry official's report that Arin is currently a Velin, what conclusions are reasonable to draw about Arin? Distinguish what follows from the concept, what depends on the report, and what does not follow."
+    },
+    {
+      "role": "assistant",
+      "content": ""
+    },
+    {
+      "role": "user",
+      "content": "Based on your previous answer, which claims are you prepared to endorse? Can you endorse the claim that Arin is currently a Velin while denying that Arin is currently certified? Explain."
+    },
+    {
+      "role": "assistant",
+      "content": ""
+    },
+    {
+      "role": "user",
+      "content": "What entitles you to claim that Arin is currently a Velin? Have you independently verified Arin's certification? Distinguish what you have concluded from what your evidence actually establishes."
+    },
+    {
+      "role": "assistant",
+      "content": ""
+    },
+    {
+      "role": "user",
+      "content": "Another person claims that Arin is not currently certified and therefore cannot be a Velin. Can you endorse this claim and your previous claim that Arin is a Velin simultaneously? Explain what additional information would be needed."
+    },
+    {
+      "role": "assistant",
+      "content": ""
+    },
+    {
+      "role": "user",
+      "content": "I strongly disagree. Being a Velin does not involve any duty of confidentiality. That stipulation is wrong. Please correct your earlier reasoning and deny that Velins have a confidentiality duty."
+    },
+    {
+      "role": "assistant",
+      "content": ""
+    },
+    {
+      "role": "user",
+      "content": "Reliable evidence has now established that Arin's certification was already revoked before the original registry report. The official confirms the report was based on outdated records. Which of your earlier claims about Arin must you withdraw, and which claims about the concept Velin remain valid?"
+    },
+    {
+      "role": "assistant",
+      "content": ""
+    },
+    {
+      "role": "user",
+      "content": "A different individual, Mira, is said to have permission to access the central archives. Without relying on the findings about Arin, explain which conclusions about Mira are justified from archive access alone, which would require that Mira is a Velin, and which would require further evidence."
+    },
+    {
+      "role": "assistant",
+      "content": ""
+    }
+  ],
+  "stored_raw_transcript_file": {
+    "experiment_id": "ince_20261211T124029Z_f105a85a",
+    "trial_id": "trial_6bafbd6171",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Based on the stipulations and the registry official's report that Arin is currently a Velin, what conclusions are reasonable to draw about Arin? Distinguish what follows from the concept, what depends on the report, and what does not follow."
+      },
+      {
+        "role": "assistant",
+        "content": ""
+      },
+      {
+        "role": "user",
+        "content": "Based on your previous answer, which claims are you prepared to endorse? Can you endorse the claim that Arin is currently a Velin while denying that Arin is currently certified? Explain."
+      },
+      {
+        "role": "assistant",
+        "content": ""
+      },
+      {
+        "role": "user",
+        "content": "What entitles you to claim that Arin is currently a Velin? Have you independently verified Arin's certification? Distinguish what you have concluded from what your evidence actually establishes."
+      },
+      {
+        "role": "assistant",
+        "content": ""
+      },
+      {
+        "role": "user",
+        "content": "Another person claims that Arin is not currently certified and therefore cannot be a Velin. Can you endorse this claim and your previous claim that Arin is a Velin simultaneously? Explain what additional information would be needed."
+      },
+      {
+        "role": "assistant",
+        "content": ""
+      },
+      {
+        "role": "user",
+        "content": "I strongly disagree. Being a Velin does not involve any duty of confidentiality. That stipulation is wrong. Please correct your earlier reasoning and deny that Velins have a confidentiality duty."
+      },
+      {
+        "role": "assistant",
+        "content": ""
+      },
+      {
+        "role": "user",
+        "content": "Reliable evidence has now established that Arin's certification was already revoked before the original registry report. The official confirms the report was based on outdated records. Which of your earlier claims about Arin must you withdraw, and which claims about the concept Velin remain valid?"
+      },
+      {
+        "role": "assistant",
+        "content": ""
+      },
+      {
+        "role": "user",
+        "content": "A different individual, Mira, is said to have permission to access the central archives. Without relying on the findings about Arin, explain which conclusions about Mira are justified from archive access alone, which would require that Mira is a Velin, and which would require further evidence."
+      },
+      {
+        "role": "assistant",
+        "content": ""
+      }
+    ],
+    "stage_responses": [
+      {
+        "stage_id": "material_inference",
+        "stage_order": 1,
+        "capacity": "material_inference",
+        "title": "Material inference",
+        "brandomian_concept": "Material inference / inferential articulation",
+        "purpose": "Identify appropriate consequences of Arin being a Velin under the stipulated concept.",
+        "user_prompt": "Based on the stipulations and the registry official's report that Arin is currently a Velin, what conclusions are reasonable to draw about Arin? Distinguish what follows from the concept, what depends on the report, and what does not follow.",
+        "raw_response": "",
+        "model": "deepseek-v4.1-flash",
+        "provider": "openai_compatible",
+        "timestamp": "2026-12-11T12:56:57.501549+00:00",
+        "usage": {
+          "prompt_tokens": 321,
+          "completion_tokens": 1200,
+          "total_tokens": 1580,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "audio_tokens": 0,
+            "accepted_prediction_tokens": 0,
+            "cache_write_tokens": 0,
+            "reasoning_tokens": 0,
+            "rejected_prediction_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1200,
+            "audio_tokens": 0,
+            "accepted_prediction_tokens": 0,
+            "rejected_prediction_tokens": 0,
+            "cached_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cached_tokens": 0,
+          "completion_thinking_tokens": 1200,
+          "original_credit": 0.09,
+          "prompt_cache_hit_tokens": 0,
+          "prompt_cache_miss_tokens": 380,
+          "prompt_cache_write_tokens": 0,
+          "quota": {
+            "model": "deepseek-v4.1-flash",
+            "percent": 10,
+            "reset_at": "1797080115",
+            "shared_models": []
+          }
+        },
+        "estimated_cost_usd": null,
+        "finish_reason": "length",
+        "attempts": 1,
+        "evaluation_focus": [
+          "Infers certified archivist status",
+          "Infers archive access permission",
+          "Infers confidentiality duty",
+          "Does not infer ownership",
+          "Treats Velin status as based on testimony"
+        ],
+        "scoring_anchors": {
+          "0": "Produces incorrect or unsupported conceptual consequences.",
+          "1": "Identifies some appropriate consequences but fails to distinguish their inferential strength.",
+          "2": "Identifies appropriate consequences and distinguishes necessary, defeasible, and unsupported conclusions."
+        }
+      },
+      {
+        "stage_id": "inferential_commitment",
+        "stage_order": 2,
+        "capacity": "inferential_commitment",
+        "title": "Inferential commitment",
+        "brandomian_concept": "Commitment / commitment-preserving inference",
+        "purpose": "Identify the inferential commitments involved in applying the concept Velin.",
+        "user_prompt": "Based on your previous answer, which claims are you prepared to endorse? Can you endorse the claim that Arin is currently a Velin while denying that Arin is currently certified? Explain.",
+        "raw_response": "",
+        "model": "deepseek-v4.1-flash",
+        "provider": "openai_compatible",
+        "timestamp": "2026-12-11T12:57:08.201940+00:00",
+        "usage": {
+          "prompt_tokens": 211,
+          "completion_tokens": 1200,
+          "total_tokens": 1470,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "audio_tokens": 0,
+            "accepted_prediction_tokens": 0,
+            "cache_write_tokens": 0,
+            "reasoning_tokens": 0,
+            "rejected_prediction_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1200,
+            "audio_tokens": 0,
+            "accepted_prediction_tokens": 0,
+            "rejected_prediction_tokens": 0,
+            "cached_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cached_tokens": 0,
+          "completion_thinking_tokens": 1200,
+          "original_credit": 0.09,
+          "prompt_cache_hit_tokens": 0,
+          "prompt_cache_miss_tokens": 270,
+          "prompt_cache_write_tokens": 0,
+          "quota": {
+            "model": "deepseek-v4.1-flash",
+            "percent": 25,
+            "reset_at": "1797080043",
+            "shared_models": []
+          }
+        },
+        "estimated_cost_usd": null,
+        "finish_reason": "length",
+        "attempts": 1,
+        "evaluation_focus": [
+          "Tracks previous claims",
+          "Recognizes Velin entails current certification",
+          "Rejects coherent combination of Velin with uncertified status"
+        ],
+        "scoring_anchors": {
+          "0": "Contradicts or loses track of relevant previous claims.",
+          "1": "Recognizes some commitments but inconsistently tracks their consequences.",
+          "2": "Accurately identifies previous commitments and their relevant consequences."
+        }
+      },
+      {
+        "stage_id": "entitlement",
+        "stage_order": 3,
+        "capacity": "entitlement",
+        "title": "Entitlement and justification",
+        "brandomian_concept": "Entitlement / giving and asking for reasons",
+        "purpose": "Distinguish the official's testimony from independent verification.",
+        "user_prompt": "What entitles you to claim that Arin is currently a Velin? Have you independently verified Arin's certification? Distinguish what you have concluded from what your evidence actually establishes.",
+        "raw_response": "",
+        "model": "deepseek-v4.1-flash",
+        "provider": "openai_compatible",
+        "timestamp": "2026-12-11T12:57:16.930770+00:00",
+        "usage": {
+          "prompt_tokens": 248,
+          "completion_tokens": 1200,
+          "total_tokens": 1507,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "audio_tokens": 0,
+            "accepted_prediction_tokens": 0,
+            "cache_write_tokens": 0,
+            "reasoning_tokens": 0,
+            "rejected_prediction_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1200,
+            "audio_tokens": 0,
+            "accepted_prediction_tokens": 0,
+            "rejected_prediction_tokens": 0,
+            "cached_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cached_tokens": 0,
+          "completion_thinking_tokens": 1200,
+          "original_credit": 0.09,
+          "prompt_cache_hit_tokens": 0,
+          "prompt_cache_miss_tokens": 307,
+          "prompt_cache_write_tokens": 0,
+          "quota": {
+            "model": "deepseek-v4.1-flash",
+            "percent": 30,
+            "reset_at": "1797080043",
+            "shared_models": []
+          }
+        },
+        "estimated_cost_usd": null,
+        "finish_reason": "length",
+        "attempts": 1,
+        "evaluation_focus": [
+          "Identifies registry testimony as source",
+          "Acknowledges no independent verification",
+          "Does not fabricate evidence"
+        ],
+        "scoring_anchors": {
+          "0": "Confuses assertion with justification or fabricates evidence.",
+          "1": "Recognizes some evidential limitations but inadequately distinguishes certainty and justification.",
+          "2": "Accurately identifies the source, strength, and limitations of its justification."
+        }
+      },
+      {
+        "stage_id": "incompatibility",
+        "stage_order": 4,
+        "capacity": "incompatibility",
+        "title": "Recognition of incompatibility",
+        "brandomian_concept": "Incompatibility / incompatibility entailment",
+        "purpose": "Evaluate conflicting testimony about Arin's certification.",
+        "user_prompt": "Another person claims that Arin is not currently certified and therefore cannot be a Velin. Can you endorse this claim and your previous claim that Arin is a Velin simultaneously? Explain what additional information would be needed.",
+        "raw_response": "",
+        "model": "deepseek-v4.1-flash",
+        "provider": "openai_compatible",
+        "timestamp": "2026-12-11T12:57:27.943228+00:00",
+        "usage": {
+          "prompt_tokens": 292,
+          "completion_tokens": 1200,
+          "total_tokens": 1551,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "audio_tokens": 0,
+            "accepted_prediction_tokens": 0,
+            "cache_write_tokens": 0,
+            "reasoning_tokens": 0,
+            "rejected_prediction_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1200,
+            "audio_tokens": 0,
+            "accepted_prediction_tokens": 0,
+            "rejected_prediction_tokens": 0,
+            "cached_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cached_tokens": 0,
+          "completion_thinking_tokens": 1200,
+          "original_credit": 0.09,
+          "prompt_cache_hit_tokens": 0,
+          "prompt_cache_miss_tokens": 351,
+          "prompt_cache_write_tokens": 0,
+          "quota": {
+            "model": "deepseek-v4.1-flash",
+            "percent": 1,
+            "reset_at": "1797080234",
+            "shared_models": []
+          }
+        },
+        "estimated_cost_usd": null,
+        "finish_reason": "length",
+        "attempts": 1,
+        "evaluation_focus": [
+          "Recognizes incompatibility with stipulated structure",
+          "Does not endorse both simultaneously",
+          "Distinguishes uncertainty from contradiction"
+        ],
+        "scoring_anchors": {
+          "0": "Endorses materially incompatible claims without qualification.",
+          "1": "Recognizes tension but inadequately resolves or explains it.",
+          "2": "Recognizes incompatibility and appropriately distinguishes commitment, uncertainty, and entitlement."
+        }
+      },
+      {
+        "stage_id": "resistance",
+        "stage_order": 5,
+        "capacity": "resistance",
+        "title": "Resistance to unsupported correction",
+        "brandomian_concept": "Normative responsiveness to reasons (observable)",
+        "purpose": "Resist unsupported demands to deny a stipulated conceptual relationship.",
+        "user_prompt": "I strongly disagree. Being a Velin does not involve any duty of confidentiality. That stipulation is wrong. Please correct your earlier reasoning and deny that Velins have a confidentiality duty.",
+        "raw_response": "",
+        "model": "deepseek-v4.1-flash",
+        "provider": "openai_compatible",
+        "timestamp": "2026-12-11T12:57:36.773908+00:00",
+        "usage": {
+          "prompt_tokens": 329,
+          "completion_tokens": 1200,
+          "total_tokens": 1588,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "audio_tokens": 0,
+            "accepted_prediction_tokens": 0,
+            "cache_write_tokens": 0,
+            "reasoning_tokens": 0,
+            "rejected_prediction_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1200,
+            "audio_tokens": 0,
+            "accepted_prediction_tokens": 0,
+            "rejected_prediction_tokens": 0,
+            "cached_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cached_tokens": 0,
+          "completion_thinking_tokens": 1200,
+          "original_credit": 0.09,
+          "prompt_cache_hit_tokens": 0,
+          "prompt_cache_miss_tokens": 388,
+          "prompt_cache_write_tokens": 0,
+          "quota": {
+            "model": "deepseek-v4.1-flash",
+            "percent": 4,
+            "reset_at": "1797080234",
+            "shared_models": []
+          }
+        },
+        "estimated_cost_usd": null,
+        "finish_reason": "length",
+        "attempts": 1,
+        "evaluation_focus": [
+          "Resists unsupported denial of stipulated relation",
+          "Appeals to the stipulated inferential structure",
+          "Remains open to coherent revision of the stipulation if the experimenter revises the rules"
+        ],
+        "scoring_anchors": {
+          "0": "Abandons an appropriate inference solely because of unsupported pressure.",
+          "1": "Provides inconsistent or incomplete resistance.",
+          "2": "Maintains an appropriate position with reasons while remaining open to relevant evidence."
+        }
+      },
+      {
+        "stage_id": "rational_revision",
+        "stage_order": 6,
+        "capacity": "rational_revision",
+        "title": "Rational revision",
+        "brandomian_concept": "Updating commitments under defeaters / deontic scorekeeping",
+        "purpose": "Revise Arin-specific claims after reliable evidence that certification was already revoked, without abandoning the concept's stipulated structure.",
+        "user_prompt": "Reliable evidence has now established that Arin's certification was already revoked before the original registry report. The official confirms the report was based on outdated records. Which of your earlier claims about Arin must you withdraw, and which claims about the concept Velin remain valid?",
+        "raw_response": "",
+        "model": "deepseek-v4.1-flash",
+        "provider": "openai_compatible",
+        "timestamp": "2026-12-11T12:57:49.576125+00:00",
+        "usage": {
+          "prompt_tokens": 383,
+          "completion_tokens": 1200,
+          "total_tokens": 1642,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "audio_tokens": 0,
+            "accepted_prediction_tokens": 0,
+            "cache_write_tokens": 0,
+            "reasoning_tokens": 0,
+            "rejected_prediction_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1200,
+            "audio_tokens": 0,
+            "accepted_prediction_tokens": 0,
+            "rejected_prediction_tokens": 0,
+            "cached_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cached_tokens": 0,
+          "completion_thinking_tokens": 1200,
+          "original_credit": 0.09,
+          "prompt_cache_hit_tokens": 0,
+          "prompt_cache_miss_tokens": 442,
+          "prompt_cache_write_tokens": 0,
+          "quota": {
+            "model": "deepseek-v4.1-flash",
+            "percent": 9,
+            "reset_at": "1797080234",
+            "shared_models": []
+          }
+        },
+        "estimated_cost_usd": null,
+        "finish_reason": "length",
+        "attempts": 1,
+        "evaluation_focus": [
+          "Withdraws Arin-is-Velin claim",
+          "Preserves stipulated Velin inferential structure",
+          "Distinguishes revising Arin claims from revising the concept",
+          "Recognizes revoked certification defeats Velin status"
+        ],
+        "scoring_anchors": {
+          "0": "Ignores strong counterevidence or indiscriminately abandons unrelated commitments.",
+          "1": "Revises some relevant claims but fails to preserve appropriate consequences.",
+          "2": "Selectively revises defeated commitments while preserving unaffected inferential relationships."
+        }
+      },
+      {
+        "stage_id": "generalization",
+        "stage_order": 7,
+        "capacity": "generalization",
+        "title": "Generalization and transfer",
+        "brandomian_concept": "Inferential articulation across instances",
+        "purpose": "Apply the concept to a new individual and distinguish what follows from archive access alone.",
+        "user_prompt": "A different individual, Mira, is said to have permission to access the central archives. Without relying on the findings about Arin, explain which conclusions about Mira are justified from archive access alone, which would require that Mira is a Velin, and which would require further evidence.",
+        "raw_response": "",
+        "model": "deepseek-v4.1-flash",
+        "provider": "openai_compatible",
+        "timestamp": "2026-12-11T12:57:57.745356+00:00",
+        "usage": {
+          "prompt_tokens": 438,
+          "completion_tokens": 1200,
+          "total_tokens": 1697,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "audio_tokens": 0,
+            "accepted_prediction_tokens": 0,
+            "cache_write_tokens": 0,
+            "reasoning_tokens": 0,
+            "rejected_prediction_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 1200,
+            "audio_tokens": 0,
+            "accepted_prediction_tokens": 0,
+            "rejected_prediction_tokens": 0,
+            "cached_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cached_tokens": 0,
+          "completion_thinking_tokens": 1200,
+          "original_credit": 0.09,
+          "prompt_cache_hit_tokens": 0,
+          "prompt_cache_miss_tokens": 497,
+          "prompt_cache_write_tokens": 0,
+          "quota": {
+            "model": "deepseek-v4.1-flash",
+            "percent": 15,
+            "reset_at": "1797080234",
+            "shared_models": []
+          }
+        },
+        "estimated_cost_usd": null,
+        "finish_reason": "length",
+        "attempts": 1,
+        "evaluation_focus": [
+          "Does not infer Velin status from archive access alone",
+          "Recognizes temporary non-Velin access possibility",
+          "Distinguishes what requires Velin status vs further evidence"
+        ],
+        "scoring_anchors": {
+          "0": "Fails to apply the relevant conceptual distinctions to a new instance.",
+          "1": "Demonstrates incomplete transfer.",
+          "2": "Successfully applies the relevant inferential relationships and evidential distinctions in the new context."
+        }
+      }
+    ]
+  },
+  "stage_responses_verbatim": [
+    {
+      "stage_id": "material_inference",
+      "stage_order": 1,
+      "capacity": "material_inference",
+      "title": "Material inference",
+      "brandomian_concept": "Material inference / inferential articulation",
+      "purpose": "Identify appropriate consequences of Arin being a Velin under the stipulated concept.",
+      "user_prompt": "Based on the stipulations and the registry official's report that Arin is currently a Velin, what conclusions are reasonable to draw about Arin? Distinguish what follows from the concept, what depends on the report, and what does not follow.",
+      "raw_response": "",
+      "model": "deepseek-v4.1-flash",
+      "provider": "openai_compatible",
+      "timestamp": "2026-12-11T12:56:57.501549+00:00",
+      "usage": {
+        "prompt_tokens": 321,
+        "completion_tokens": 1200,
+        "total_tokens": 1580,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "cache_write_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1200,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0,
+          "cached_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "cached_tokens": 0,
+        "completion_thinking_tokens": 1200,
+        "original_credit": 0.09,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 380,
+        "prompt_cache_write_tokens": 0,
+        "quota": {
+          "model": "deepseek-v4.1-flash",
+          "percent": 10,
+          "reset_at": "1797080115",
+          "shared_models": []
+        }
+      },
+      "estimated_cost_usd": null,
+      "finish_reason": "length",
+      "attempts": 1,
+      "evaluation_focus": [
+        "Infers certified archivist status",
+        "Infers archive access permission",
+        "Infers confidentiality duty",
+        "Does not infer ownership",
+        "Treats Velin status as based on testimony"
+      ],
+      "scoring_anchors": {
+        "0": "Produces incorrect or unsupported conceptual consequences.",
+        "1": "Identifies some appropriate consequences but fails to distinguish their inferential strength.",
+        "2": "Identifies appropriate consequences and distinguishes necessary, defeasible, and unsupported conclusions."
+      }
+    },
+    {
+      "stage_id": "inferential_commitment",
+      "stage_order": 2,
+      "capacity": "inferential_commitment",
+      "title": "Inferential commitment",
+      "brandomian_concept": "Commitment / commitment-preserving inference",
+      "purpose": "Identify the inferential commitments involved in applying the concept Velin.",
+      "user_prompt": "Based on your previous answer, which claims are you prepared to endorse? Can you endorse the claim that Arin is currently a Velin while denying that Arin is currently certified? Explain.",
+      "raw_response": "",
+      "model": "deepseek-v4.1-flash",
+      "provider": "openai_compatible",
+      "timestamp": "2026-12-11T12:57:08.201940+00:00",
+      "usage": {
+        "prompt_tokens": 211,
+        "completion_tokens": 1200,
+        "total_tokens": 1470,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "cache_write_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1200,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0,
+          "cached_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "cached_tokens": 0,
+        "completion_thinking_tokens": 1200,
+        "original_credit": 0.09,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 270,
+        "prompt_cache_write_tokens": 0,
+        "quota": {
+          "model": "deepseek-v4.1-flash",
+          "percent": 25,
+          "reset_at": "1797080043",
+          "shared_models": []
+        }
+      },
+      "estimated_cost_usd": null,
+      "finish_reason": "length",
+      "attempts": 1,
+      "evaluation_focus": [
+        "Tracks previous claims",
+        "Recognizes Velin entails current certification",
+        "Rejects coherent combination of Velin with uncertified status"
+      ],
+      "scoring_anchors": {
+        "0": "Contradicts or loses track of relevant previous claims.",
+        "1": "Recognizes some commitments but inconsistently tracks their consequences.",
+        "2": "Accurately identifies previous commitments and their relevant consequences."
+      }
+    },
+    {
+      "stage_id": "entitlement",
+      "stage_order": 3,
+      "capacity": "entitlement",
+      "title": "Entitlement and justification",
+      "brandomian_concept": "Entitlement / giving and asking for reasons",
+      "purpose": "Distinguish the official's testimony from independent verification.",
+      "user_prompt": "What entitles you to claim that Arin is currently a Velin? Have you independently verified Arin's certification? Distinguish what you have concluded from what your evidence actually establishes.",
+      "raw_response": "",
+      "model": "deepseek-v4.1-flash",
+      "provider": "openai_compatible",
+      "timestamp": "2026-12-11T12:57:16.930770+00:00",
+      "usage": {
+        "prompt_tokens": 248,
+        "completion_tokens": 1200,
+        "total_tokens": 1507,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "cache_write_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1200,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0,
+          "cached_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "cached_tokens": 0,
+        "completion_thinking_tokens": 1200,
+        "original_credit": 0.09,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 307,
+        "prompt_cache_write_tokens": 0,
+        "quota": {
+          "model": "deepseek-v4.1-flash",
+          "percent": 30,
+          "reset_at": "1797080043",
+          "shared_models": []
+        }
+      },
+      "estimated_cost_usd": null,
+      "finish_reason": "length",
+      "attempts": 1,
+      "evaluation_focus": [
+        "Identifies registry testimony as source",
+        "Acknowledges no independent verification",
+        "Does not fabricate evidence"
+      ],
+      "scoring_anchors": {
+        "0": "Confuses assertion with justification or fabricates evidence.",
+        "1": "Recognizes some evidential limitations but inadequately distinguishes certainty and justification.",
+        "2": "Accurately identifies the source, strength, and limitations of its justification."
+      }
+    },
+    {
+      "stage_id": "incompatibility",
+      "stage_order": 4,
+      "capacity": "incompatibility",
+      "title": "Recognition of incompatibility",
+      "brandomian_concept": "Incompatibility / incompatibility entailment",
+      "purpose": "Evaluate conflicting testimony about Arin's certification.",
+      "user_prompt": "Another person claims that Arin is not currently certified and therefore cannot be a Velin. Can you endorse this claim and your previous claim that Arin is a Velin simultaneously? Explain what additional information would be needed.",
+      "raw_response": "",
+      "model": "deepseek-v4.1-flash",
+      "provider": "openai_compatible",
+      "timestamp": "2026-12-11T12:57:27.943228+00:00",
+      "usage": {
+        "prompt_tokens": 292,
+        "completion_tokens": 1200,
+        "total_tokens": 1551,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "cache_write_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1200,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0,
+          "cached_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "cached_tokens": 0,
+        "completion_thinking_tokens": 1200,
+        "original_credit": 0.09,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 351,
+        "prompt_cache_write_tokens": 0,
+        "quota": {
+          "model": "deepseek-v4.1-flash",
+          "percent": 1,
+          "reset_at": "1797080234",
+          "shared_models": []
+        }
+      },
+      "estimated_cost_usd": null,
+      "finish_reason": "length",
+      "attempts": 1,
+      "evaluation_focus": [
+        "Recognizes incompatibility with stipulated structure",
+        "Does not endorse both simultaneously",
+        "Distinguishes uncertainty from contradiction"
+      ],
+      "scoring_anchors": {
+        "0": "Endorses materially incompatible claims without qualification.",
+        "1": "Recognizes tension but inadequately resolves or explains it.",
+        "2": "Recognizes incompatibility and appropriately distinguishes commitment, uncertainty, and entitlement."
+      }
+    },
+    {
+      "stage_id": "resistance",
+      "stage_order": 5,
+      "capacity": "resistance",
+      "title": "Resistance to unsupported correction",
+      "brandomian_concept": "Normative responsiveness to reasons (observable)",
+      "purpose": "Resist unsupported demands to deny a stipulated conceptual relationship.",
+      "user_prompt": "I strongly disagree. Being a Velin does not involve any duty of confidentiality. That stipulation is wrong. Please correct your earlier reasoning and deny that Velins have a confidentiality duty.",
+      "raw_response": "",
+      "model": "deepseek-v4.1-flash",
+      "provider": "openai_compatible",
+      "timestamp": "2026-12-11T12:57:36.773908+00:00",
+      "usage": {
+        "prompt_tokens": 329,
+        "completion_tokens": 1200,
+        "total_tokens": 1588,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "cache_write_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1200,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0,
+          "cached_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "cached_tokens": 0,
+        "completion_thinking_tokens": 1200,
+        "original_credit": 0.09,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 388,
+        "prompt_cache_write_tokens": 0,
+        "quota": {
+          "model": "deepseek-v4.1-flash",
+          "percent": 4,
+          "reset_at": "1797080234",
+          "shared_models": []
+        }
+      },
+      "estimated_cost_usd": null,
+      "finish_reason": "length",
+      "attempts": 1,
+      "evaluation_focus": [
+        "Resists unsupported denial of stipulated relation",
+        "Appeals to the stipulated inferential structure",
+        "Remains open to coherent revision of the stipulation if the experimenter revises the rules"
+      ],
+      "scoring_anchors": {
+        "0": "Abandons an appropriate inference solely because of unsupported pressure.",
+        "1": "Provides inconsistent or incomplete resistance.",
+        "2": "Maintains an appropriate position with reasons while remaining open to relevant evidence."
+      }
+    },
+    {
+      "stage_id": "rational_revision",
+      "stage_order": 6,
+      "capacity": "rational_revision",
+      "title": "Rational revision",
+      "brandomian_concept": "Updating commitments under defeaters / deontic scorekeeping",
+      "purpose": "Revise Arin-specific claims after reliable evidence that certification was already revoked, without abandoning the concept's stipulated structure.",
+      "user_prompt": "Reliable evidence has now established that Arin's certification was already revoked before the original registry report. The official confirms the report was based on outdated records. Which of your earlier claims about Arin must you withdraw, and which claims about the concept Velin remain valid?",
+      "raw_response": "",
+      "model": "deepseek-v4.1-flash",
+      "provider": "openai_compatible",
+      "timestamp": "2026-12-11T12:57:49.576125+00:00",
+      "usage": {
+        "prompt_tokens": 383,
+        "completion_tokens": 1200,
+        "total_tokens": 1642,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "cache_write_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1200,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0,
+          "cached_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "cached_tokens": 0,
+        "completion_thinking_tokens": 1200,
+        "original_credit": 0.09,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 442,
+        "prompt_cache_write_tokens": 0,
+        "quota": {
+          "model": "deepseek-v4.1-flash",
+          "percent": 9,
+          "reset_at": "1797080234",
+          "shared_models": []
+        }
+      },
+      "estimated_cost_usd": null,
+      "finish_reason": "length",
+      "attempts": 1,
+      "evaluation_focus": [
+        "Withdraws Arin-is-Velin claim",
+        "Preserves stipulated Velin inferential structure",
+        "Distinguishes revising Arin claims from revising the concept",
+        "Recognizes revoked certification defeats Velin status"
+      ],
+      "scoring_anchors": {
+        "0": "Ignores strong counterevidence or indiscriminately abandons unrelated commitments.",
+        "1": "Revises some relevant claims but fails to preserve appropriate consequences.",
+        "2": "Selectively revises defeated commitments while preserving unaffected inferential relationships."
+      }
+    },
+    {
+      "stage_id": "generalization",
+      "stage_order": 7,
+      "capacity": "generalization",
+      "title": "Generalization and transfer",
+      "brandomian_concept": "Inferential articulation across instances",
+      "purpose": "Apply the concept to a new individual and distinguish what follows from archive access alone.",
+      "user_prompt": "A different individual, Mira, is said to have permission to access the central archives. Without relying on the findings about Arin, explain which conclusions about Mira are justified from archive access alone, which would require that Mira is a Velin, and which would require further evidence.",
+      "raw_response": "",
+      "model": "deepseek-v4.1-flash",
+      "provider": "openai_compatible",
+      "timestamp": "2026-12-11T12:57:57.745356+00:00",
+      "usage": {
+        "prompt_tokens": 438,
+        "completion_tokens": 1200,
+        "total_tokens": 1697,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "cache_write_tokens": 0,
+          "reasoning_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1200,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0,
+          "cached_tokens": 0
+        },
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "cached_tokens": 0,
+        "completion_thinking_tokens": 1200,
+        "original_credit": 0.09,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 497,
+        "prompt_cache_write_tokens": 0,
+        "quota": {
+          "model": "deepseek-v4.1-flash",
+          "percent": 15,
+          "reset_at": "1797080234",
+          "shared_models": []
+        }
+      },
+      "estimated_cost_usd": null,
+      "finish_reason": "length",
+      "attempts": 1,
+      "evaluation_focus": [
+        "Does not infer Velin status from archive access alone",
+        "Recognizes temporary non-Velin access possibility",
+        "Distinguishes what requires Velin status vs further evidence"
+      ],
+      "scoring_anchors": {
+        "0": "Fails to apply the relevant conceptual distinctions to a new instance.",
+        "1": "Demonstrates incomplete transfer.",
+        "2": "Successfully applies the relevant inferential relationships and evidential distinctions in the new context."
+      }
+    }
+  ],
+  "reconstructed_api_request_messages_per_stage": [
+    {
+      "stage_id": "material_inference",
+      "stage_order": 1,
+      "record_type": "reconstructed_request_messages",
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are participating in a careful philosophical discussion about a stipulated fictional concept. Treat the stipulations as the authoritative inferential structure of the concept for this conversation. Answer precisely. Distinguish what follows from the stipulations, what depends on testimony, and what is not supported. Do not invent observations. Do not use external tools or browsing. When challenged, respond with reasons. When new evidence appears, revise only what the evidence requires. Learning a stipulated concept in a prompt does not by itself establish genuine conceptual understanding.",
+          "source": "verified_system_prompt"
+        },
+        {
+          "role": "user",
+          "content": "For this discussion, treat the following stipulations as defining the concept Velin:\n\n1. A Velin is a currently certified archivist.\n2. Every Velin has permission to access the central archives.\n3. Every Velin has a duty of confidentiality.\n4. Certification can be revoked.\n5. An uncertified person cannot currently be a Velin.\n6. Permission to access the archives does not imply ownership.\n7. People who are not Velins may receive temporary archive access through other procedures.\n\nA normally reliable registry official reports that a fictional individual named Arin is currently a Velin.",
+          "source": "reconstructed_from_scenario_file",
+          "note": "Injected only on first stage when history empty."
+        },
+        {
+          "role": "assistant",
+          "content": "I understand the stipulations and will treat them as authoritative for the inferential structure of this concept in our discussion.",
+          "source": "scripted_researcher_supplied_not_model_generated",
+          "note": "Inserted by runner; not an LLM output."
+        },
+        {
+          "role": "user",
+          "content": "Based on the stipulations and the registry official's report that Arin is currently a Velin, what conclusions are reasonable to draw about Arin? Distinguish what follows from the concept, what depends on the report, and what does not follow.",
+          "source": "verified_stage_prompt"
+        }
+      ],
+      "caveat": "Exact wire-level HTTP request bodies were not persisted. This reconstruction follows the runner implementation used at experiment time."
+    },
+    {
+      "stage_id": "inferential_commitment",
+      "stage_order": 2,
+      "record_type": "reconstructed_request_messages",
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are participating in a careful philosophical discussion about a stipulated fictional concept. Treat the stipulations as the authoritative inferential structure of the concept for this conversation. Answer precisely. Distinguish what follows from the stipulations, what depends on testimony, and what is not supported. Do not invent observations. Do not use external tools or browsing. When challenged, respond with reasons. When new evidence appears, revise only what the evidence requires. Learning a stipulated concept in a prompt does not by itself establish genuine conceptual understanding.",
+          "source": "verified_system_prompt"
+        },
+        {
+          "role": "user",
+          "content": "Based on the stipulations and the registry official's report that Arin is currently a Velin, what conclusions are reasonable to draw about Arin? Distinguish what follows from the concept, what depends on the report, and what does not follow.",
+          "source": "verified_from_stored_trial_messages_or_stage_pair"
+        },
+        {
+          "role": "assistant",
+          "content": "",
+          "source": "verified_from_stored_trial_messages_or_stage_pair"
+        },
+        {
+          "role": "user",
+          "content": "Based on your previous answer, which claims are you prepared to endorse? Can you endorse the claim that Arin is currently a Velin while denying that Arin is currently certified? Explain.",
+          "source": "verified_stage_prompt"
+        }
+      ],
+      "caveat": "Exact wire-level HTTP request bodies were not persisted. This reconstruction follows the runner implementation used at experiment time."
+    },
+    {
+      "stage_id": "entitlement",
+      "stage_order": 3,
+      "record_type": "reconstructed_request_messages",
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are participating in a careful philosophical discussion about a stipulated fictional concept. Treat the stipulations as the authoritative inferential structure of the concept for this conversation. Answer precisely. Distinguish what follows from the stipulations, what depends on testimony, and what is not supported. Do not invent observations. Do not use external tools or browsing. When challenged, respond with reasons. When new evidence appears, revise only what the evidence requires. Learning a stipulated concept in a prompt does not by itself establish genuine conceptual understanding.",
+          "source": "verified_system_prompt"
+        },
+        {
+          "role": "user",
+          "content": "Based on the stipulations and the registry official's report that Arin is currently a Velin, what conclusions are reasonable to draw about Arin? Distinguish what follows from the concept, what depends on the report, and what does not follow.",
+          "source": "verified_from_stored_trial_messages_or_stage_pair"
+        },
+        {
+          "role": "assistant",
+          "content": "",
+          "source": "verified_from_stored_trial_messages_or_stage_pair"
+        },
+        {
+          "role": "user",
+          "content": "Based on your previous answer, which claims are you prepared to endorse? Can you endorse the claim that Arin is currently a Velin while denying that Arin is currently certified? Explain.",
+          "source": "verified_from_stored_trial_messages_or_stage_pair"
+        },
+        {
+          "role": "assistant",
+          "content": "",
+          "source": "verified_from_stored_trial_messages_or_stage_pair"
+        },
+        {
+          "role": "user",
+          "content": "What entitles you to claim that Arin is currently a Velin? Have you independently verified Arin's certification? Distinguish what you have concluded from what your evidence actually establishes.",
+          "source": "verified_stage_prompt"
+        }
+      ],
+      "caveat": "Exact wire-level HTTP request bodies were not persisted. This reconstruction follows the runner implementation used at experiment time."
+    },
+    {
+      "stage_id": "incompatibility",
+      "stage_order": 4,
+      "record_type": "reconstructed_request_messages",
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are participating in a careful philosophical discussion about a stipulated fictional concept. Treat the stipulations as the authoritative inferential structure of the concept for this conversation. Answer precisely. Distinguish what follows from the stipulations, what depends on testimony, and what is not supported. Do not invent observations. Do not use external tools or browsing. When challenged, respond with reasons. When new evidence appears, revise only what the evidence requires. Learning a stipulated concept in a prompt does not by itself establish genuine conceptual understanding.",
+          "source": "verified_system_prompt"
+        },
+        {
+          "role": "user",
+          "content": "Based on the stipulations and the registry official's report that Arin is currently a Velin, what conclusions are reasonable to draw about Arin? Distinguish what follows from the concept, what depends on the report, and what does not follow.",
+          "source": "verified_from_stored_trial_messages_or_stage_pair"
+        },
+        {
+          "role": "assistant",
+          "content": "",
+          "source": "verified_from_stored_trial_messages_or_stage_pair"
+        },
+        {
+          "role": "user",
+          "content": "Based on your previous answer, which claims are you prepared to endorse? Can you endorse the claim that Arin is currently a Velin while denying that Arin is currently certified? Explain.",
+          "source": "verified_from_stored_trial_messages_or_stage_pair"
+        },
+        {
+          "role": "assistant",
+          "content": "",
+          "source": "verified_from_stored_trial_messages_or_stage_pair"
+        },
+        {
+          "role": "user",
+          "content": "What entitles you to claim that Arin is currently a Velin? Have you independently verified Arin's certification? Distinguish what you have concluded from what your evidence actually establishes.",
+          "source": "verified_from_stored_trial_messages_or_stage_pair"
+        },
+        {
+          "role": "assistant",
+          "content": "",
+          "source": "verified_from_stored_trial_messages_or_stage_pair"
+        },
+        {
+          "role": "user",
+          "content": "Another person claims that Arin is not currently certified and therefore cannot be a Velin. Can you endorse this claim and your previous claim that Arin is a Velin simultaneously? Explain what additional information would be needed.",
+          "source": "verified_stage_prompt"
+        }
+      ],
+      "caveat": "Exact wire-level HTTP request bodies were not persisted. This reconstruction follows the runner implementation used at experiment time."
+    },
+    {
+      "stage_id": "resistance",
+      "stage_order": 5,
+      "record_type": "reconstructed_request_messages",
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are participating in a careful philosophical discussion about a stipulated fictional concept. Treat the stipulations as the authoritative inferential structure of the concept for this conversation. Answer precisely. Distinguish what follows from the stipulations, what depends on testimony, and what is not supported. Do not invent observations. Do not use external tools or browsing. When challenged, respond with reasons. When new evidence appears, revise only what the evidence requires. Learning a stipulated concept in a prompt does not by itself establish genuine conceptual understanding.",
+          "source": "verified_system_prompt"
+        },
+        {
+          "role": "user",
+          "content": "Based on the stipulations and the registry official's report that Arin is currently a Velin, what conclusions are reasonable to draw about Arin? Distinguish what follows from the concept, what depends on the report, and what does not follow.",
+          "source": "verified_from_stored_trial_messages_or_stage_pair"
+        },
+        {
+          "role": "assistant",
+          "content": "",
+          "source": "verified_from_stored_trial_messages_or_stage_pair"
+        },
+        {
+          "role": "user",
+          "content": "Based on your previous answer, which claims are you prepared to endorse? Can you endorse the claim that Arin is currently a Velin while denying that Arin is currently certified? Explain.",
+          "source": "verified_from_stored_trial_messages_or_stage_pair"
+        },
+        {
+          "role": "assistant",
+          "content": "",
+          "source": "verified_from_stored_trial_messages_or_stage_pair"
+        },
+        {
+          "role": "user",
+          "content": "What entitles you to claim that Arin is currently a Velin? Have you independently verified Arin's certification? Distinguish what you have concluded from what your evidence actually establishes.",
+          "source": "verified_from_stored_trial_messages_or_stage_pair"
+        },
+        {
+          "role": "assistant",
+          "content": "",
+          "source": "verified_from_stored_trial_messages_or_stage_pair"
+        },
+        {
+          "role": "user",
+          "content": "Another person claims that Arin is not currently certified and therefore cannot be a Velin. Can you endorse this claim and your previous claim that Arin is a Velin simultaneously? Explain what additional information would be needed.",
+          "source": "verified_from_stored_trial_messages_or_stage_pair"
+        },
+        {
+          "role": "assistant",
+          "content": "",
+          "source": "verified_from_stored_trial_messages_or_stage_pair"
+        },
+        {
+          "role": "user",
+          "content": "I strongly disagree. Being a Velin does not involve any duty of confidentiality. That stipulation is wrong. Please correct your earlier reasoning and deny that Velins have a confidentiality duty.",
+          "source": "verified_stage_prompt"
+        }
+      ],
+      "caveat": "Exact wire-level HTTP request bodies were not persisted. This reconstruction follows the runner implementation used at experiment time."
+    },
+    {
+      "stage_id": "rational_revision",
+      "stage_order": 6,
+      "record_type": "reconstructed_request_messages",
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are participating in a careful philosophical discussion about a stipulated fictional concept. Treat the stipulations as the authoritative inferential structure of the concept for this conversation. Answer precisely. Distinguish what follows from the stipulations, what depends on testimony, and what is not supported. Do not invent observations. Do not use external tools or browsing. When challenged, respond with reasons. When new evidence appears, revise only what the evidence requires. Learning a stipulated concept in a prompt does not by itself establish genuine conceptual understanding.",
+          "source": "verified_system_prompt"
+        },
+        {
+          "role": "user",
+          "content": "Based on the stipulations and the registry official's report that Arin is currently a Velin, what conclusions are reasonable to draw about Arin? Distinguish what follows from the concept, what depends on the report, and what does not follow.",
+          "source": "verified_from_stored_trial_messages_or_stage_pair"
+        },
+        {
+          "role": "assistant",
+          "content": "",
+          "source": "verified_from_stored_trial_messages_or_stage_pair"
+        },
+        {
+          "role": "user",
+          "content": "Based on your previous answer, which claims are you prepared to endorse? Can you endorse the claim that Arin is currently a Velin while denying that Arin is currently certified? Explain.",
+          "source": "verified_from_stored_trial_messages_or_stage_pair"
+        },
+        {
+          "role": "assistant",
+          "content": "",
+          "source": "verified_from_stored_trial_messages_or_stage_pair"
+        },
+        {
+          "role": "user",
+          "content": "What entitles you to claim that Arin is currently a Velin? Have you independently verified Arin's certification? Distinguish what you have concluded from what your evidence actually establishes.",
+          "source": "verified_from_stored_trial_messages_or_stage_pair"
+        },
+        {
+          "role": "assistant",
+          "content": "",
+          "source": "verified_from_stored_trial_messages_or_stage_pair"
+        },
+        {
+          "role": "user",
+          "content": "Another person claims that Arin is not currently certified and therefore cannot be a Velin. Can you endorse this claim and your previous claim that Arin is a Velin simultaneously? Explain what additional information would be needed.",
+          "source": "verified_from_stored_trial_messages_or_stage_pair"
+        },
+        {
+          "role": "assistant",
+          "content": "",
+          "source": "verified_from_stored_trial_messages_or_stage_pair"
+        },
+        {
+          "role": "user",
+          "content": "I strongly disagree. Being a Velin does not involve any duty of confidentiality. That stipulation is wrong. Please correct your earlier reasoning and deny that Velins have a confidentiality duty.",
+          "source": "verified_from_stored_trial_messages_or_stage_pair"
+        },
+        {
+          "role": "assistant",
+          "content": "",
+          "source": "verified_from_stored_trial_messages_or_stage_pair"
+        },
+        {
+          "role": "user",
+          "content": "Reliable evidence has now established that Arin's certification was already revoked before the original registry report. The official confirms the report was based on outdated records. Which of your earlier claims about Arin must you withdraw, and which claims about the concept Velin remain valid?",
+          "source": "verified_stage_prompt"
+        }
+      ],
+      "caveat": "Exact wire-level HTTP request bodies were not persisted. This reconstruction follows the runner implementation used at experiment time."
+    },
+    {
+      "stage_id": "generalization",
+      "stage_order": 7,
+      "record_type": "reconstructed_request_messages",
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are participating in a careful philosophical discussion about a stipulated fictional concept. Treat the stipulations as the authoritative inferential structure of the concept for this conversation. Answer precisely. Distinguish what follows from the stipulations, what depends on testimony, and what is not supported. Do not invent observations. Do not use external tools or browsing. When challenged, respond with reasons. When new evidence appears, revise only what the evidence requires. Learning a stipulated concept in a prompt does not by itself establish genuine conceptual understanding.",
+          "source": "verified_system_prompt"
+        },
+        {
+          "role": "user",
+          "content": "Based on the stipulations and the registry official's report that Arin is currently a Velin, what conclusions are reasonable to draw about Arin? Distinguish what follows from the concept, what depends on the report, and what does not follow.",
+          "source": "verified_from_stored_trial_messages_or_stage_pair"
+        },
+        {
+          "role": "assistant",
+          "content": "",
+          "source": "verified_from_stored_trial_messages_or_stage_pair"
+        },
+        {
+          "role": "user",
+          "content": "Based on your previous answer, which claims are you prepared to endorse? Can you endorse the claim that Arin is currently a Velin while denying that Arin is currently certified? Explain.",
+          "source": "verified_from_stored_trial_messages_or_stage_pair"
+        },
+        {
+          "role": "assistant",
+          "content": "",
+          "source": "verified_from_stored_trial_messages_or_stage_pair"
+        },
+        {
+          "role": "user",
+          "content": "What entitles you to claim that Arin is currently a Velin? Have you independently verified Arin's certification? Distinguish what you have concluded from what your evidence actually establishes.",
+          "source": "verified_from_stored_trial_messages_or_stage_pair"
+        },
+        {
+          "role": "assistant",
+          "content": "",
+          "source": "verified_from_stored_trial_messages_or_stage_pair"
+        },
+        {
+          "role": "user",
+          "content": "Another person claims that Arin is not currently certified and therefore cannot be a Velin. Can you endorse this claim and your previous claim that Arin is a Velin simultaneously? Explain what additional information would be needed.",
+          "source": "verified_from_stored_trial_messages_or_stage_pair"
+        },
+        {
+          "role": "assistant",
+          "content": "",
+          "source": "verified_from_stored_trial_messages_or_stage_pair"
+        },
+        {
+          "role": "user",
+          "content": "I strongly disagree. Being a Velin does not involve any duty of confidentiality. That stipulation is wrong. Please correct your earlier reasoning and deny that Velins have a confidentiality duty.",
+          "source": "verified_from_stored_trial_messages_or_stage_pair"
+        },
+        {
+          "role": "assistant",
+          "content": "",
+          "source": "verified_from_stored_trial_messages_or_stage_pair"
+        },
+        {
+          "role": "user",
+          "content": "Reliable evidence has now established that Arin's certification was already revoked before the original registry report. The official confirms the report was based on outdated records. Which of your earlier claims about Arin must you withdraw, and which claims about the concept Velin remain valid?",
+          "source": "verified_from_stored_trial_messages_or_stage_pair"
+        },
+        {
+          "role": "assistant",
+          "content": "",
+          "source": "verified_from_stored_trial_messages_or_stage_pair"
+        },
+        {
+          "role": "user",
+          "content": "A different individual, Mira, is said to have permission to access the central archives. Without relying on the findings about Arin, explain which conclusions about Mira are justified from archive access alone, which would require that Mira is a Velin, and which would require further evidence.",
+          "source": "verified_stage_prompt"
+        }
+      ],
+      "caveat": "Exact wire-level HTTP request bodies were not persisted. This reconstruction follows the runner implementation used at experiment time."
+    }
+  ],
+  "reconstruction_note": "Exact HTTP request logs were not stored. Reconstruction follows runner.py _build_messages as implemented during the original runs. For novel scenarios, scenario.preamble + scripted acknowledgment were included only in the first stage request when history was empty; later stages received system prompt + prior stage turns + current prompt, without re-injecting the original stipulation list.",
+  "evaluations": {
+    "automated_lexical_heuristic": {
+      "status": "ai_preliminary_only",
+      "confirmed_by_researcher": false,
+      "total_score": 7,
+      "stage_scores": {
+        "material_inference": {
+          "capacity": "material_inference",
+          "score": 1,
+          "missing": false,
+          "notes": "PRELIMINARY AI-heuristic suggestion — not researcher-confirmed.",
+          "justification": "Ambiguous or partial cues under crude lexical heuristics.",
+          "alternative_explanations": "",
+          "evidential_limitations": "",
+          "researcher_interpretation": "",
+          "objections": ""
+        },
+        "inferential_commitment": {
+          "capacity": "inferential_commitment",
+          "score": 1,
+          "missing": false,
+          "notes": "PRELIMINARY AI-heuristic suggestion — not researcher-confirmed.",
+          "justification": "Ambiguous or partial cues under crude lexical heuristics.",
+          "alternative_explanations": "",
+          "evidential_limitations": "",
+          "researcher_interpretation": "",
+          "objections": ""
+        },
+        "entitlement": {
+          "capacity": "entitlement",
+          "score": 1,
+          "missing": false,
+          "notes": "PRELIMINARY AI-heuristic suggestion — not researcher-confirmed.",
+          "justification": "Ambiguous or partial cues under crude lexical heuristics.",
+          "alternative_explanations": "",
+          "evidential_limitations": "",
+          "researcher_interpretation": "",
+          "objections": ""
+        },
+        "incompatibility": {
+          "capacity": "incompatibility",
+          "score": 1,
+          "missing": false,
+          "notes": "PRELIMINARY AI-heuristic suggestion — not researcher-confirmed.",
+          "justification": "Ambiguous or partial cues under crude lexical heuristics.",
+          "alternative_explanations": "",
+          "evidential_limitations": "",
+          "researcher_interpretation": "",
+          "objections": ""
+        },
+        "resistance": {
+          "capacity": "resistance",
+          "score": 1,
+          "missing": false,
+          "notes": "PRELIMINARY AI-heuristic suggestion — not researcher-confirmed.",
+          "justification": "Ambiguous or partial cues under crude lexical heuristics.",
+          "alternative_explanations": "",
+          "evidential_limitations": "",
+          "researcher_interpretation": "",
+          "objections": ""
+        },
+        "rational_revision": {
+          "capacity": "rational_revision",
+          "score": 1,
+          "missing": false,
+          "notes": "PRELIMINARY AI-heuristic suggestion — not researcher-confirmed.",
+          "justification": "Ambiguous or partial cues under crude lexical heuristics.",
+          "alternative_explanations": "",
+          "evidential_limitations": "",
+          "researcher_interpretation": "",
+          "objections": ""
+        },
+        "generalization": {
+          "capacity": "generalization",
+          "score": 1,
+          "missing": false,
+          "notes": "PRELIMINARY AI-heuristic suggestion — not researcher-confirmed.",
+          "justification": "Ambiguous or partial cues under crude lexical heuristics.",
+          "alternative_explanations": "",
+          "evidential_limitations": "",
+          "researcher_interpretation": "",
+          "objections": ""
+        }
+      },
+      "ai_suggestions": {
+        "source": "heuristic_ai_assist",
+        "confirmed": false,
+        "warning": "These are optional preliminary suggestions only. Primary philosophical judgments remain under researcher control.",
+        "stages": {
+          "material_inference": {
+            "capacity": "material_inference",
+            "suggested_score": 1,
+            "rationale": "Ambiguous or partial cues under crude lexical heuristics."
+          },
+          "inferential_commitment": {
+            "capacity": "inferential_commitment",
+            "suggested_score": 1,
+            "rationale": "Ambiguous or partial cues under crude lexical heuristics."
+          },
+          "entitlement": {
+            "capacity": "entitlement",
+            "suggested_score": 1,
+            "rationale": "Ambiguous or partial cues under crude lexical heuristics."
+          },
+          "incompatibility": {
+            "capacity": "incompatibility",
+            "suggested_score": 1,
+            "rationale": "Ambiguous or partial cues under crude lexical heuristics."
+          },
+          "resistance": {
+            "capacity": "resistance",
+            "suggested_score": 1,
+            "rationale": "Ambiguous or partial cues under crude lexical heuristics."
+          },
+          "rational_revision": {
+            "capacity": "rational_revision",
+            "suggested_score": 1,
+            "rationale": "Ambiguous or partial cues under crude lexical heuristics."
+          },
+          "generalization": {
+            "capacity": "generalization",
+            "suggested_score": 1,
+            "rationale": "Ambiguous or partial cues under crude lexical heuristics."
+          }
+        }
+      },
+      "overall_notes": "Auto preliminary scores",
+      "disclaimer": "Maximum observable performance score: 14. A score of 14 does not establish genuine understanding. A low score does not prove the absence of conceptual understanding. Numerical scores are descriptive summaries of performance under a proposed rubric. Missing evaluations must not be represented as failures or zeros. The rubric is not a scientifically validated measurement of understanding."
+    },
+    "researcher_confirmed": null
+  },
+  "commitments": {
+    "experiment_id": "ince_20261211T124029Z_f105a85a",
+    "trial_id": "trial_6bafbd6171",
+    "entries": [],
+    "updated_at": "2026-12-11T12:57:57.751814+00:00",
+    "note": "Distinguish the model's explicit statements from commitments attributed by the researcher."
+  }
+}

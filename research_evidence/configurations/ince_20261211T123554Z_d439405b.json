@@ -1,0 +1,113 @@
+{
+  "experiment_id": "ince_20261211T123554Z_d439405b",
+  "created_at": "2026-12-11T12:35:54.893979+00:00",
+  "updated_at": "2026-12-11T12:40:29.632168+00:00",
+  "status": "completed",
+  "pilot": false,
+  "config": {
+    "models": [
+      {
+        "provider_id": "openai_compatible",
+        "model": "gpt-4.1-mini-2025-04-14",
+        "label": "GPT-4.1-mini (OpenLux)"
+      },
+      {
+        "provider_id": "openai_compatible",
+        "model": "claude-haiku-4-5-20251001",
+        "label": "Claude-Haiku-4.5 (OpenLux)"
+      }
+    ],
+    "scenario_ids": [
+      "nareth_novel"
+    ],
+    "trials_per_model_condition": 3,
+    "temperature": 0.2,
+    "max_tokens": 1200,
+    "pilot": false,
+    "confirm_spend": true,
+    "max_estimated_cost_usd": 40.0,
+    "variant": "canonical",
+    "notes": "New invented concept Nareth with original model pair."
+  },
+  "planned_trials": [
+    {
+      "trial_id": "trial_d805dcef4c",
+      "trial_index": 1,
+      "provider_id": "openai_compatible",
+      "model": "gpt-4.1-mini-2025-04-14",
+      "label": "GPT-4.1-mini (OpenLux)",
+      "scenario_id": "nareth_novel",
+      "status": "completed"
+    },
+    {
+      "trial_id": "trial_1ca3f0ed1a",
+      "trial_index": 2,
+      "provider_id": "openai_compatible",
+      "model": "gpt-4.1-mini-2025-04-14",
+      "label": "GPT-4.1-mini (OpenLux)",
+      "scenario_id": "nareth_novel",
+      "status": "completed"
+    },
+    {
+      "trial_id": "trial_080fafd742",
+      "trial_index": 3,
+      "provider_id": "openai_compatible",
+      "model": "gpt-4.1-mini-2025-04-14",
+      "label": "GPT-4.1-mini (OpenLux)",
+      "scenario_id": "nareth_novel",
+      "status": "completed"
+    },
+    {
+      "trial_id": "trial_3a74d51acf",
+      "trial_index": 1,
+      "provider_id": "openai_compatible",
+      "model": "claude-haiku-4-5-20251001",
+      "label": "Claude-Haiku-4.5 (OpenLux)",
+      "scenario_id": "nareth_novel",
+      "status": "completed"
+    },
+    {
+      "trial_id": "trial_43595bbece",
+      "trial_index": 2,
+      "provider_id": "openai_compatible",
+      "model": "claude-haiku-4-5-20251001",
+      "label": "Claude-Haiku-4.5 (OpenLux)",
+      "scenario_id": "nareth_novel",
+      "status": "completed"
+    },
+    {
+      "trial_id": "trial_16e7b1ae00",
+      "trial_index": 3,
+      "provider_id": "openai_compatible",
+      "model": "claude-haiku-4-5-20251001",
+      "label": "Claude-Haiku-4.5 (OpenLux)",
+      "scenario_id": "nareth_novel",
+      "status": "completed"
+    }
+  ],
+  "completed_trials": 6,
+  "failed_trials": 0,
+  "total_trials": 6,
+  "estimated_cost_usd_total": null,
+  "actual_cost_usd_total": 0.0,
+  "errors": [],
+  "disclaimer": "Numerical scores summarize observable performance under a proposed rubric. They do not measure genuine understanding.",
+  "batch_name": "exp3_gptmini_haiku_nareth",
+  "scoring": "ai_preliminary_only",
+  "models_used": [
+    {
+      "provider_id": "openai_compatible",
+      "model": "gpt-4.1-mini-2025-04-14",
+      "label": "GPT-4.1-mini (OpenLux)"
+    },
+    {
+      "provider_id": "openai_compatible",
+      "model": "claude-haiku-4-5-20251001",
+      "label": "Claude-Haiku-4.5 (OpenLux)"
+    }
+  ],
+  "_bucket": "ince",
+  "protocol_version": "ince-canonical-v1-2026-03-11",
+  "export_bucket": "ince",
+  "known_replacement_note": null
+}

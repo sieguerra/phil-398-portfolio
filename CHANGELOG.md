@@ -1,5 +1,19 @@
 # Changelog
 
+## 2026-03-11 — Public research evidence package
+
+### Added
+
+- `research_evidence/` sanitized export for independent verification (transcripts, configs, scenarios, evaluations, statistics, audit, timeline, selected cases, independent review package)
+- `scripts/export_research_evidence.py` reproducible exporter
+- README section: Research Evidence and Independent Verification
+
+### Notes
+
+- Verified core counts from stored files: 38 conversations / 266 responses
+- Exact HTTP request logs were not originally stored; per-stage request histories are explicitly marked reconstructed
+- No new paid experiments in this update
+
 ## 2026-03-11 — Validation / analysis layer
 
 ### Added

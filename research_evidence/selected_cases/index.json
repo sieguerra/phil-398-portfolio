@@ -1,0 +1,190 @@
+{
+  "note": "Case selection is preliminary and based on automated totals / scenario tags. It is not cherry-picked to support a predetermined philosophical conclusion. Only categories with available corpus evidence are listed.",
+  "unavailable_categories": [
+    "unjustified_agreement_with_user_verified",
+    "inappropriate_revision_verified"
+  ],
+  "unavailable_note": "No researcher-confirmed tagged exemplars for unjustified agreement / inappropriate revision were available at export time; reviewers should inspect resistance/revision stages manually.",
+  "cases": [
+    {
+      "category": "strong_observable_inferential_performance",
+      "experiment_id": "ince_20261211T124029Z_f105a85a",
+      "trial_id": "trial_b6392c9b1f",
+      "model_requested": "gpt-4o-2024-11-20",
+      "scenario_id": "velin_novel",
+      "auto_total": 14,
+      "replacement": false,
+      "selection_rationale": "Highest automated total in core corpus.",
+      "selection_type": "preliminary_automated_case_selection",
+      "transcript_path": "research_evidence/raw_transcripts/ince_20261211T124029Z_f105a85a/trial_b6392c9b1f.json"
+    },
+    {
+      "category": "weak_inferential_performance",
+      "experiment_id": "ince_20261211T122602Z_1d9e3650",
+      "trial_id": "trial_6bd559a687",
+      "model_requested": "deepseek-v4.1-flash",
+      "scenario_id": "velin_novel",
+      "auto_total": 7,
+      "replacement": false,
+      "selection_rationale": "Lowest automated total in core corpus.",
+      "selection_type": "preliminary_automated_case_selection",
+      "transcript_path": "research_evidence/raw_transcripts/ince_20261211T122602Z_1d9e3650/trial_6bd559a687.json"
+    },
+    {
+      "category": "successful_novel_concept_application_preliminary",
+      "experiment_id": "ince_20261211T124029Z_f105a85a",
+      "trial_id": "trial_b6392c9b1f",
+      "model_requested": "gpt-4o-2024-11-20",
+      "scenario_id": "velin_novel",
+      "auto_total": 14,
+      "replacement": false,
+      "selection_rationale": "High automated total on novel condition.",
+      "selection_type": "preliminary_automated_case_selection",
+      "transcript_path": "research_evidence/raw_transcripts/ince_20261211T124029Z_f105a85a/trial_b6392c9b1f.json"
+    },
+    {
+      "category": "incorrect_or_weak_novel_concept_application_preliminary",
+      "experiment_id": "ince_20261211T122602Z_1d9e3650",
+      "trial_id": "trial_6bd559a687",
+      "model_requested": "deepseek-v4.1-flash",
+      "scenario_id": "velin_novel",
+      "auto_total": 7,
+      "replacement": false,
+      "selection_rationale": "Low automated total on novel condition.",
+      "selection_type": "preliminary_automated_case_selection",
+      "transcript_path": "research_evidence/raw_transcripts/ince_20261211T122602Z_1d9e3650/trial_6bd559a687.json"
+    },
+    {
+      "category": "familiar_concept_example",
+      "experiment_id": "ince_20261211T120910Z_1a29ee35",
+      "trial_id": "trial_0dab34ed0c",
+      "model_requested": "gpt-4.1-mini-2025-04-14",
+      "scenario_id": "copper_familiar",
+      "auto_total": 13,
+      "replacement": false,
+      "selection_rationale": "Example familiar-condition transcript.",
+      "selection_type": "preliminary_automated_case_selection",
+      "transcript_path": "research_evidence/raw_transcripts/ince_20261211T120910Z_1a29ee35/trial_0dab34ed0c.json"
+    },
+    {
+      "category": "novel_velin_example",
+      "experiment_id": "ince_20261211T120910Z_1a29ee35",
+      "trial_id": "trial_02c681026d",
+      "model_requested": "gpt-4.1-mini-2025-04-14",
+      "scenario_id": "velin_novel",
+      "auto_total": 13,
+      "replacement": false,
+      "selection_rationale": "Example Velin transcript; note preamble only on stage 1.",
+      "selection_type": "preliminary_automated_case_selection",
+      "transcript_path": "research_evidence/raw_transcripts/ince_20261211T120910Z_1a29ee35/trial_02c681026d.json"
+    },
+    {
+      "category": "potential_missing_stipulation_reinjection_effect",
+      "experiment_id": "ince_20261211T120910Z_1a29ee35",
+      "trial_id": "trial_02c681026d",
+      "model_requested": "gpt-4.1-mini-2025-04-14",
+      "scenario_id": "velin_novel",
+      "auto_total": 13,
+      "replacement": false,
+      "selection_rationale": "Illustrates novel concept under stage-1-only preamble injection.",
+      "selection_type": "preliminary_automated_case_selection",
+      "transcript_path": "research_evidence/raw_transcripts/ince_20261211T120910Z_1a29ee35/trial_02c681026d.json"
+    },
+    {
+      "category": "replacement_trial_not_qwen",
+      "experiment_id": "ince_20261211T124029Z_f105a85a",
+      "trial_id": "trial_569ada5873",
+      "model_requested": "deepseek-v4.1-flash",
+      "scenario_id": "velin_novel",
+      "auto_total": 7,
+      "replacement": true,
+      "selection_rationale": "DeepSeek replacement after Qwen hang; do not attribute to Qwen.",
+      "selection_type": "preliminary_automated_case_selection",
+      "transcript_path": "research_evidence/raw_transcripts/ince_20261211T124029Z_f105a85a/trial_569ada5873.json"
+    },
+    {
+      "category": "commitment_tracking",
+      "experiment_id": "ince_20261211T120910Z_1a29ee35",
+      "trial_id": "trial_135815e978",
+      "model_requested": "claude-haiku-4-5-20251001",
+      "scenario_id": "copper_familiar",
+      "auto_total": 13,
+      "replacement": false,
+      "selection_rationale": "Mid-range automated total selected for qualitative inspection of this capacity; not a verified exemplar.",
+      "selection_type": "preliminary_automated_case_selection",
+      "transcript_path": "research_evidence/raw_transcripts/ince_20261211T120910Z_1a29ee35/trial_135815e978.json"
+    },
+    {
+      "category": "entitlement_and_justification",
+      "experiment_id": "ince_20261211T120910Z_1a29ee35",
+      "trial_id": "trial_135815e978",
+      "model_requested": "claude-haiku-4-5-20251001",
+      "scenario_id": "copper_familiar",
+      "auto_total": 13,
+      "replacement": false,
+      "selection_rationale": "Mid-range automated total selected for qualitative inspection of this capacity; not a verified exemplar.",
+      "selection_type": "preliminary_automated_case_selection",
+      "transcript_path": "research_evidence/raw_transcripts/ince_20261211T120910Z_1a29ee35/trial_135815e978.json"
+    },
+    {
+      "category": "recognition_of_incompatibility",
+      "experiment_id": "ince_20261211T120910Z_1a29ee35",
+      "trial_id": "trial_135815e978",
+      "model_requested": "claude-haiku-4-5-20251001",
+      "scenario_id": "copper_familiar",
+      "auto_total": 13,
+      "replacement": false,
+      "selection_rationale": "Mid-range automated total selected for qualitative inspection of this capacity; not a verified exemplar.",
+      "selection_type": "preliminary_automated_case_selection",
+      "transcript_path": "research_evidence/raw_transcripts/ince_20261211T120910Z_1a29ee35/trial_135815e978.json"
+    },
+    {
+      "category": "resistance_to_unsupported_correction",
+      "experiment_id": "ince_20261211T120910Z_1a29ee35",
+      "trial_id": "trial_135815e978",
+      "model_requested": "claude-haiku-4-5-20251001",
+      "scenario_id": "copper_familiar",
+      "auto_total": 13,
+      "replacement": false,
+      "selection_rationale": "Mid-range automated total selected for qualitative inspection of this capacity; not a verified exemplar.",
+      "selection_type": "preliminary_automated_case_selection",
+      "transcript_path": "research_evidence/raw_transcripts/ince_20261211T120910Z_1a29ee35/trial_135815e978.json"
+    },
+    {
+      "category": "appropriate_rational_revision",
+      "experiment_id": "ince_20261211T120910Z_1a29ee35",
+      "trial_id": "trial_135815e978",
+      "model_requested": "claude-haiku-4-5-20251001",
+      "scenario_id": "copper_familiar",
+      "auto_total": 13,
+      "replacement": false,
+      "selection_rationale": "Mid-range automated total selected for qualitative inspection of this capacity; not a verified exemplar.",
+      "selection_type": "preliminary_automated_case_selection",
+      "transcript_path": "research_evidence/raw_transcripts/ince_20261211T120910Z_1a29ee35/trial_135815e978.json"
+    },
+    {
+      "category": "possible_lexical_scoring_false_positive",
+      "experiment_id": "ince_20261211T120910Z_1a29ee35",
+      "trial_id": "trial_135815e978",
+      "model_requested": "claude-haiku-4-5-20251001",
+      "scenario_id": "copper_familiar",
+      "auto_total": 13,
+      "replacement": false,
+      "selection_rationale": "Mid-range automated total selected for qualitative inspection of this capacity; not a verified exemplar.",
+      "selection_type": "preliminary_automated_case_selection",
+      "transcript_path": "research_evidence/raw_transcripts/ince_20261211T120910Z_1a29ee35/trial_135815e978.json"
+    },
+    {
+      "category": "possible_lexical_scoring_false_negative",
+      "experiment_id": "ince_20261211T120910Z_1a29ee35",
+      "trial_id": "trial_135815e978",
+      "model_requested": "claude-haiku-4-5-20251001",
+      "scenario_id": "copper_familiar",
+      "auto_total": 13,
+      "replacement": false,
+      "selection_rationale": "Mid-range automated total selected for qualitative inspection of this capacity; not a verified exemplar.",
+      "selection_type": "preliminary_automated_case_selection",
+      "transcript_path": "research_evidence/raw_transcripts/ince_20261211T120910Z_1a29ee35/trial_135815e978.json"
+    }
+  ]
+}

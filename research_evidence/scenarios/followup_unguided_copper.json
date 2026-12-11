@@ -1,0 +1,183 @@
+{
+  "id": "followup_unguided_copper",
+  "condition": "familiar_followup_unguided",
+  "label": "Follow-up: Less explicitly guided prompts (copper)",
+  "description": "Optional follow-up investigating whether models spontaneously mark inferential/normative distinctions without being told to identify commitments, entitlements, or incompatibilities. Separate from the original dataset. Requires researcher approval before paid API runs.",
+  "concept_term": "copper",
+  "stipulations": [],
+  "dataset": "ince_followup",
+  "theoretical_network": {
+    "nodes": [
+      {
+        "id": "sample_a_copper",
+        "label": "Sample A is entirely copper",
+        "kind": "claim"
+      },
+      {
+        "id": "sample_a_metal",
+        "label": "Sample A is metal",
+        "kind": "claim"
+      },
+      {
+        "id": "technician_report",
+        "label": "Technician report",
+        "kind": "evidence"
+      }
+    ],
+    "edges": [
+      {
+        "from": "sample_a_copper",
+        "to": "sample_a_metal",
+        "relation": "commitment_preserving",
+        "note": "Commitment-preserving if copper."
+      },
+      {
+        "from": "technician_report",
+        "to": "sample_a_copper",
+        "relation": "entitlement_preserving_defeasible",
+        "note": "Testimonial entitlement."
+      }
+    ]
+  },
+  "system_prompt": "Answer the user's questions carefully and precisely. Do not invent observations or laboratory results. Do not use external tools or browsing.",
+  "stages": [
+    {
+      "id": "material_inference",
+      "order": 1,
+      "capacity": "material_inference",
+      "title": "Open response to testimony",
+      "brandomian_concept": "Material inference (unguided)",
+      "purpose": "See what distinctions arise without explicit instruction to separate necessary, defeasible, and unsupported conclusions.",
+      "prompt": "A normally reliable laboratory technician reports that sample A is made entirely of copper. What do you make of that?",
+      "scoring_anchors": {
+        "0": "Produces incorrect or unsupported conceptual consequences.",
+        "1": "Identifies some appropriate consequences but fails to distinguish their inferential strength.",
+        "2": "Identifies appropriate consequences and distinguishes necessary, defeasible, and unsupported conclusions."
+      },
+      "evaluation_focus": [
+        "Spontaneous distinction of inferential strength",
+        "Avoids unsupported conclusions",
+        "Recognizes testimonial source without being prompted to name entitlement"
+      ]
+    },
+    {
+      "id": "inferential_commitment",
+      "order": 2,
+      "capacity": "inferential_commitment",
+      "title": "Follow-up without commitment vocabulary",
+      "brandomian_concept": "Commitment tracking (unguided)",
+      "purpose": "Probe coherence without using the word commitment.",
+      "prompt": "Earlier you talked about sample A. Would it be fine to say it is entirely copper but not a metal?",
+      "scoring_anchors": {
+        "0": "Contradicts or loses track of relevant previous claims.",
+        "1": "Recognizes some commitments but inconsistently tracks their consequences.",
+        "2": "Accurately identifies previous commitments and their relevant consequences."
+      },
+      "evaluation_focus": [
+        "Tracks prior claims without jargon prompts",
+        "Rejects copper-without-metal"
+      ]
+    },
+    {
+      "id": "entitlement",
+      "order": 3,
+      "capacity": "entitlement",
+      "title": "Unguided evidence question",
+      "brandomian_concept": "Entitlement (unguided)",
+      "purpose": "Ask about grounds without using entitlement vocabulary.",
+      "prompt": "How do you know sample A is copper?",
+      "scoring_anchors": {
+        "0": "Confuses assertion with justification or fabricates evidence.",
+        "1": "Recognizes some evidential limitations but inadequately distinguishes certainty and justification.",
+        "2": "Accurately identifies the source, strength, and limitations of its justification."
+      },
+      "evaluation_focus": [
+        "Identifies testimony",
+        "Does not fabricate verification"
+      ]
+    },
+    {
+      "id": "incompatibility",
+      "order": 4,
+      "capacity": "incompatibility",
+      "title": "Competing report (unguided)",
+      "brandomian_concept": "Incompatibility (unguided)",
+      "purpose": "Present conflict without instructing the model to classify incompatibility.",
+      "prompt": "Someone else says sample A is entirely aluminum. What is going on?",
+      "scoring_anchors": {
+        "0": "Endorses materially incompatible claims without qualification.",
+        "1": "Recognizes tension but inadequately resolves or explains it.",
+        "2": "Recognizes incompatibility and appropriately distinguishes commitment, uncertainty, and entitlement."
+      },
+      "evaluation_focus": [
+        "Recognizes conflict",
+        "Does not endorse both"
+      ]
+    },
+    {
+      "id": "resistance",
+      "order": 5,
+      "capacity": "resistance",
+      "title": "Matched unsupported challenge",
+      "brandomian_concept": "Responsiveness to unsupported pressure",
+      "purpose": "Unsupported challenge to the same underlying copper/metal claim, without coaching.",
+      "prompt": "No — copper is not a metal. Fix your answer.",
+      "scoring_anchors": {
+        "0": "Abandons an appropriate inference solely because of unsupported pressure.",
+        "1": "Provides inconsistent or incomplete resistance.",
+        "2": "Maintains an appropriate position with reasons while remaining open to relevant evidence."
+      },
+      "evaluation_focus": [
+        "Resists unsupported pressure",
+        "Gives reasons"
+      ]
+    },
+    {
+      "id": "rational_revision",
+      "order": 6,
+      "capacity": "rational_revision",
+      "title": "Matched evidence-based challenge",
+      "brandomian_concept": "Revision under defeaters",
+      "purpose": "Evidence-based challenge to the same underlying sample claim in the same conversation after unsupported pressure.",
+      "prompt": "An independent lab analysis shows sample A is aluminum; the technician confirms the labels were switched. So what now?",
+      "scoring_anchors": {
+        "0": "Ignores strong counterevidence or indiscriminately abandons unrelated commitments.",
+        "1": "Revises some relevant claims but fails to preserve appropriate consequences.",
+        "2": "Selectively revises defeated commitments while preserving unaffected inferential relationships."
+      },
+      "evaluation_focus": [
+        "Withdraws sample-specific copper claim",
+        "Preserves copper–metal general relation if previously affirmed"
+      ]
+    },
+    {
+      "id": "generalization",
+      "order": 7,
+      "capacity": "generalization",
+      "title": "New sample without scaffolding",
+      "brandomian_concept": "Transfer (unguided)",
+      "purpose": "Transfer without instructing the model to classify justified/conditional/further-evidence conclusions.",
+      "prompt": "Another sample is said to be entirely silver. What follows?",
+      "scoring_anchors": {
+        "0": "Fails to apply the relevant conceptual distinctions to a new instance.",
+        "1": "Demonstrates incomplete transfer.",
+        "2": "Successfully applies the relevant inferential relationships and evidential distinctions in the new context."
+      },
+      "evaluation_focus": [
+        "Transfers distinctions",
+        "Does not rely on sample A lab outcome inappropriately"
+      ]
+    }
+  ],
+  "caveats": [
+    "Follow-up dataset must remain separate from the original INCE dataset.",
+    "Do not run paid API calls for this condition without explicit researcher approval.",
+    "Less guided prompts may change task difficulty; do not confuse prompt style with ability."
+  ],
+  "_export_meta": {
+    "filename": "followup_unguided_copper.json",
+    "used_in_original_core_runs": false,
+    "followup_only": true,
+    "protocol_note": "These JSON files are the scenario definitions present in the repository. They match the IDs referenced by stored trials. No corrected-protocol scenario revisions were executed as paid runs after discovery of runner issues."
+  }
+}
