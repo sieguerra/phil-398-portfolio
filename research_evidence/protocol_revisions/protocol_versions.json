@@ -18,9 +18,11 @@
       "id": "ince-v2-corrected-exploratory",
       "alias": "INCE V2 — Corrected Exploratory Protocol",
       "description": "Context preservation every stage; no scripted ack; payload logging; less-guided prompts; matched challenges; non-entailment probe; higher token budgets.",
-      "status": "implemented_awaiting_paid_approval",
+      "status": "executed_minimal_followup",
       "scenarios": ["copper_familiar_v2", "velin_novel_v2"],
-      "storage": "data/runs/ince_v2/; data/runs/ince_v2_pilot/"
+      "storage": "data/runs/ince_v2/; data/runs/ince_v2_pilot/",
+      "executed_experiment_id": "ince_v2_20261211T134348Z_787a2366",
+      "public_evidence": "research_evidence/v2/"
     }
   ]
 }

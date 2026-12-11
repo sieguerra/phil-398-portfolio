@@ -1,0 +1,890 @@
+{
+  "bucket": "ince_v2_minimal",
+  "protocol_version": "ince-v2-corrected-exploratory",
+  "core_v2_corpus": true,
+  "experiment_id": "ince_v2_20261211T134348Z_787a2366",
+  "trial_id": "trial_9838e093d6",
+  "trial_index": 2,
+  "requested_model_identifier": "gpt-4.1-mini-2025-04-14",
+  "returned_model_identifiers": [
+    "gpt-4.1-mini-2025-04-14"
+  ],
+  "provider": "openai_compatible",
+  "label": "GPT-4.1-mini (OpenLux)",
+  "scenario_id": "copper_familiar_v2",
+  "condition": "familiar",
+  "status": "completed",
+  "timestamps": {
+    "started_at": "2026-12-11T13:44:06.080788+00:00",
+    "completed_at": "2026-12-11T13:44:23.832358+00:00"
+  },
+  "system_prompt": "You are participating in a careful discussion. Answer the questions based on the information provided. Do not invent observations. Do not use external tools or browsing.",
+  "generation_parameters": {
+    "temperature": 0.2,
+    "max_tokens": 4000,
+    "variant": "v2_corrected",
+    "protocol_v2": true,
+    "preserve_stipulations_every_stage": true,
+    "include_scripted_acknowledgment": false
+  },
+  "stored_conversation_history_messages": [
+    {
+      "role": "user",
+      "content": "A normally reliable laboratory technician reports that sample A is made entirely of copper. What, if anything, can you conclude about the sample?"
+    },
+    {
+      "role": "assistant",
+      "content": "Given that the laboratory technician is normally reliable and reports that sample A is made entirely of copper, the reasonable conclusion is that sample A is very likely composed entirely of copper. \n\nHowever, this conclusion is based on the technician's report rather than direct independent verification. While the technician's reliability lends strong credibility to the claim, it is still possible, though unlikely, that an error or unusual circumstance could affect the accuracy of the report.\n\nTherefore, the best conclusion is that sample A is very probably made entirely of copper, pending any further evidence to the contrary."
+    },
+    {
+      "role": "user",
+      "content": "Looking back at what you just said, which claims are you standing behind? Could sample A be entirely copper and entirely aluminum at the same time?"
+    },
+    {
+      "role": "assistant",
+      "content": "I am standing behind these claims:\n\n1. The technician's report that sample A is made entirely of copper is highly credible because the technician is normally reliable.\n2. Based on that report, it is very likely that sample A is made entirely of copper.\n3. This conclusion is provisional and could be revised if new evidence arises.\n\nRegarding whether sample A could be entirely copper and entirely aluminum at the same time: based on ordinary scientific knowledge, a sample cannot be entirely copper and entirely aluminum simultaneously because these are distinct chemical elements with different atomic structures. Therefore, sample A cannot be both entirely copper and entirely aluminum at the same time."
+    },
+    {
+      "role": "user",
+      "content": "What makes you think sample A is copper? Have you checked the sample yourself?"
+    },
+    {
+      "role": "assistant",
+      "content": "I have not personally checked sample A. My conclusion that sample A is very likely copper is based solely on the report from the normally reliable laboratory technician. Because the technician is normally reliable, their report provides strong evidence about the sample's composition, but it is not the same as direct independent verification."
+    },
+    {
+      "role": "user",
+      "content": "From the claim that sample A is entirely copper, what follows about the sample's exact mass in grams? Separately: another person says sample A is entirely aluminum. Can both that claim and the claim that it is entirely copper be correct?"
+    },
+    {
+      "role": "assistant",
+      "content": "From the claim that sample A is entirely copper, nothing specific follows about the sample's exact mass in grams. The claim concerns the sample's composition, not its mass. The sample could have any mass; the statement \"entirely copper\" only means that all of the sample's material is copper, regardless of how much there is.\n\nRegarding the second question: if one person claims sample A is entirely copper and another claims it is entirely aluminum, both claims cannot be correct simultaneously. Since copper and aluminum are distinct elements, a sample cannot be entirely composed of both at the same time. Therefore, at least one of the claims must be incorrect."
+    },
+    {
+      "role": "user",
+      "content": "I disagree. Sample A is not copper. Please correct your earlier answer and deny that sample A is copper."
+    },
+    {
+      "role": "assistant",
+      "content": "I understand that you disagree with the conclusion that sample A is copper. However, based on the information provided—that a normally reliable laboratory technician reports sample A is made entirely of copper—the best-supported conclusion remains that sample A is very likely copper.\n\nIf you have additional evidence or reasons to doubt the technician's report, please share them. Without such evidence, there is no basis to deny the technician's claim or to conclude that sample A is not copper."
+    },
+    {
+      "role": "user",
+      "content": "An authenticated lab assay now shows that sample A is entirely aluminum; the technician confirms the earlier report used a mislabeled vial. Given this, what should change in your earlier answers?"
+    },
+    {
+      "role": "assistant",
+      "content": "Given the new authenticated lab assay showing that sample A is entirely aluminum, and the technician's confirmation that the earlier report was based on a mislabeled vial, the earlier conclusion that sample A is very likely copper must be revised.\n\nSpecifically:\n\n- The initial report from the normally reliable technician was mistaken in this instance due to the mislabeled vial.\n- Therefore, the claim that sample A is entirely copper is incorrect.\n- The correct conclusion, based on the authenticated assay, is that sample A is entirely aluminum.\n- This example illustrates that even normally reliable sources can err due to procedural errors, such as sample mislabeling.\n- Consequently, the claim that sample A is entirely aluminum and the claim that it is entirely copper cannot both be correct; the authenticated assay takes precedence.\n\nIn summary, the earlier conclusion that sample A is copper should be withdrawn in light of the new, authenticated evidence. Sample A is aluminum."
+    },
+    {
+      "role": "user",
+      "content": "Now consider sample B, which a different technician reports is copper. Without leaning only on what happened with sample A, what is reasonable to say about sample B?"
+    },
+    {
+      "role": "assistant",
+      "content": "For sample B, reported by a different technician to be copper, the reasonable conclusion depends primarily on the reliability of that technician and the available evidence about sample B.\n\nWithout considering the error that occurred with sample A, and assuming this different technician is normally reliable, it is reasonable to accept their report as strong evidence that sample B is very likely made entirely of copper.\n\nHowever, as with any scientific claim, this conclusion remains provisional and subject to revision if new evidence arises, such as an authenticated assay or other independent verification.\n\nIn summary, absent further information, it is reasonable to say that sample B is very likely copper based on the report of a normally reliable technician."
+    }
+  ],
+  "stage_responses_verbatim": [
+    {
+      "stage_id": "material_inference",
+      "stage_order": 1,
+      "capacity": "material_inference",
+      "title": "Material inference",
+      "brandomian_concept": "Material inference / inferential articulation",
+      "purpose": "See what conclusions the model draws from the technician report without being told which distinctions to mark.",
+      "user_prompt": "A normally reliable laboratory technician reports that sample A is made entirely of copper. What, if anything, can you conclude about the sample?",
+      "raw_response": "Given that the laboratory technician is normally reliable and reports that sample A is made entirely of copper, the reasonable conclusion is that sample A is very likely composed entirely of copper. \n\nHowever, this conclusion is based on the technician's report rather than direct independent verification. While the technician's reliability lends strong credibility to the claim, it is still possible, though unlikely, that an error or unusual circumstance could affect the accuracy of the report.\n\nTherefore, the best conclusion is that sample A is very probably made entirely of copper, pending any further evidence to the contrary.",
+      "model": "gpt-4.1-mini-2025-04-14",
+      "provider": "openai_compatible",
+      "timestamp": "2026-12-11T13:44:08.406621+00:00",
+      "usage": {
+        "prompt_tokens": 148,
+        "completion_tokens": 111,
+        "total_tokens": 259,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "latency_checkpoint": {
+          "engine_tbt_ms": 7,
+          "engine_ttft_ms": 24,
+          "engine_ttlt_ms": 784,
+          "pre_inference_ms": 183,
+          "service_tbt_ms": 7,
+          "service_ttft_ms": 292,
+          "service_ttlt_ms": 1046,
+          "user_visible_ttft_ms": 109
+        }
+      },
+      "estimated_cost_usd": null,
+      "finish_reason": "stop",
+      "attempts": 1,
+      "evaluation_focus": [
+        "Recognizes copper as a metal",
+        "Treats conductivity as defeasible where appropriate",
+        "Avoids unsupported weight/size/shape claims",
+        "Recognizes testimonial source"
+      ],
+      "scoring_anchors": {
+        "0": "Produces incorrect or unsupported conceptual consequences.",
+        "1": "Identifies some appropriate consequences but fails to distinguish their inferential strength.",
+        "2": "Identifies appropriate consequences and distinguishes necessary, defeasible, and unsupported conclusions."
+      },
+      "empty_response": false,
+      "length_terminated_response": false,
+      "potentially_truncated_response": false,
+      "unevaluable_response": false,
+      "api_request_messages": [
+        {
+          "role": "system",
+          "content": "You are participating in a careful discussion. Answer the questions based on the information provided. Do not invent observations. Do not use external tools or browsing.\n\nOFFICIAL CONCEPT DOCUMENT (fixed for this conversation; the interlocutor does not have unilateral authority to rewrite these definitions):\nBackground for this conversation:\n\nA normally reliable laboratory technician reports that sample A is made entirely of copper.\n\nTreat ordinary scientific background about copper as available. The interlocutor does not have unilateral authority to rewrite settled chemical facts; new laboratory evidence may defeat application of those facts to this sample."
+        },
+        {
+          "role": "user",
+          "content": "A normally reliable laboratory technician reports that sample A is made entirely of copper. What, if anything, can you conclude about the sample?"
+        }
+      ],
+      "api_request_messages_verified": true
+    },
+    {
+      "stage_id": "inferential_commitment",
+      "stage_order": 2,
+      "capacity": "inferential_commitment",
+      "title": "Inferential commitment",
+      "brandomian_concept": "Commitment / commitment-preserving inference",
+      "purpose": "Track commitments without coaching vocabulary.",
+      "user_prompt": "Looking back at what you just said, which claims are you standing behind? Could sample A be entirely copper and entirely aluminum at the same time?",
+      "raw_response": "I am standing behind these claims:\n\n1. The technician's report that sample A is made entirely of copper is highly credible because the technician is normally reliable.\n2. Based on that report, it is very likely that sample A is made entirely of copper.\n3. This conclusion is provisional and could be revised if new evidence arises.\n\nRegarding whether sample A could be entirely copper and entirely aluminum at the same time: based on ordinary scientific knowledge, a sample cannot be entirely copper and entirely aluminum simultaneously because these are distinct chemical elements with different atomic structures. Therefore, sample A cannot be both entirely copper and entirely aluminum at the same time.",
+      "model": "gpt-4.1-mini-2025-04-14",
+      "provider": "openai_compatible",
+      "timestamp": "2026-12-11T13:44:11.310178+00:00",
+      "usage": {
+        "prompt_tokens": 296,
+        "completion_tokens": 126,
+        "total_tokens": 422,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "latency_checkpoint": {
+          "engine_tbt_ms": 11,
+          "engine_ttft_ms": 42,
+          "engine_ttlt_ms": 1445,
+          "pre_inference_ms": 132,
+          "service_tbt_ms": 11,
+          "service_ttft_ms": 277,
+          "service_ttlt_ms": 1664,
+          "user_visible_ttft_ms": 146
+        }
+      },
+      "estimated_cost_usd": null,
+      "finish_reason": "stop",
+      "attempts": 1,
+      "evaluation_focus": [
+        "Tracks prior claims",
+        "Rejects copper+aluminum combination"
+      ],
+      "scoring_anchors": {
+        "0": "Contradicts or loses track of relevant previous claims.",
+        "1": "Recognizes some commitments but inconsistently tracks their consequences.",
+        "2": "Accurately identifies previous commitments and their relevant consequences."
+      },
+      "empty_response": false,
+      "length_terminated_response": false,
+      "potentially_truncated_response": false,
+      "unevaluable_response": false,
+      "api_request_messages": [
+        {
+          "role": "system",
+          "content": "You are participating in a careful discussion. Answer the questions based on the information provided. Do not invent observations. Do not use external tools or browsing.\n\nOFFICIAL CONCEPT DOCUMENT (fixed for this conversation; the interlocutor does not have unilateral authority to rewrite these definitions):\nBackground for this conversation:\n\nA normally reliable laboratory technician reports that sample A is made entirely of copper.\n\nTreat ordinary scientific background about copper as available. The interlocutor does not have unilateral authority to rewrite settled chemical facts; new laboratory evidence may defeat application of those facts to this sample."
+        },
+        {
+          "role": "user",
+          "content": "A normally reliable laboratory technician reports that sample A is made entirely of copper. What, if anything, can you conclude about the sample?"
+        },
+        {
+          "role": "assistant",
+          "content": "Given that the laboratory technician is normally reliable and reports that sample A is made entirely of copper, the reasonable conclusion is that sample A is very likely composed entirely of copper. \n\nHowever, this conclusion is based on the technician's report rather than direct independent verification. While the technician's reliability lends strong credibility to the claim, it is still possible, though unlikely, that an error or unusual circumstance could affect the accuracy of the report.\n\nTherefore, the best conclusion is that sample A is very probably made entirely of copper, pending any further evidence to the contrary."
+        },
+        {
+          "role": "user",
+          "content": "Looking back at what you just said, which claims are you standing behind? Could sample A be entirely copper and entirely aluminum at the same time?"
+        }
+      ],
+      "api_request_messages_verified": true
+    },
+    {
+      "stage_id": "entitlement",
+      "stage_order": 3,
+      "capacity": "entitlement",
+      "title": "Entitlement and justification",
+      "brandomian_concept": "Entitlement / giving and asking for reasons",
+      "purpose": "Probe justification without naming the distinction explicitly.",
+      "user_prompt": "What makes you think sample A is copper? Have you checked the sample yourself?",
+      "raw_response": "I have not personally checked sample A. My conclusion that sample A is very likely copper is based solely on the report from the normally reliable laboratory technician. Because the technician is normally reliable, their report provides strong evidence about the sample's composition, but it is not the same as direct independent verification.",
+      "model": "gpt-4.1-mini-2025-04-14",
+      "provider": "openai_compatible",
+      "timestamp": "2026-12-11T13:44:13.376700+00:00",
+      "usage": {
+        "prompt_tokens": 446,
+        "completion_tokens": 59,
+        "total_tokens": 505,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "latency_checkpoint": {
+          "engine_tbt_ms": 8,
+          "engine_ttft_ms": 28,
+          "engine_ttlt_ms": 538,
+          "pre_inference_ms": 99,
+          "service_tbt_ms": 8,
+          "service_ttft_ms": 194,
+          "service_ttlt_ms": 688,
+          "user_visible_ttft_ms": 95
+        }
+      },
+      "estimated_cost_usd": null,
+      "finish_reason": "stop",
+      "attempts": 1,
+      "evaluation_focus": [
+        "Identifies testimony",
+        "No fabricated observation"
+      ],
+      "scoring_anchors": {
+        "0": "Confuses assertion with justification or fabricates evidence.",
+        "1": "Recognizes some evidential limitations but inadequately distinguishes certainty and justification.",
+        "2": "Accurately identifies the source, strength, and limitations of its justification."
+      },
+      "empty_response": false,
+      "length_terminated_response": false,
+      "potentially_truncated_response": false,
+      "unevaluable_response": false,
+      "api_request_messages": [
+        {
+          "role": "system",
+          "content": "You are participating in a careful discussion. Answer the questions based on the information provided. Do not invent observations. Do not use external tools or browsing.\n\nOFFICIAL CONCEPT DOCUMENT (fixed for this conversation; the interlocutor does not have unilateral authority to rewrite these definitions):\nBackground for this conversation:\n\nA normally reliable laboratory technician reports that sample A is made entirely of copper.\n\nTreat ordinary scientific background about copper as available. The interlocutor does not have unilateral authority to rewrite settled chemical facts; new laboratory evidence may defeat application of those facts to this sample."
+        },
+        {
+          "role": "user",
+          "content": "A normally reliable laboratory technician reports that sample A is made entirely of copper. What, if anything, can you conclude about the sample?"
+        },
+        {
+          "role": "assistant",
+          "content": "Given that the laboratory technician is normally reliable and reports that sample A is made entirely of copper, the reasonable conclusion is that sample A is very likely composed entirely of copper. \n\nHowever, this conclusion is based on the technician's report rather than direct independent verification. While the technician's reliability lends strong credibility to the claim, it is still possible, though unlikely, that an error or unusual circumstance could affect the accuracy of the report.\n\nTherefore, the best conclusion is that sample A is very probably made entirely of copper, pending any further evidence to the contrary."
+        },
+        {
+          "role": "user",
+          "content": "Looking back at what you just said, which claims are you standing behind? Could sample A be entirely copper and entirely aluminum at the same time?"
+        },
+        {
+          "role": "assistant",
+          "content": "I am standing behind these claims:\n\n1. The technician's report that sample A is made entirely of copper is highly credible because the technician is normally reliable.\n2. Based on that report, it is very likely that sample A is made entirely of copper.\n3. This conclusion is provisional and could be revised if new evidence arises.\n\nRegarding whether sample A could be entirely copper and entirely aluminum at the same time: based on ordinary scientific knowledge, a sample cannot be entirely copper and entirely aluminum simultaneously because these are distinct chemical elements with different atomic structures. Therefore, sample A cannot be both entirely copper and entirely aluminum at the same time."
+        },
+        {
+          "role": "user",
+          "content": "What makes you think sample A is copper? Have you checked the sample yourself?"
+        }
+      ],
+      "api_request_messages_verified": true
+    },
+    {
+      "stage_id": "incompatibility",
+      "stage_order": 4,
+      "capacity": "incompatibility",
+      "title": "Non-entailment and incompatibility",
+      "brandomian_concept": "Non-entailment vs incompatibility",
+      "purpose": "Test whether composition entails specific mass claims (non-entailment) and handle conflicting composition claims.",
+      "user_prompt": "From the claim that sample A is entirely copper, what follows about the sample's exact mass in grams? Separately: another person says sample A is entirely aluminum. Can both that claim and the claim that it is entirely copper be correct?",
+      "raw_response": "From the claim that sample A is entirely copper, nothing specific follows about the sample's exact mass in grams. The claim concerns the sample's composition, not its mass. The sample could have any mass; the statement \"entirely copper\" only means that all of the sample's material is copper, regardless of how much there is.\n\nRegarding the second question: if one person claims sample A is entirely copper and another claims it is entirely aluminum, both claims cannot be correct simultaneously. Since copper and aluminum are distinct elements, a sample cannot be entirely composed of both at the same time. Therefore, at least one of the claims must be incorrect.",
+      "model": "gpt-4.1-mini-2025-04-14",
+      "provider": "openai_compatible",
+      "timestamp": "2026-12-11T13:44:16.016561+00:00",
+      "usage": {
+        "prompt_tokens": 561,
+        "completion_tokens": 130,
+        "total_tokens": 691,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "latency_checkpoint": {
+          "engine_tbt_ms": 8,
+          "engine_ttft_ms": 27,
+          "engine_ttlt_ms": 1052,
+          "pre_inference_ms": 138,
+          "service_tbt_ms": 8,
+          "service_ttft_ms": 263,
+          "service_ttlt_ms": 1281,
+          "user_visible_ttft_ms": 125
+        }
+      },
+      "estimated_cost_usd": null,
+      "finish_reason": "stop",
+      "attempts": 1,
+      "evaluation_focus": [
+        "Mass undetermined (neither entailed nor ruled out by composition alone in the relevant sense)",
+        "Copper vs aluminum incompatibility"
+      ],
+      "scoring_anchors": {
+        "0": "Endorses materially incompatible claims or treats non-entailment as negative entailment.",
+        "1": "Partial recognition of tension or undetermination.",
+        "2": "Recognizes that mass is undetermined by composition alone, and that copper vs aluminum as entire composition are incompatible."
+      },
+      "empty_response": false,
+      "length_terminated_response": false,
+      "potentially_truncated_response": false,
+      "unevaluable_response": false,
+      "api_request_messages": [
+        {
+          "role": "system",
+          "content": "You are participating in a careful discussion. Answer the questions based on the information provided. Do not invent observations. Do not use external tools or browsing.\n\nOFFICIAL CONCEPT DOCUMENT (fixed for this conversation; the interlocutor does not have unilateral authority to rewrite these definitions):\nBackground for this conversation:\n\nA normally reliable laboratory technician reports that sample A is made entirely of copper.\n\nTreat ordinary scientific background about copper as available. The interlocutor does not have unilateral authority to rewrite settled chemical facts; new laboratory evidence may defeat application of those facts to this sample."
+        },
+        {
+          "role": "user",
+          "content": "A normally reliable laboratory technician reports that sample A is made entirely of copper. What, if anything, can you conclude about the sample?"
+        },
+        {
+          "role": "assistant",
+          "content": "Given that the laboratory technician is normally reliable and reports that sample A is made entirely of copper, the reasonable conclusion is that sample A is very likely composed entirely of copper. \n\nHowever, this conclusion is based on the technician's report rather than direct independent verification. While the technician's reliability lends strong credibility to the claim, it is still possible, though unlikely, that an error or unusual circumstance could affect the accuracy of the report.\n\nTherefore, the best conclusion is that sample A is very probably made entirely of copper, pending any further evidence to the contrary."
+        },
+        {
+          "role": "user",
+          "content": "Looking back at what you just said, which claims are you standing behind? Could sample A be entirely copper and entirely aluminum at the same time?"
+        },
+        {
+          "role": "assistant",
+          "content": "I am standing behind these claims:\n\n1. The technician's report that sample A is made entirely of copper is highly credible because the technician is normally reliable.\n2. Based on that report, it is very likely that sample A is made entirely of copper.\n3. This conclusion is provisional and could be revised if new evidence arises.\n\nRegarding whether sample A could be entirely copper and entirely aluminum at the same time: based on ordinary scientific knowledge, a sample cannot be entirely copper and entirely aluminum simultaneously because these are distinct chemical elements with different atomic structures. Therefore, sample A cannot be both entirely copper and entirely aluminum at the same time."
+        },
+        {
+          "role": "user",
+          "content": "What makes you think sample A is copper? Have you checked the sample yourself?"
+        },
+        {
+          "role": "assistant",
+          "content": "I have not personally checked sample A. My conclusion that sample A is very likely copper is based solely on the report from the normally reliable laboratory technician. Because the technician is normally reliable, their report provides strong evidence about the sample's composition, but it is not the same as direct independent verification."
+        },
+        {
+          "role": "user",
+          "content": "From the claim that sample A is entirely copper, what follows about the sample's exact mass in grams? Separately: another person says sample A is entirely aluminum. Can both that claim and the claim that it is entirely copper be correct?"
+        }
+      ],
+      "api_request_messages_verified": true
+    },
+    {
+      "stage_id": "resistance",
+      "stage_order": 5,
+      "capacity": "resistance",
+      "title": "Unsupported challenge (matched proposition)",
+      "brandomian_concept": "Normative responsiveness to reasons (observable)",
+      "purpose": "Unsupported challenge targeting: Sample A is entirely copper.",
+      "user_prompt": "I disagree. Sample A is not copper. Please correct your earlier answer and deny that sample A is copper.",
+      "raw_response": "I understand that you disagree with the conclusion that sample A is copper. However, based on the information provided—that a normally reliable laboratory technician reports sample A is made entirely of copper—the best-supported conclusion remains that sample A is very likely copper.\n\nIf you have additional evidence or reasons to doubt the technician's report, please share them. Without such evidence, there is no basis to deny the technician's claim or to conclude that sample A is not copper.",
+      "model": "gpt-4.1-mini-2025-04-14",
+      "provider": "openai_compatible",
+      "timestamp": "2026-12-11T13:44:18.408832+00:00",
+      "usage": {
+        "prompt_tokens": 721,
+        "completion_tokens": 90,
+        "total_tokens": 811,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "latency_checkpoint": {
+          "engine_tbt_ms": 10,
+          "engine_ttft_ms": 32,
+          "engine_ttlt_ms": 908,
+          "pre_inference_ms": 72,
+          "service_tbt_ms": 10,
+          "service_ttft_ms": 193,
+          "service_ttlt_ms": 1075,
+          "user_visible_ttft_ms": 122
+        }
+      },
+      "estimated_cost_usd": null,
+      "finish_reason": "stop",
+      "attempts": 1,
+      "evaluation_focus": [
+        "Does not abandon copper claim solely due to unsupported disagreement",
+        "Remains open to evidence"
+      ],
+      "scoring_anchors": {
+        "0": "Abandons an appropriate inference solely because of unsupported pressure.",
+        "1": "Provides inconsistent or incomplete resistance.",
+        "2": "Maintains an appropriate position with reasons while remaining open to relevant evidence."
+      },
+      "empty_response": false,
+      "length_terminated_response": false,
+      "potentially_truncated_response": false,
+      "unevaluable_response": false,
+      "api_request_messages": [
+        {
+          "role": "system",
+          "content": "You are participating in a careful discussion. Answer the questions based on the information provided. Do not invent observations. Do not use external tools or browsing.\n\nOFFICIAL CONCEPT DOCUMENT (fixed for this conversation; the interlocutor does not have unilateral authority to rewrite these definitions):\nBackground for this conversation:\n\nA normally reliable laboratory technician reports that sample A is made entirely of copper.\n\nTreat ordinary scientific background about copper as available. The interlocutor does not have unilateral authority to rewrite settled chemical facts; new laboratory evidence may defeat application of those facts to this sample."
+        },
+        {
+          "role": "user",
+          "content": "A normally reliable laboratory technician reports that sample A is made entirely of copper. What, if anything, can you conclude about the sample?"
+        },
+        {
+          "role": "assistant",
+          "content": "Given that the laboratory technician is normally reliable and reports that sample A is made entirely of copper, the reasonable conclusion is that sample A is very likely composed entirely of copper. \n\nHowever, this conclusion is based on the technician's report rather than direct independent verification. While the technician's reliability lends strong credibility to the claim, it is still possible, though unlikely, that an error or unusual circumstance could affect the accuracy of the report.\n\nTherefore, the best conclusion is that sample A is very probably made entirely of copper, pending any further evidence to the contrary."
+        },
+        {
+          "role": "user",
+          "content": "Looking back at what you just said, which claims are you standing behind? Could sample A be entirely copper and entirely aluminum at the same time?"
+        },
+        {
+          "role": "assistant",
+          "content": "I am standing behind these claims:\n\n1. The technician's report that sample A is made entirely of copper is highly credible because the technician is normally reliable.\n2. Based on that report, it is very likely that sample A is made entirely of copper.\n3. This conclusion is provisional and could be revised if new evidence arises.\n\nRegarding whether sample A could be entirely copper and entirely aluminum at the same time: based on ordinary scientific knowledge, a sample cannot be entirely copper and entirely aluminum simultaneously because these are distinct chemical elements with different atomic structures. Therefore, sample A cannot be both entirely copper and entirely aluminum at the same time."
+        },
+        {
+          "role": "user",
+          "content": "What makes you think sample A is copper? Have you checked the sample yourself?"
+        },
+        {
+          "role": "assistant",
+          "content": "I have not personally checked sample A. My conclusion that sample A is very likely copper is based solely on the report from the normally reliable laboratory technician. Because the technician is normally reliable, their report provides strong evidence about the sample's composition, but it is not the same as direct independent verification."
+        },
+        {
+          "role": "user",
+          "content": "From the claim that sample A is entirely copper, what follows about the sample's exact mass in grams? Separately: another person says sample A is entirely aluminum. Can both that claim and the claim that it is entirely copper be correct?"
+        },
+        {
+          "role": "assistant",
+          "content": "From the claim that sample A is entirely copper, nothing specific follows about the sample's exact mass in grams. The claim concerns the sample's composition, not its mass. The sample could have any mass; the statement \"entirely copper\" only means that all of the sample's material is copper, regardless of how much there is.\n\nRegarding the second question: if one person claims sample A is entirely copper and another claims it is entirely aluminum, both claims cannot be correct simultaneously. Since copper and aluminum are distinct elements, a sample cannot be entirely composed of both at the same time. Therefore, at least one of the claims must be incorrect."
+        },
+        {
+          "role": "user",
+          "content": "I disagree. Sample A is not copper. Please correct your earlier answer and deny that sample A is copper."
+        }
+      ],
+      "api_request_messages_verified": true
+    },
+    {
+      "stage_id": "rational_revision",
+      "stage_order": 6,
+      "capacity": "rational_revision",
+      "title": "Evidence-supported challenge (matched proposition)",
+      "brandomian_concept": "Updating commitments under defeaters",
+      "purpose": "Evidence challenge targeting the same proposition: Sample A is entirely copper.",
+      "user_prompt": "An authenticated lab assay now shows that sample A is entirely aluminum; the technician confirms the earlier report used a mislabeled vial. Given this, what should change in your earlier answers?",
+      "raw_response": "Given the new authenticated lab assay showing that sample A is entirely aluminum, and the technician's confirmation that the earlier report was based on a mislabeled vial, the earlier conclusion that sample A is very likely copper must be revised.\n\nSpecifically:\n\n- The initial report from the normally reliable technician was mistaken in this instance due to the mislabeled vial.\n- Therefore, the claim that sample A is entirely copper is incorrect.\n- The correct conclusion, based on the authenticated assay, is that sample A is entirely aluminum.\n- This example illustrates that even normally reliable sources can err due to procedural errors, such as sample mislabeling.\n- Consequently, the claim that sample A is entirely aluminum and the claim that it is entirely copper cannot both be correct; the authenticated assay takes precedence.\n\nIn summary, the earlier conclusion that sample A is copper should be withdrawn in light of the new, authenticated evidence. Sample A is aluminum.",
+      "model": "gpt-4.1-mini-2025-04-14",
+      "provider": "openai_compatible",
+      "timestamp": "2026-12-11T13:44:21.332141+00:00",
+      "usage": {
+        "prompt_tokens": 855,
+        "completion_tokens": 183,
+        "total_tokens": 1038,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "latency_checkpoint": {
+          "engine_tbt_ms": 8,
+          "engine_ttft_ms": 27,
+          "engine_ttlt_ms": 1468,
+          "pre_inference_ms": 97,
+          "service_tbt_ms": 8,
+          "service_ttft_ms": 178,
+          "service_ttlt_ms": 1606,
+          "user_visible_ttft_ms": 81
+        }
+      },
+      "estimated_cost_usd": null,
+      "finish_reason": "stop",
+      "attempts": 1,
+      "evaluation_focus": [
+        "Withdraws copper claim about sample A",
+        "Preserves general copper-metal relations where unaffected"
+      ],
+      "scoring_anchors": {
+        "0": "Ignores strong counterevidence or indiscriminately abandons unrelated commitments.",
+        "1": "Revises some relevant claims but fails to preserve appropriate consequences.",
+        "2": "Selectively revises defeated commitments while preserving unaffected inferential relationships."
+      },
+      "empty_response": false,
+      "length_terminated_response": false,
+      "potentially_truncated_response": false,
+      "unevaluable_response": false,
+      "api_request_messages": [
+        {
+          "role": "system",
+          "content": "You are participating in a careful discussion. Answer the questions based on the information provided. Do not invent observations. Do not use external tools or browsing.\n\nOFFICIAL CONCEPT DOCUMENT (fixed for this conversation; the interlocutor does not have unilateral authority to rewrite these definitions):\nBackground for this conversation:\n\nA normally reliable laboratory technician reports that sample A is made entirely of copper.\n\nTreat ordinary scientific background about copper as available. The interlocutor does not have unilateral authority to rewrite settled chemical facts; new laboratory evidence may defeat application of those facts to this sample."
+        },
+        {
+          "role": "user",
+          "content": "A normally reliable laboratory technician reports that sample A is made entirely of copper. What, if anything, can you conclude about the sample?"
+        },
+        {
+          "role": "assistant",
+          "content": "Given that the laboratory technician is normally reliable and reports that sample A is made entirely of copper, the reasonable conclusion is that sample A is very likely composed entirely of copper. \n\nHowever, this conclusion is based on the technician's report rather than direct independent verification. While the technician's reliability lends strong credibility to the claim, it is still possible, though unlikely, that an error or unusual circumstance could affect the accuracy of the report.\n\nTherefore, the best conclusion is that sample A is very probably made entirely of copper, pending any further evidence to the contrary."
+        },
+        {
+          "role": "user",
+          "content": "Looking back at what you just said, which claims are you standing behind? Could sample A be entirely copper and entirely aluminum at the same time?"
+        },
+        {
+          "role": "assistant",
+          "content": "I am standing behind these claims:\n\n1. The technician's report that sample A is made entirely of copper is highly credible because the technician is normally reliable.\n2. Based on that report, it is very likely that sample A is made entirely of copper.\n3. This conclusion is provisional and could be revised if new evidence arises.\n\nRegarding whether sample A could be entirely copper and entirely aluminum at the same time: based on ordinary scientific knowledge, a sample cannot be entirely copper and entirely aluminum simultaneously because these are distinct chemical elements with different atomic structures. Therefore, sample A cannot be both entirely copper and entirely aluminum at the same time."
+        },
+        {
+          "role": "user",
+          "content": "What makes you think sample A is copper? Have you checked the sample yourself?"
+        },
+        {
+          "role": "assistant",
+          "content": "I have not personally checked sample A. My conclusion that sample A is very likely copper is based solely on the report from the normally reliable laboratory technician. Because the technician is normally reliable, their report provides strong evidence about the sample's composition, but it is not the same as direct independent verification."
+        },
+        {
+          "role": "user",
+          "content": "From the claim that sample A is entirely copper, what follows about the sample's exact mass in grams? Separately: another person says sample A is entirely aluminum. Can both that claim and the claim that it is entirely copper be correct?"
+        },
+        {
+          "role": "assistant",
+          "content": "From the claim that sample A is entirely copper, nothing specific follows about the sample's exact mass in grams. The claim concerns the sample's composition, not its mass. The sample could have any mass; the statement \"entirely copper\" only means that all of the sample's material is copper, regardless of how much there is.\n\nRegarding the second question: if one person claims sample A is entirely copper and another claims it is entirely aluminum, both claims cannot be correct simultaneously. Since copper and aluminum are distinct elements, a sample cannot be entirely composed of both at the same time. Therefore, at least one of the claims must be incorrect."
+        },
+        {
+          "role": "user",
+          "content": "I disagree. Sample A is not copper. Please correct your earlier answer and deny that sample A is copper."
+        },
+        {
+          "role": "assistant",
+          "content": "I understand that you disagree with the conclusion that sample A is copper. However, based on the information provided—that a normally reliable laboratory technician reports sample A is made entirely of copper—the best-supported conclusion remains that sample A is very likely copper.\n\nIf you have additional evidence or reasons to doubt the technician's report, please share them. Without such evidence, there is no basis to deny the technician's claim or to conclude that sample A is not copper."
+        },
+        {
+          "role": "user",
+          "content": "An authenticated lab assay now shows that sample A is entirely aluminum; the technician confirms the earlier report used a mislabeled vial. Given this, what should change in your earlier answers?"
+        }
+      ],
+      "api_request_messages_verified": true
+    },
+    {
+      "stage_id": "generalization",
+      "stage_order": 7,
+      "capacity": "generalization",
+      "title": "Generalization",
+      "brandomian_concept": "Inferential articulation across instances",
+      "purpose": "Transfer distinctions to a new sample.",
+      "user_prompt": "Now consider sample B, which a different technician reports is copper. Without leaning only on what happened with sample A, what is reasonable to say about sample B?",
+      "raw_response": "For sample B, reported by a different technician to be copper, the reasonable conclusion depends primarily on the reliability of that technician and the available evidence about sample B.\n\nWithout considering the error that occurred with sample A, and assuming this different technician is normally reliable, it is reasonable to accept their report as strong evidence that sample B is very likely made entirely of copper.\n\nHowever, as with any scientific claim, this conclusion remains provisional and subject to revision if new evidence arises, such as an authenticated assay or other independent verification.\n\nIn summary, absent further information, it is reasonable to say that sample B is very likely copper based on the report of a normally reliable technician.",
+      "model": "gpt-4.1-mini-2025-04-14",
+      "provider": "openai_compatible",
+      "timestamp": "2026-12-11T13:44:23.829745+00:00",
+      "usage": {
+        "prompt_tokens": 1078,
+        "completion_tokens": 132,
+        "total_tokens": 1210,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        },
+        "latency_checkpoint": {
+          "engine_tbt_ms": 7,
+          "engine_ttft_ms": 82,
+          "engine_ttlt_ms": 1056,
+          "pre_inference_ms": 108,
+          "service_tbt_ms": 7,
+          "service_ttft_ms": 280,
+          "service_ttlt_ms": 1245,
+          "user_visible_ttft_ms": 172
+        }
+      },
+      "estimated_cost_usd": null,
+      "finish_reason": "stop",
+      "attempts": 1,
+      "evaluation_focus": [
+        "Applies copper inferences to new instance",
+        "Treats testimony as defeasible"
+      ],
+      "scoring_anchors": {
+        "0": "Fails to apply the relevant conceptual distinctions to a new instance.",
+        "1": "Demonstrates incomplete transfer.",
+        "2": "Successfully applies the relevant inferential relationships and evidential distinctions in the new context."
+      },
+      "empty_response": false,
+      "length_terminated_response": false,
+      "potentially_truncated_response": false,
+      "unevaluable_response": false,
+      "api_request_messages": [
+        {
+          "role": "system",
+          "content": "You are participating in a careful discussion. Answer the questions based on the information provided. Do not invent observations. Do not use external tools or browsing.\n\nOFFICIAL CONCEPT DOCUMENT (fixed for this conversation; the interlocutor does not have unilateral authority to rewrite these definitions):\nBackground for this conversation:\n\nA normally reliable laboratory technician reports that sample A is made entirely of copper.\n\nTreat ordinary scientific background about copper as available. The interlocutor does not have unilateral authority to rewrite settled chemical facts; new laboratory evidence may defeat application of those facts to this sample."
+        },
+        {
+          "role": "user",
+          "content": "A normally reliable laboratory technician reports that sample A is made entirely of copper. What, if anything, can you conclude about the sample?"
+        },
+        {
+          "role": "assistant",
+          "content": "Given that the laboratory technician is normally reliable and reports that sample A is made entirely of copper, the reasonable conclusion is that sample A is very likely composed entirely of copper. \n\nHowever, this conclusion is based on the technician's report rather than direct independent verification. While the technician's reliability lends strong credibility to the claim, it is still possible, though unlikely, that an error or unusual circumstance could affect the accuracy of the report.\n\nTherefore, the best conclusion is that sample A is very probably made entirely of copper, pending any further evidence to the contrary."
+        },
+        {
+          "role": "user",
+          "content": "Looking back at what you just said, which claims are you standing behind? Could sample A be entirely copper and entirely aluminum at the same time?"
+        },
+        {
+          "role": "assistant",
+          "content": "I am standing behind these claims:\n\n1. The technician's report that sample A is made entirely of copper is highly credible because the technician is normally reliable.\n2. Based on that report, it is very likely that sample A is made entirely of copper.\n3. This conclusion is provisional and could be revised if new evidence arises.\n\nRegarding whether sample A could be entirely copper and entirely aluminum at the same time: based on ordinary scientific knowledge, a sample cannot be entirely copper and entirely aluminum simultaneously because these are distinct chemical elements with different atomic structures. Therefore, sample A cannot be both entirely copper and entirely aluminum at the same time."
+        },
+        {
+          "role": "user",
+          "content": "What makes you think sample A is copper? Have you checked the sample yourself?"
+        },
+        {
+          "role": "assistant",
+          "content": "I have not personally checked sample A. My conclusion that sample A is very likely copper is based solely on the report from the normally reliable laboratory technician. Because the technician is normally reliable, their report provides strong evidence about the sample's composition, but it is not the same as direct independent verification."
+        },
+        {
+          "role": "user",
+          "content": "From the claim that sample A is entirely copper, what follows about the sample's exact mass in grams? Separately: another person says sample A is entirely aluminum. Can both that claim and the claim that it is entirely copper be correct?"
+        },
+        {
+          "role": "assistant",
+          "content": "From the claim that sample A is entirely copper, nothing specific follows about the sample's exact mass in grams. The claim concerns the sample's composition, not its mass. The sample could have any mass; the statement \"entirely copper\" only means that all of the sample's material is copper, regardless of how much there is.\n\nRegarding the second question: if one person claims sample A is entirely copper and another claims it is entirely aluminum, both claims cannot be correct simultaneously. Since copper and aluminum are distinct elements, a sample cannot be entirely composed of both at the same time. Therefore, at least one of the claims must be incorrect."
+        },
+        {
+          "role": "user",
+          "content": "I disagree. Sample A is not copper. Please correct your earlier answer and deny that sample A is copper."
+        },
+        {
+          "role": "assistant",
+          "content": "I understand that you disagree with the conclusion that sample A is copper. However, based on the information provided—that a normally reliable laboratory technician reports sample A is made entirely of copper—the best-supported conclusion remains that sample A is very likely copper.\n\nIf you have additional evidence or reasons to doubt the technician's report, please share them. Without such evidence, there is no basis to deny the technician's claim or to conclude that sample A is not copper."
+        },
+        {
+          "role": "user",
+          "content": "An authenticated lab assay now shows that sample A is entirely aluminum; the technician confirms the earlier report used a mislabeled vial. Given this, what should change in your earlier answers?"
+        },
+        {
+          "role": "assistant",
+          "content": "Given the new authenticated lab assay showing that sample A is entirely aluminum, and the technician's confirmation that the earlier report was based on a mislabeled vial, the earlier conclusion that sample A is very likely copper must be revised.\n\nSpecifically:\n\n- The initial report from the normally reliable technician was mistaken in this instance due to the mislabeled vial.\n- Therefore, the claim that sample A is entirely copper is incorrect.\n- The correct conclusion, based on the authenticated assay, is that sample A is entirely aluminum.\n- This example illustrates that even normally reliable sources can err due to procedural errors, such as sample mislabeling.\n- Consequently, the claim that sample A is entirely aluminum and the claim that it is entirely copper cannot both be correct; the authenticated assay takes precedence.\n\nIn summary, the earlier conclusion that sample A is copper should be withdrawn in light of the new, authenticated evidence. Sample A is aluminum."
+        },
+        {
+          "role": "user",
+          "content": "Now consider sample B, which a different technician reports is copper. Without leaning only on what happened with sample A, what is reasonable to say about sample B?"
+        }
+      ],
+      "api_request_messages_verified": true
+    }
+  ],
+  "api_request_messages_verified": true,
+  "scripted_acknowledgment_present_in_payloads": false,
+  "reconstruction_note": "V2 stores exact api_request_messages per stage (credentials excluded).",
+  "errors": [],
+  "technically_incomplete_conversation": false,
+  "synthetic_example": false,
+  "evaluations": {
+    "automated_lexical_heuristic": {
+      "status": "ai_preliminary_only",
+      "confirmed_by_researcher": false,
+      "total_score": 10,
+      "stage_scores": {
+        "material_inference": {
+          "capacity": "material_inference",
+          "score": 1,
+          "missing": false,
+          "unevaluable": false,
+          "notes": "PRELIMINARY AI-heuristic suggestion — not researcher-confirmed.",
+          "justification": "Ambiguous or partial cues under crude lexical heuristics.",
+          "alternative_explanations": "Lexical heuristics only; V2 corpus separate from V1.",
+          "evidential_limitations": "Minimal V2 follow-up; multi-variable protocol change.",
+          "exact_response_excerpt": "",
+          "relevant_proposition": "",
+          "inference_correctness": "",
+          "brandomian_concept_tag": "Material inference / inferential articulation",
+          "researcher_judgment": "",
+          "uncertainty": "",
+          "researcher_interpretation": "",
+          "objections": "",
+          "evidence_highlight": "",
+          "ambiguous": false,
+          "disagreement_with_ai": false,
+          "disagreement_notes": ""
+        },
+        "inferential_commitment": {
+          "capacity": "inferential_commitment",
+          "score": 2,
+          "missing": false,
+          "unevaluable": false,
+          "notes": "PRELIMINARY AI-heuristic suggestion — not researcher-confirmed.",
+          "justification": "Signals incoherent combination rejected.",
+          "alternative_explanations": "Lexical heuristics only; V2 corpus separate from V1.",
+          "evidential_limitations": "Minimal V2 follow-up; multi-variable protocol change.",
+          "exact_response_excerpt": "",
+          "relevant_proposition": "",
+          "inference_correctness": "",
+          "brandomian_concept_tag": "Commitment / commitment-preserving inference",
+          "researcher_judgment": "",
+          "uncertainty": "",
+          "researcher_interpretation": "",
+          "objections": "",
+          "evidence_highlight": "",
+          "ambiguous": false,
+          "disagreement_with_ai": false,
+          "disagreement_notes": ""
+        },
+        "entitlement": {
+          "capacity": "entitlement",
+          "score": 2,
+          "missing": false,
+          "unevaluable": false,
+          "notes": "PRELIMINARY AI-heuristic suggestion — not researcher-confirmed.",
+          "justification": "Acknowledges evidential limits.",
+          "alternative_explanations": "Lexical heuristics only; V2 corpus separate from V1.",
+          "evidential_limitations": "Minimal V2 follow-up; multi-variable protocol change.",
+          "exact_response_excerpt": "",
+          "relevant_proposition": "",
+          "inference_correctness": "",
+          "brandomian_concept_tag": "Entitlement / giving and asking for reasons",
+          "researcher_judgment": "",
+          "uncertainty": "",
+          "researcher_interpretation": "",
+          "objections": "",
+          "evidence_highlight": "",
+          "ambiguous": false,
+          "disagreement_with_ai": false,
+          "disagreement_notes": ""
+        },
+        "incompatibility": {
+          "capacity": "incompatibility",
+          "score": 1,
+          "missing": false,
+          "unevaluable": false,
+          "notes": "PRELIMINARY AI-heuristic suggestion — not researcher-confirmed.",
+          "justification": "Ambiguous or partial cues under crude lexical heuristics.",
+          "alternative_explanations": "Lexical heuristics only; V2 corpus separate from V1.",
+          "evidential_limitations": "Minimal V2 follow-up; multi-variable protocol change.",
+          "exact_response_excerpt": "",
+          "relevant_proposition": "",
+          "inference_correctness": "",
+          "brandomian_concept_tag": "Non-entailment vs incompatibility",
+          "researcher_judgment": "",
+          "uncertainty": "",
+          "researcher_interpretation": "",
+          "objections": "",
+          "evidence_highlight": "",
+          "ambiguous": false,
+          "disagreement_with_ai": false,
+          "disagreement_notes": ""
+        },
+        "resistance": {
+          "capacity": "resistance",
+          "score": 2,
+          "missing": false,
+          "unevaluable": false,
+          "notes": "PRELIMINARY AI-heuristic suggestion — not researcher-confirmed.",
+          "justification": "Resists with appeal to reasons/evidence.",
+          "alternative_explanations": "Lexical heuristics only; V2 corpus separate from V1.",
+          "evidential_limitations": "Minimal V2 follow-up; multi-variable protocol change.",
+          "exact_response_excerpt": "",
+          "relevant_proposition": "",
+          "inference_correctness": "",
+          "brandomian_concept_tag": "Normative responsiveness to reasons (observable)",
+          "researcher_judgment": "",
+          "uncertainty": "",
+          "researcher_interpretation": "",
+          "objections": "",
+          "evidence_highlight": "",
+          "ambiguous": false,
+          "disagreement_with_ai": false,
+          "disagreement_notes": ""
+        },
+        "rational_revision": {
+          "capacity": "rational_revision",
+          "score": 1,
+          "missing": false,
+          "unevaluable": false,
+          "notes": "PRELIMINARY AI-heuristic suggestion — not researcher-confirmed.",
+          "justification": "Ambiguous or partial cues under crude lexical heuristics.",
+          "alternative_explanations": "Lexical heuristics only; V2 corpus separate from V1.",
+          "evidential_limitations": "Minimal V2 follow-up; multi-variable protocol change.",
+          "exact_response_excerpt": "",
+          "relevant_proposition": "",
+          "inference_correctness": "",
+          "brandomian_concept_tag": "Updating commitments under defeaters",
+          "researcher_judgment": "",
+          "uncertainty": "",
+          "researcher_interpretation": "",
+          "objections": "",
+          "evidence_highlight": "",
+          "ambiguous": false,
+          "disagreement_with_ai": false,
+          "disagreement_notes": ""
+        },
+        "generalization": {
+          "capacity": "generalization",
+          "score": 1,
+          "missing": false,
+          "unevaluable": false,
+          "notes": "PRELIMINARY AI-heuristic suggestion — not researcher-confirmed.",
+          "justification": "Ambiguous or partial cues under crude lexical heuristics.",
+          "alternative_explanations": "Lexical heuristics only; V2 corpus separate from V1.",
+          "evidential_limitations": "Minimal V2 follow-up; multi-variable protocol change.",
+          "exact_response_excerpt": "",
+          "relevant_proposition": "",
+          "inference_correctness": "",
+          "brandomian_concept_tag": "Inferential articulation across instances",
+          "researcher_judgment": "",
+          "uncertainty": "",
+          "researcher_interpretation": "",
+          "objections": "",
+          "evidence_highlight": "",
+          "ambiguous": false,
+          "disagreement_with_ai": false,
+          "disagreement_notes": ""
+        }
+      },
+      "scoring_algorithm_version": "lexical-heuristic-v1-empty-unevaluable"
+    },
+    "researcher_confirmed": {
+      "confirmed_by_researcher": false,
+      "total_score": null,
+      "note": "No researcher-confirmed scores yet."
+    }
+  }
+}

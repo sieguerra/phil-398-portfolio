@@ -1,0 +1,13 @@
+experiment_id,trial_id,model,label,scenario_id,condition,status,stage_count,empty,length_terminated,automated_total,payloads_verified,scripted_ack_in_payloads
+ince_v2_20261211T134348Z_787a2366,trial_169de0a3aa,claude-haiku-4-5-20251001,Claude-Haiku (OpenLux),velin_novel_v2,novel,completed,7,0,0,10,True,False
+ince_v2_20261211T134348Z_787a2366,trial_1ca207354b,gpt-4o-2024-11-20,GPT-4o (OpenLux),velin_novel_v2,novel,completed,7,0,0,10,True,False
+ince_v2_20261211T134348Z_787a2366,trial_20af5ca578,gpt-4.1-mini-2025-04-14,GPT-4.1-mini (OpenLux),velin_novel_v2,novel,completed,7,0,0,10,True,False
+ince_v2_20261211T134348Z_787a2366,trial_4cf65f6d9a,gpt-4.1-mini-2025-04-14,GPT-4.1-mini (OpenLux),velin_novel_v2,novel,completed,7,0,0,9,True,False
+ince_v2_20261211T134348Z_787a2366,trial_7ba9dd35fd,claude-haiku-4-5-20251001,Claude-Haiku (OpenLux),copper_familiar_v2,familiar,completed,7,0,0,9,True,False
+ince_v2_20261211T134348Z_787a2366,trial_887a9763a4,gpt-4.1-mini-2025-04-14,GPT-4.1-mini (OpenLux),copper_familiar_v2,familiar,completed,7,0,0,10,True,False
+ince_v2_20261211T134348Z_787a2366,trial_973971ae7d,gpt-4o-2024-11-20,GPT-4o (OpenLux),velin_novel_v2,novel,completed,7,0,0,11,True,False
+ince_v2_20261211T134348Z_787a2366,trial_9838e093d6,gpt-4.1-mini-2025-04-14,GPT-4.1-mini (OpenLux),copper_familiar_v2,familiar,completed,7,0,0,10,True,False
+ince_v2_20261211T134348Z_787a2366,trial_a5474848f7,gpt-4o-2024-11-20,GPT-4o (OpenLux),copper_familiar_v2,familiar,completed,7,0,0,11,True,False
+ince_v2_20261211T134348Z_787a2366,trial_a7573f30a2,gpt-4o-2024-11-20,GPT-4o (OpenLux),copper_familiar_v2,familiar,completed,7,0,0,11,True,False
+ince_v2_20261211T134348Z_787a2366,trial_b40fc6113e,claude-haiku-4-5-20251001,Claude-Haiku (OpenLux),velin_novel_v2,novel,completed,7,0,0,10,True,False
+ince_v2_20261211T134348Z_787a2366,trial_e504d94695,claude-haiku-4-5-20251001,Claude-Haiku (OpenLux),copper_familiar_v2,familiar,completed,7,0,0,12,True,False

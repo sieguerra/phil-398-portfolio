@@ -1,0 +1,50 @@
+{
+  "experiment_id": "ince_v2_20261211T134348Z_787a2366",
+  "protocol_version": "ince-v2-corrected-exploratory",
+  "protocol_v2": true,
+  "created_at": "2026-12-11T13:43:48.608546+00:00",
+  "completed_status": "completed",
+  "completed_trials": 12,
+  "failed_trials": 0,
+  "total_trials": 12,
+  "actual_cost_usd_total": 0.0,
+  "config": {
+    "models": [
+      {
+        "provider_id": "openai_compatible",
+        "model": "gpt-4.1-mini-2025-04-14",
+        "label": "GPT-4.1-mini (OpenLux)"
+      },
+      {
+        "provider_id": "openai_compatible",
+        "model": "claude-haiku-4-5-20251001",
+        "label": "Claude-Haiku (OpenLux)"
+      },
+      {
+        "provider_id": "openai_compatible",
+        "model": "gpt-4o-2024-11-20",
+        "label": "GPT-4o (OpenLux)"
+      }
+    ],
+    "scenario_ids": [
+      "copper_familiar_v2",
+      "velin_novel_v2"
+    ],
+    "trials_per_model_condition": 2,
+    "temperature": 0.2,
+    "max_tokens": 4000,
+    "pilot": false,
+    "followup": false,
+    "protocol_v2": true,
+    "protocol_version": "ince-v2-corrected-exploratory",
+    "confirm_spend": true,
+    "researcher_approved_paid_run": true,
+    "max_estimated_cost_usd": 50.0,
+    "variant": "v2_corrected",
+    "preserve_stipulations_every_stage": true,
+    "include_scripted_acknowledgment": false,
+    "log_exact_api_payloads": true,
+    "notes": "Minimal V2 follow-up after researcher approval; models chosen for reliable visible V1 outputs."
+  },
+  "notes": "Minimal V2 follow-up after researcher approval; models chosen for reliable visible V1 outputs."
+}

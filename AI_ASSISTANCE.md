@@ -16,6 +16,7 @@ This document records AI assistance in **software implementation and experimenta
 - Independent-review findings on lexical false credits, empty/length-terminated confounds, non-entailment/negation errors, and evaluator failure cases A–E
 - Implementation of INCE V2 corrected protocol, response-availability accounting, evidence-matrix/development docs, and regression tests
 - Drafting of the minimal V2 paid-run proposal (execution gated on explicit researcher approval)
+- Execution and export of the approved minimal INCE V2 paid follow-up (12 conversations) under researcher direction
 
 ## Not delegated to AI (researcher responsibility)
 

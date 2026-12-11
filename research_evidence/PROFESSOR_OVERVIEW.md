@@ -50,9 +50,13 @@ Lexical matching ≠ semantic/philosophical assessment. V1 totals preserved as h
 Defined and implemented in code/scenarios; **paid V2 runs not executed** pending approval.  
 See [`protocol_revisions/INCE_V2_CORRECTED_PROTOCOL.md`](protocol_revisions/INCE_V2_CORRECTED_PROTOCOL.md) and [`V2_MINIMAL_RUN_PROPOSAL.md`](protocol_revisions/V2_MINIMAL_RUN_PROPOSAL.md).
 
-## Corrected experimental results
+## Corrected experimental results (INCE V2 minimal)
 
-*None yet — awaiting explicit approval of the minimal V2 configuration.*
+- Experiment: `ince_v2_20261211T134348Z_787a2366`
+- 12/12 conversations completed; **84** stage records; **0** empty; **0** length-terminated
+- Exact API payloads logged; no scripted acknowledgment
+- Evidence: [`v2/`](v2/) · Stats: [`v2/statistics/v2_descriptive_statistics.md`](v2/statistics/v2_descriptive_statistics.md)
+- Preliminary lexical totals only (mean 10.25); **not** researcher-confirmed; **not** 1:1 comparable to V1 (multi-variable protocol change)
 
 ## Open philosophical questions
 

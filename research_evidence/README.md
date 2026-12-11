@@ -15,7 +15,7 @@ You do **not** need to run the app or access a local machine to inspect transcri
 - [EXPERIMENT_TIMELINE.md](EXPERIMENT_TIMELINE.md)
 
 **V1 frozen:** [protocol_revisions/INCE_V1_FREEZE.md](protocol_revisions/INCE_V1_FREEZE.md)  
-**V2 corrected protocol (no paid run yet):** [protocol_revisions/INCE_V2_CORRECTED_PROTOCOL.md](protocol_revisions/INCE_V2_CORRECTED_PROTOCOL.md)  
+**V2 corrected protocol + minimal results:** [v2/README.md](v2/README.md) · [protocol_revisions/INCE_V2_CORRECTED_PROTOCOL.md](protocol_revisions/INCE_V2_CORRECTED_PROTOCOL.md)  
 **Response-availability audit:** [statistics/response_availability_audit.md](statistics/response_availability_audit.md)  
 **Evaluator failure cases:** [methodology/EVALUATOR_FAILURE_CASES.md](methodology/EVALUATOR_FAILURE_CASES.md)
 

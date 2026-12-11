@@ -1,5 +1,19 @@
 # Changelog
 
+## 2026-03-11 — INCE V2 minimal paid follow-up executed
+
+### Added
+
+- Experiment `ince_v2_20261211T134348Z_787a2366`: 12/12 conversations, 84 stage records
+- Public sanitized export under `research_evidence/v2/`
+- Verified: 0 empty, 0 length-terminated; exact API payloads logged; no scripted ack
+
+### Notes
+
+- Preliminary lexical scores only (not researcher-confirmed)
+- Multi-variable vs V1 — do not attribute differences to a single correction
+- V1 corpus remains frozen and unmodified
+
 ## 2026-03-11 — INCE V1 freeze + V2 methodological revision
 
 ### Added

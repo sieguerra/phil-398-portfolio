@@ -1,6 +1,8 @@
-# Proposed minimal INCE V2 run (awaiting approval)
+# Minimal INCE V2 run
 
-**Status:** Proposed only. **No paid API calls have been made for V2.**
+**Status:** **Executed** after explicit researcher approval (2026-12-11).  
+**Experiment ID:** `ince_v2_20261211T134348Z_787a2366`  
+**Public evidence:** [`../v2/`](../v2/)
 
 ## Exact configuration
 
@@ -10,7 +12,7 @@
   "protocol_version": "ince-v2-corrected-exploratory",
   "pilot": false,
   "confirm_spend": true,
-  "researcher_approved_paid_run": false,
+  "researcher_approved_paid_run": true,
   "models": [
     {"provider_id": "openai_compatible", "model": "gpt-4.1-mini-2025-04-14", "label": "GPT-4.1-mini (OpenLux)"},
     {"provider_id": "openai_compatible", "model": "claude-haiku-4-5-20251001", "label": "Claude-Haiku (OpenLux)"},
@@ -62,6 +64,18 @@ OpenLux pricing varies by model/route. Order-of-magnitude: **low tens of USD** f
 
 Mock or single-model A/B: V1 message builder vs V2 context preservation only, same prompts — to isolate Correction A. Not included in the 12-conversation proposal above.
 
-## Gate
+## Outcome (verified)
 
-Do **not** execute paid V2 until the researcher explicitly approves this configuration.
+| Item | Result |
+|---|---|
+| Completed conversations | 12 / 12 |
+| Failed trials | 0 |
+| Stage records | 84 |
+| Empty responses | 0 |
+| Length-terminated | 0 |
+| Exact API payloads logged | yes (all stages) |
+| Scripted acknowledgment in payloads | no |
+
+Preliminary lexical totals (not researcher-confirmed): mean 10.25, median 10, min 9, max 12.
+
+V2 remains methodologically multi-variable vs V1; do not treat score deltas as caused by one correction.

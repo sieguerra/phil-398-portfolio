@@ -38,7 +38,7 @@ Sanitized, publicly reviewable experimental evidence is published under [`resear
 
 **INCE V1 (frozen):** 38 completed conversations, 266 stage records (49 empty; 66 length-terminated). Lexical scores are historical heuristics only.
 
-**INCE V2:** Corrected protocol implemented; **paid runs not executed** pending explicit approval ([proposal](research_evidence/protocol_revisions/V2_MINIMAL_RUN_PROPOSAL.md)).
+**INCE V2 (minimal follow-up executed):** 12 conversations / 84 nonempty stage responses — [`research_evidence/v2/`](research_evidence/v2/) ([run notes](research_evidence/protocol_revisions/V2_MINIMAL_RUN_PROPOSAL.md)).
 
 API keys, `.env` files, model caches, and local run directories remain gitignored. Only sanitized exports are committed.
 

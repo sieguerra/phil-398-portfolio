@@ -814,14 +814,26 @@
   "research_development_ref": "RESEARCH_DEVELOPMENT.md",
   "professor_overview_ref": "PROFESSOR_OVERVIEW.md",
   "ince_v2": {
-    "status": "implemented_awaiting_paid_approval",
+    "status": "executed_minimal_followup",
+    "experiment_id": "ince_v2_20261211T134348Z_787a2366",
     "protocol_ref": "protocol_revisions/INCE_V2_CORRECTED_PROTOCOL.md",
     "proposal_ref": "protocol_revisions/V2_MINIMAL_RUN_PROPOSAL.md",
-    "scenarios": [
-      "copper_familiar_v2",
-      "velin_novel_v2"
-    ],
-    "paid_results": null
+    "evidence_ref": "v2/",
+    "completed_conversations": 12,
+    "stage_records": 84,
+    "empty_responses": 0,
+    "length_terminated_responses": 0,
+    "exact_payloads_verified": true,
+    "scripted_ack_present": false,
+    "automated_lexical_totals": {
+      "n": 12,
+      "mean": 10.25,
+      "median": 10,
+      "min": 9,
+      "max": 12
+    },
+    "researcher_confirmed_totals_n": 0,
+    "comparability_note": "Multi-variable protocol change vs V1; not a single-correction A/B test."
   },
   "known_limitations": [
     "V1 preamble and scripted ack only on first novel-concept request",

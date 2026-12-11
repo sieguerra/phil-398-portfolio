@@ -34,6 +34,8 @@ Legend:
 
 12. **Recognition: authority ambiguity over fictional concepts** — User challenges can be read as rewriting stipulations vs challenging application. **[AI-assisted methodological critique]**
 
-13. **Methodological revisions (this phase)** — Freeze V1; response-availability accounting; evaluator failure documentation; revised researcher assessment fields; implement INCE V2 protocol/scenarios; propose minimal 12-conversation V2 run **without executing paid calls**. **[AI-assisted implementation; researcher approval required for paid V2]**
+13. **Methodological revisions** — Freeze V1; response-availability accounting; evaluator failure documentation; revised researcher assessment fields; implement INCE V2 protocol/scenarios. **[AI-assisted implementation]**
 
-14. **Remaining philosophical questions** — See evidence matrix Q1–Q6; whether observable scorekeeping-like behavior warrants attribution of understanding; whether the problem is methods of attribution rather than (or in addition to) the nature of artificial understanding. **[Open — researcher]**
+14. **Minimal V2 paid follow-up executed** — After explicit researcher approval: `ince_v2_20261211T134348Z_787a2366` (12/12 conversations, 84 nonempty stages, exact payloads, no scripted ack). Exported to `research_evidence/v2/`. **[Researcher-approved paid run; AI-assisted execution/export]**
+
+15. **Remaining philosophical questions** — See evidence matrix Q1–Q6; whether observable scorekeeping-like behavior warrants attribution of understanding; whether the problem is methods of attribution rather than (or in addition to) the nature of artificial understanding. **[Open — researcher]**

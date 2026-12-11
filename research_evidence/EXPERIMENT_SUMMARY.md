@@ -22,9 +22,13 @@
 - **Warning:** Empty responses were historically awarded mid-scale lexical points (e.g. DeepSeek 7/14 with seven empty stages). Under revised accounting those stages are **unevaluable**, not philosophical scores.
 - DeepSeek/Qwen low lexical totals are substantially confounded by token-budget/empty outputs — **not** evidence of inferior conceptual understanding.
 
-## INCE V2
+## INCE V2 (minimal follow-up — executed)
 
-Corrected protocol implemented in code/scenarios. **No paid V2 results yet** (awaiting approval). Proposal: `protocol_revisions/V2_MINIMAL_RUN_PROPOSAL.md`.
+- Experiment: `ince_v2_20261211T134348Z_787a2366`
+- 12 conversations / 84 stage responses / 0 empty / 0 length-terminated
+- Exact payloads verified; no scripted ack
+- Evidence folder: `v2/`
+- Details: `protocol_revisions/V2_MINIMAL_RUN_PROPOSAL.md`
 
 ## Do not conclude
 

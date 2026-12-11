@@ -13,7 +13,7 @@ This report separates evidence layers. It does **not** conclude that LLMs unders
 - Independent-review model table reproduced: [statistics/response_availability_audit.md](statistics/response_availability_audit.md)
 - Four core OpenLux experiments plus labeled synthetic/pilot runs (excluded from core counts).
 - Qwen Velin interruptions replaced by DeepSeek in `ince_20261211T124029Z_f105a85a` (documented; do not attribute to Qwen).
-- INCE V2 protocol/scenarios implemented in repo; **no paid V2 results**.
+- INCE V2 minimal follow-up executed: `ince_v2_20261211T134348Z_787a2366` — **12** conversations, **84** stage records, **0** empty / **0** length-terminated; evidence in [v2/](v2/).
 
 Primary index: [EXPERIMENT_MANIFEST.json](EXPERIMENT_MANIFEST.json) · Professor overview: [PROFESSOR_OVERVIEW.md](PROFESSOR_OVERVIEW.md)
 
