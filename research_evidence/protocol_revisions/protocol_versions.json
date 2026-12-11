@@ -1,9 +1,12 @@
 {
   "versions": [
     {
-      "id": "ince-canonical-v1-2026-03-11",
-      "description": "Original canonical INCE multi-turn protocol used for OpenLux runs",
-      "status": "executed"
+      "id": "ince-v1-original-exploratory",
+      "alias": "INCE V1 — Original Exploratory Protocol",
+      "description": "Original canonical INCE multi-turn protocol used for OpenLux runs (38 conversations / 266 stage records).",
+      "status": "executed_frozen",
+      "freeze_note": "Do not modify original transcripts or overwrite original evaluations.",
+      "storage": "data/runs/ince/ (local); research_evidence/raw_transcripts/ (public sanitized)"
     },
     {
       "id": "ince-followup-unguided-v1",
@@ -12,9 +15,12 @@
       "scenario": "followup_unguided_copper"
     },
     {
-      "id": "proposed-context-preservation-fix",
-      "description": "Proposed correction to re-include stipulations across stages; not executed as a new paid experiment in this export",
-      "status": "proposed_not_executed"
+      "id": "ince-v2-corrected-exploratory",
+      "alias": "INCE V2 — Corrected Exploratory Protocol",
+      "description": "Context preservation every stage; no scripted ack; payload logging; less-guided prompts; matched challenges; non-entailment probe; higher token budgets.",
+      "status": "implemented_awaiting_paid_approval",
+      "scenarios": ["copper_familiar_v2", "velin_novel_v2"],
+      "storage": "data/runs/ince_v2/; data/runs/ince_v2_pilot/"
     }
   ]
 }

@@ -58,6 +58,8 @@ class RunRequest(BaseModel):
     notes: str = ""
     start_immediately: bool = True
     followup: bool = False
+    protocol_v2: bool = False
+    protocol_version: str | None = None
     researcher_approved_paid_run: bool = False
 
 

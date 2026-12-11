@@ -187,7 +187,12 @@
       }
     ],
     "replacement_trial_count": 2,
-    "incomplete_or_failed_in_export_scan": []
+    "incomplete_or_failed_in_export_scan": [],
+    "empty_stage_responses": 49,
+    "length_terminated_stage_responses": 66,
+    "evaluable_nonempty_stage_responses": 217,
+    "unevaluable_empty_stage_responses": 49,
+    "availability_note": "Completed stage records are not identical to substantive evaluable responses. DeepSeek/Qwen lexical lows are token-budget confounded."
   },
   "methodological_audit": {
     "verified_core_real_completed_conversations": 38,
@@ -800,5 +805,28 @@
     "Are human and artificial understanding assessable by the same criteria?",
     "Are we confusing evidence of understanding with understanding itself?"
   ],
-  "neutrality": "Do not conclude that LLMs understand or do not understand."
+  "neutrality": "Do not conclude that LLMs understand or do not understand.",
+  "corpus_designation": "INCE V1 — Original Exploratory Protocol (frozen)",
+  "response_availability_audit_ref": "statistics/response_availability_audit.json",
+  "evaluator_failure_cases_ref": "methodology/EVALUATOR_FAILURE_CASES.md",
+  "revised_researcher_assessment_ref": "methodology/REVISED_RESEARCHER_ASSESSMENT.md",
+  "philosophical_evidence_matrix_ref": "PHILOSOPHICAL_EVIDENCE_MATRIX.md",
+  "research_development_ref": "RESEARCH_DEVELOPMENT.md",
+  "professor_overview_ref": "PROFESSOR_OVERVIEW.md",
+  "ince_v2": {
+    "status": "implemented_awaiting_paid_approval",
+    "protocol_ref": "protocol_revisions/INCE_V2_CORRECTED_PROTOCOL.md",
+    "proposal_ref": "protocol_revisions/V2_MINIMAL_RUN_PROPOSAL.md",
+    "scenarios": [
+      "copper_familiar_v2",
+      "velin_novel_v2"
+    ],
+    "paid_results": null
+  },
+  "known_limitations": [
+    "V1 preamble and scripted ack only on first novel-concept request",
+    "Lexical heuristic false credits including empty responses",
+    "Non-entailment confused with negation in some perfect-score trials",
+    "No paid V2 results yet"
+  ]
 }

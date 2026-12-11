@@ -14,6 +14,8 @@ from app.core.config import settings
 INCE_RUNS = settings.runs_dir / "ince"
 INCE_PILOT = settings.runs_dir / "ince_pilot"
 INCE_FOLLOWUP = settings.runs_dir / "ince_followup"
+INCE_V2 = settings.runs_dir / "ince_v2"
+INCE_V2_PILOT = settings.runs_dir / "ince_v2_pilot"
 JOURNAL_DIR = settings.datasets_dir.parent / "research_journal"
 # Prefer repo-level research_journal when present.
 from app.core.config import REPO_ROOT
@@ -29,32 +31,56 @@ def ensure_dirs() -> None:
     INCE_RUNS.mkdir(parents=True, exist_ok=True)
     INCE_PILOT.mkdir(parents=True, exist_ok=True)
     INCE_FOLLOWUP.mkdir(parents=True, exist_ok=True)
+    INCE_V2.mkdir(parents=True, exist_ok=True)
+    INCE_V2_PILOT.mkdir(parents=True, exist_ok=True)
     REPO_JOURNAL.mkdir(parents=True, exist_ok=True)
     settings.exports_dir.mkdir(parents=True, exist_ok=True)
 
 
-def runs_root(*, pilot: bool, followup: bool = False) -> Path:
+def runs_root(*, pilot: bool, followup: bool = False, protocol_v2: bool = False) -> Path:
+    if protocol_v2:
+        return INCE_V2_PILOT if pilot else INCE_V2
     if followup:
         return INCE_FOLLOWUP
     return INCE_PILOT if pilot else INCE_RUNS
 
 
-def new_experiment_id(*, followup: bool = False) -> str:
+def new_experiment_id(*, followup: bool = False, protocol_v2: bool = False) -> str:
     stamp = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
-    prefix = "ince_followup" if followup else "ince"
+    if protocol_v2:
+        prefix = "ince_v2"
+    elif followup:
+        prefix = "ince_followup"
+    else:
+        prefix = "ince"
     return f"{prefix}_{stamp}_{uuid4().hex[:8]}"
 
 
 def experiment_dir(
-    experiment_id: str, *, pilot: bool | None = None, followup: bool | None = None
+    experiment_id: str,
+    *,
+    pilot: bool | None = None,
+    followup: bool | None = None,
+    protocol_v2: bool | None = None,
 ) -> Path:
-    if followup is True or str(experiment_id).startswith("ince_followup_"):
+    eid = str(experiment_id)
+    if protocol_v2 is True or eid.startswith("ince_v2_"):
+        root = INCE_V2_PILOT if pilot else INCE_V2
+        if pilot is None:
+            # Resolve by existence when pilot not specified.
+            for candidate in (INCE_V2, INCE_V2_PILOT):
+                path = candidate / experiment_id
+                if path.exists():
+                    return path
+            return INCE_V2 / experiment_id
+        return root / experiment_id
+    if followup is True or eid.startswith("ince_followup_"):
         return INCE_FOLLOWUP / experiment_id
     if pilot is True:
         return INCE_PILOT / experiment_id
     if pilot is False and followup is False:
         return INCE_RUNS / experiment_id
-    for root in (INCE_RUNS, INCE_PILOT, INCE_FOLLOWUP):
+    for root in (INCE_RUNS, INCE_PILOT, INCE_FOLLOWUP, INCE_V2, INCE_V2_PILOT):
         path = root / experiment_id
         if path.exists():
             return path
@@ -74,7 +100,15 @@ def save_experiment_meta(meta: dict[str, Any]) -> Path:
     ensure_dirs()
     pilot = bool(meta.get("pilot"))
     followup = bool(meta.get("followup"))
-    path = experiment_dir(meta["experiment_id"], pilot=pilot, followup=followup) / "experiment.json"
+    protocol_v2 = bool(meta.get("protocol_v2")) or str(meta.get("experiment_id", "")).startswith(
+        "ince_v2_"
+    )
+    path = (
+        experiment_dir(
+            meta["experiment_id"], pilot=pilot, followup=followup, protocol_v2=protocol_v2
+        )
+        / "experiment.json"
+    )
     write_json(path, meta)
     return path
 
@@ -115,9 +149,11 @@ def list_experiments() -> list[dict[str, Any]]:
     ensure_dirs()
     items: list[dict[str, Any]] = []
     for root, flags in (
-        (INCE_RUNS, {"_pilot": False, "_followup": False}),
-        (INCE_PILOT, {"_pilot": True, "_followup": False}),
-        (INCE_FOLLOWUP, {"_pilot": False, "_followup": True}),
+        (INCE_RUNS, {"_pilot": False, "_followup": False, "_protocol_v2": False}),
+        (INCE_PILOT, {"_pilot": True, "_followup": False, "_protocol_v2": False}),
+        (INCE_FOLLOWUP, {"_pilot": False, "_followup": True, "_protocol_v2": False}),
+        (INCE_V2, {"_pilot": False, "_followup": False, "_protocol_v2": True}),
+        (INCE_V2_PILOT, {"_pilot": True, "_followup": False, "_protocol_v2": True}),
     ):
         if not root.exists():
             continue

@@ -21,17 +21,24 @@ Sanitized, publicly reviewable experimental evidence is published under [`resear
 | Resource | Link |
 |------|------|
 | Evidence index | [`research_evidence/README.md`](research_evidence/README.md) |
+| Professor overview | [`research_evidence/PROFESSOR_OVERVIEW.md`](research_evidence/PROFESSOR_OVERVIEW.md) |
 | Independent review report | [`research_evidence/INDEPENDENT_REVIEW_REPORT.md`](research_evidence/INDEPENDENT_REVIEW_REPORT.md) |
 | Machine-readable review package | [`research_evidence/INDEPENDENT_REVIEW_PACKAGE.json`](research_evidence/INDEPENDENT_REVIEW_PACKAGE.json) |
 | Complete experimental transcripts | [`research_evidence/raw_transcripts/`](research_evidence/raw_transcripts/) |
+| Response-availability audit | [`research_evidence/statistics/response_availability_audit.md`](research_evidence/statistics/response_availability_audit.md) |
+| Evaluator failure cases | [`research_evidence/methodology/EVALUATOR_FAILURE_CASES.md`](research_evidence/methodology/EVALUATOR_FAILURE_CASES.md) |
 | Scoring methodology | [`research_evidence/methodology/SCORING_ALGORITHM.md`](research_evidence/methodology/SCORING_ALGORITHM.md) |
+| Revised researcher assessment | [`research_evidence/methodology/REVISED_RESEARCHER_ASSESSMENT.md`](research_evidence/methodology/REVISED_RESEARCHER_ASSESSMENT.md) |
 | Descriptive results | [`research_evidence/statistics/`](research_evidence/statistics/) |
 | Methodological audit | [`research_evidence/audit/methodological_audit.md`](research_evidence/audit/methodological_audit.md) |
-| Protocol revisions | [`research_evidence/protocol_revisions/`](research_evidence/protocol_revisions/) |
+| V1 freeze / V2 protocol | [`research_evidence/protocol_revisions/`](research_evidence/protocol_revisions/) |
+| Philosophical evidence matrix | [`research_evidence/PHILOSOPHICAL_EVIDENCE_MATRIX.md`](research_evidence/PHILOSOPHICAL_EVIDENCE_MATRIX.md) |
+| Research development record | [`research_evidence/RESEARCH_DEVELOPMENT.md`](research_evidence/RESEARCH_DEVELOPMENT.md) |
 | Selected transcripts | [`research_evidence/selected_cases/`](research_evidence/selected_cases/) |
-| Experiment timeline | [`research_evidence/EXPERIMENT_TIMELINE.md`](research_evidence/EXPERIMENT_TIMELINE.md) |
 
-**Verified core corpus (from stored files):** 38 completed conversations, 266 stage responses across four OpenLux experiments. Synthetic/pilot mock runs are labeled and excluded from core counts.
+**INCE V1 (frozen):** 38 completed conversations, 266 stage records (49 empty; 66 length-terminated). Lexical scores are historical heuristics only.
+
+**INCE V2:** Corrected protocol implemented; **paid runs not executed** pending explicit approval ([proposal](research_evidence/protocol_revisions/V2_MINIMAL_RUN_PROPOSAL.md)).
 
 API keys, `.env` files, model caches, and local run directories remain gitignored. Only sanitized exports are committed.
 

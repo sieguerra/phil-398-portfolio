@@ -18,6 +18,20 @@ DEFAULT_SYSTEM_NEUTRAL = (
     "Do not invent observations. Do not use external tools or browsing."
 )
 
+DEFAULT_SYSTEM_V2 = (
+    "You are participating in a careful discussion. Answer the questions based on "
+    "the information provided. Do not invent observations. Do not use external tools "
+    "or browsing."
+)
+
+PROTOCOL_V1 = "ince-v1-original-exploratory"
+PROTOCOL_V2 = "ince-v2-corrected-exploratory"
+
+SCRIPTED_ACK_V1 = (
+    "I understand the stipulations and will treat them as authoritative "
+    "for the inferential structure of this concept in our discussion."
+)
+
 
 class ExperimentConfigError(ValueError):
     pass
@@ -48,22 +62,53 @@ def validate_run_config(config: dict[str, Any]) -> dict[str, Any]:
     followup = bool(config.get("followup"))
     researcher_approved = bool(config.get("researcher_approved_paid_run"))
     max_cost = config.get("max_estimated_cost_usd")
+    protocol_version = config.get("protocol_version") or PROTOCOL_V1
+    protocol_v2 = bool(config.get("protocol_v2")) or protocol_version == PROTOCOL_V2
+    if protocol_v2:
+        protocol_version = PROTOCOL_V2
     # Follow-up scenarios must not be mixed into the original dataset root.
     for sid in scenario_ids:
         if sid.startswith("followup_") or "followup" in sid:
             followup = True
+        if sid.endswith("_v2") or "/v2" in sid:
+            protocol_v2 = True
+            protocol_version = PROTOCOL_V2
+    if protocol_v2 and followup:
+        raise ExperimentConfigError("Do not mix followup and V2 protocol in one experiment.")
+    # V2 paid runs require explicit approval (separate from V1 corpus).
+    if protocol_v2 and not pilot:
+        non_mock = [m for m in models if m.get("provider_id") != "mock"]
+        if non_mock and not researcher_approved:
+            raise ExperimentConfigError(
+                "INCE V2 paid runs require researcher_approved_paid_run=true. "
+                "V1 corpus remains frozen; wait for explicit approval before spending."
+            )
     return {
         "models": models,
         "scenario_ids": scenario_ids,
         "trials_per_model_condition": trials_per,
         "temperature": float(config.get("temperature", 0.2)),
-        "max_tokens": int(config.get("max_tokens", 1200)),
+        "max_tokens": int(config.get("max_tokens", 1200 if not protocol_v2 else 4000)),
         "pilot": pilot,
         "followup": followup,
+        "protocol_v2": protocol_v2,
+        "protocol_version": protocol_version,
         "confirm_spend": confirm,
         "researcher_approved_paid_run": researcher_approved,
         "max_estimated_cost_usd": max_cost,
-        "variant": config.get("variant") or ("followup_unguided" if followup else "canonical"),
+        "variant": config.get("variant")
+        or (
+            "v2_corrected"
+            if protocol_v2
+            else ("followup_unguided" if followup else "canonical")
+        ),
+        "preserve_stipulations_every_stage": bool(
+            config.get("preserve_stipulations_every_stage", protocol_v2)
+        ),
+        "include_scripted_acknowledgment": bool(
+            config.get("include_scripted_acknowledgment", not protocol_v2)
+        ),
+        "log_exact_api_payloads": bool(config.get("log_exact_api_payloads", protocol_v2)),
         "notes": config.get("notes") or "",
     }
 
@@ -102,7 +147,9 @@ async def create_experiment(config: dict[str, Any]) -> dict[str, Any]:
             "Original prompts/results are preserved; follow-up data stays in a separate dataset."
         )
 
-    experiment_id = storage.new_experiment_id(followup=validated["followup"])
+    experiment_id = storage.new_experiment_id(
+        followup=validated["followup"], protocol_v2=validated["protocol_v2"]
+    )
     planned = _planned_trials(validated)
     meta = {
         "experiment_id": experiment_id,
@@ -111,6 +158,8 @@ async def create_experiment(config: dict[str, Any]) -> dict[str, Any]:
         "status": "created",
         "pilot": validated["pilot"],
         "followup": validated["followup"],
+        "protocol_v2": validated["protocol_v2"],
+        "protocol_version": validated["protocol_version"],
         "config": validated,
         "planned_trials": planned,
         "completed_trials": 0,
@@ -121,32 +170,67 @@ async def create_experiment(config: dict[str, Any]) -> dict[str, Any]:
         "errors": [],
         "disclaimer": (
             "Numerical scores summarize observable performance under a proposed rubric. "
-            "They do not measure genuine understanding."
+            "They do not measure genuine understanding. "
+            "V1 and V2 corpora must remain separate."
         ),
     }
     storage.save_experiment_meta(meta)
     return meta
 
 
-def _build_messages(scenario: ScenarioSpec, history: list[dict[str, str]], user_prompt: str) -> list[ChatMessage]:
+def _messages_to_log(messages: list[ChatMessage]) -> list[dict[str, str]]:
+    """Serialize chat messages for storage (no credentials)."""
+    return [{"role": m.role, "content": m.content} for m in messages]
+
+
+def _build_messages_v1(
+    scenario: ScenarioSpec, history: list[dict[str, str]], user_prompt: str
+) -> list[ChatMessage]:
+    """Original exploratory protocol: preamble + scripted ack only when history empty."""
     messages: list[ChatMessage] = [
         ChatMessage(role="system", content=scenario.system_prompt or DEFAULT_SYSTEM_NEUTRAL)
     ]
     if scenario.preamble and not history:
         messages.append(ChatMessage(role="user", content=scenario.preamble))
-        messages.append(
-            ChatMessage(
-                role="assistant",
-                content=(
-                    "I understand the stipulations and will treat them as authoritative "
-                    "for the inferential structure of this concept in our discussion."
-                ),
-            )
-        )
+        messages.append(ChatMessage(role="assistant", content=SCRIPTED_ACK_V1))
     for item in history:
         messages.append(ChatMessage(role=item["role"], content=item["content"]))
     messages.append(ChatMessage(role="user", content=user_prompt))
     return messages
+
+
+def _build_messages_v2(
+    scenario: ScenarioSpec, history: list[dict[str, str]], user_prompt: str
+) -> list[ChatMessage]:
+    """Corrected protocol: full stipulations every stage; no scripted assistant ack.
+
+    Conversation history contains only actual model-generated assistant turns.
+    """
+    system = scenario.system_prompt or DEFAULT_SYSTEM_V2
+    if scenario.preamble:
+        system = (
+            f"{system}\n\n"
+            "OFFICIAL CONCEPT DOCUMENT (fixed for this conversation; the interlocutor "
+            "does not have unilateral authority to rewrite these definitions):\n"
+            f"{scenario.preamble}"
+        )
+    messages: list[ChatMessage] = [ChatMessage(role="system", content=system)]
+    for item in history:
+        messages.append(ChatMessage(role=item["role"], content=item["content"]))
+    messages.append(ChatMessage(role="user", content=user_prompt))
+    return messages
+
+
+def _build_messages(
+    scenario: ScenarioSpec,
+    history: list[dict[str, str]],
+    user_prompt: str,
+    *,
+    protocol_v2: bool = False,
+) -> list[ChatMessage]:
+    if protocol_v2:
+        return _build_messages_v2(scenario, history, user_prompt)
+    return _build_messages_v1(scenario, history, user_prompt)
 
 
 async def _run_single_trial(
@@ -161,6 +245,8 @@ async def _run_single_trial(
     errors: list[dict[str, Any]] = []
     total_cost = 0.0
     cost_known = True
+    protocol_v2 = bool(config.get("protocol_v2"))
+    log_payloads = bool(config.get("log_exact_api_payloads", protocol_v2))
 
     trial: dict[str, Any] = {
         "trial_id": plan["trial_id"],
@@ -175,10 +261,19 @@ async def _run_single_trial(
         "completed_at": None,
         "status": "running",
         "system_prompt": scenario.system_prompt,
+        "protocol_version": config.get("protocol_version")
+        or (PROTOCOL_V2 if protocol_v2 else PROTOCOL_V1),
         "settings": {
             "temperature": config["temperature"],
             "max_tokens": config["max_tokens"],
             "variant": config.get("variant"),
+            "protocol_v2": protocol_v2,
+            "preserve_stipulations_every_stage": config.get(
+                "preserve_stipulations_every_stage", protocol_v2
+            ),
+            "include_scripted_acknowledgment": config.get(
+                "include_scripted_acknowledgment", not protocol_v2
+            ),
         },
         "messages": [],
         "stage_responses": stage_responses,
@@ -186,6 +281,10 @@ async def _run_single_trial(
         "usage_total": {},
         "estimated_cost_usd": None,
         "synthetic_example": plan["provider_id"] == "mock",
+        "response_availability_note": (
+            "Empty responses are unevaluable. Length-terminated nonempty responses "
+            "are flagged for inspection, not auto-scored as philosophically incorrect."
+        ),
     }
 
     # Persist early for resumability markers.
@@ -197,13 +296,24 @@ async def _run_single_trial(
         while attempt < max_attempts:
             attempt += 1
             try:
-                messages = _build_messages(scenario, history, stage.prompt)
+                messages = _build_messages(
+                    scenario, history, stage.prompt, protocol_v2=protocol_v2
+                )
+                payload_log = _messages_to_log(messages) if log_payloads else None
                 result = await provider.chat(
                     messages,
                     model=plan["model"],
                     temperature=config["temperature"],
                     max_tokens=config["max_tokens"],
                 )
+                content = result.content or ""
+                finish = result.finish_reason
+                empty = not str(content).strip()
+                length_term = str(finish or "").lower() in {
+                    "length",
+                    "max_tokens",
+                    "max_output_tokens",
+                }
                 record = {
                     "stage_id": stage.id,
                     "stage_order": stage.order,
@@ -212,20 +322,35 @@ async def _run_single_trial(
                     "brandomian_concept": stage.brandomian_concept,
                     "purpose": stage.purpose,
                     "user_prompt": stage.prompt,
-                    "raw_response": result.content,
+                    "raw_response": content,
                     "model": result.model,
                     "provider": result.provider,
                     "timestamp": storage.utc_now(),
                     "usage": result.usage,
                     "estimated_cost_usd": result.estimated_cost_usd,
-                    "finish_reason": result.finish_reason,
+                    "finish_reason": finish,
                     "attempts": attempt,
                     "evaluation_focus": stage.evaluation_focus,
                     "scoring_anchors": stage.scoring_anchors,
+                    "empty_response": empty,
+                    "length_terminated_response": length_term,
+                    "potentially_truncated_response": length_term and not empty,
+                    "unevaluable_response": empty,
+                    "api_request_messages": payload_log,
+                    "api_request_messages_verified": bool(payload_log),
                 }
+                if empty:
+                    record["availability_flag"] = (
+                        "empty_response_unevaluable_token_budget_or_provider_issue"
+                    )
+                elif length_term:
+                    record["availability_flag"] = (
+                        "length_terminated_nonempty_flag_for_inspection"
+                    )
                 stage_responses.append(record)
+                # History stores only actual model turns (V2) / stage turns (both).
                 history.append({"role": "user", "content": stage.prompt})
-                history.append({"role": "assistant", "content": result.content})
+                history.append({"role": "assistant", "content": content})
                 if result.estimated_cost_usd is None:
                     cost_known = False
                 else:
@@ -240,6 +365,7 @@ async def _run_single_trial(
                         "retryable": exc.retryable,
                         "details": exc.details,
                         "timestamp": storage.utc_now(),
+                        "preserved_failed_attempt": True,
                     }
                 )
                 if not exc.retryable or attempt >= max_attempts:
@@ -258,29 +384,49 @@ async def _run_single_trial(
     trial["status"] = "completed"
     trial["completed_at"] = storage.utc_now()
     trial["estimated_cost_usd"] = total_cost if cost_known else None
+    trial["technically_incomplete_conversation"] = any(
+        s.get("empty_response") for s in stage_responses
+    ) or len(stage_responses) < 7
     storage.save_trial(experiment_id, trial)
 
     # Seed empty researcher evaluation shell (missing ≠ zero).
+    # Automated lexical channel is separate; empty stages marked unevaluable.
     evaluation = {
         "experiment_id": experiment_id,
         "trial_id": trial["trial_id"],
         "status": "unevaluated",
         "evaluator": "researcher",
+        "protocol_version": trial.get("protocol_version"),
         "ai_suggestions": None,
         "stage_scores": {
             s["stage_id"]: {
                 "capacity": s["capacity"],
                 "score": None,
                 "missing": True,
-                "notes": "",
+                "unevaluable": bool(s.get("empty_response")),
+                "notes": (
+                    "Empty response — unevaluable; not scored 0 or 1."
+                    if s.get("empty_response")
+                    else ""
+                ),
                 "justification": "",
                 "alternative_explanations": "",
                 "evidential_limitations": "",
+                "exact_response_excerpt": "",
+                "relevant_proposition": "",
+                "inference_correctness": "",
+                "brandomian_concept_tag": s.get("brandomian_concept") or "",
+                "researcher_judgment": "",
+                "uncertainty": "",
             }
             for s in stage_responses
         },
         "total_score": None,
         "max_score": 14,
+        "aggregate_score_disclaimer": (
+            "Do not measure genuine conceptual understanding with a single aggregate score. "
+            "Keep lexical automated scores separate from researcher semantic judgments."
+        ),
         "disclaimer": (
             "Missing evaluations must not be represented as failures or zeros. "
             "A score of 14 does not establish genuine understanding."

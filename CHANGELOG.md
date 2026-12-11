@@ -1,5 +1,29 @@
 # Changelog
 
+## 2026-03-11 — INCE V1 freeze + V2 methodological revision
+
+### Added
+
+- Response-availability accounting (empty / length-terminated / evaluable / unevaluable / incomplete)
+- `research_evidence/statistics/response_availability_audit.*` reproducing independent-review model table
+- Evaluator failure cases A–E (AI-assisted review observations)
+- Revised researcher-assessment framework (semantic fields; separate from lexical V1)
+- INCE V2 corrected protocol runner (stipulation preservation, no scripted ack, payload logging)
+- Scenarios `copper_familiar_v2`, `velin_novel_v2`
+- Separate `ince_v2` / `ince_v2_pilot` storage roots
+- Philosophical evidence matrix, research development record, professor overview
+- Minimal V2 run proposal (awaiting paid approval)
+- Regression tests for empty scoring, V1/V2 message building, corpus separation
+
+### Preserved
+
+- Full V1 corpus (38/266) and original lexical evaluations unmodified
+
+### Notes
+
+- No new paid experiments in this update
+- DeepSeek/Qwen lexical lows treated as token-budget confounded, not conceptual ranking
+
 ## 2026-03-11 — Public research evidence package
 
 ### Added

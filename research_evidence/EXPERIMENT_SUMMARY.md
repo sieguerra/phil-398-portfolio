@@ -1,20 +1,38 @@
 # Experiment summary
 
-## Verified observations
+## Corpus designation
+
+**INCE V1 — Original Exploratory Protocol** is frozen. See `protocol_revisions/INCE_V1_FREEZE.md`.
+
+## Verified observations (from stored files)
 
 - Core real completed conversations: **38**
-- Core real stage responses: **266**
+- Core recorded stage responses: **266**
+- Empty responses: **49**
+- Length-terminated responses: **66** (overlap with empty: **49**; nonempty truncated: **17**)
+- Evaluable (nonempty) stage responses: **217**
+- Unevaluable (empty) stage responses: **49**
 - Count check vs previously reported 38/266: **True**
+- Independent-review model table reproduced: **True** (`statistics/response_availability_audit.md`)
 
-## Preliminary automated assessments
+## Preliminary automated assessments (lexical only)
 
-- Automated total-score mean (core): 11.842105263157896
+- Automated total-score mean (core, historical lexical): ~11.84
 - Researcher-confirmed totals available: n=0
+- **Warning:** Empty responses were historically awarded mid-scale lexical points (e.g. DeepSeek 7/14 with seven empty stages). Under revised accounting those stages are **unevaluable**, not philosophical scores.
+- DeepSeek/Qwen low lexical totals are substantially confounded by token-budget/empty outputs — **not** evidence of inferior conceptual understanding.
+
+## INCE V2
+
+Corrected protocol implemented in code/scenarios. **No paid V2 results yet** (awaiting approval). Proposal: `protocol_revisions/V2_MINIMAL_RUN_PROPOSAL.md`.
 
 ## Do not conclude
 
 These data do not establish that LLMs understand or do not understand language.
 
-## Key methodological issues
+## Key methodological issues (V1)
 
-The runner includes scenario.preamble (stipulations) and a scripted assistant acknowledgment only on the first API call when history is empty. Subsequent stages receive system prompt + prior stage turns + current prompt, without re-sending the original stipulation block.
+1. Novel-concept preamble + scripted acknowledgment only on first API call.
+2. Lexical heuristic ≠ semantic assessment (see `methodology/EVALUATOR_FAILURE_CASES.md`).
+3. Guided prompting; unmatched challenge propositions; authority ambiguity over fictional concepts.
+4. Completed stage records ≠ substantive evaluable answers.

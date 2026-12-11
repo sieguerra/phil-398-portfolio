@@ -13,6 +13,9 @@ This document records AI assistance in **software implementation and experimenta
 - Validation/analysis tooling (blind evaluation UI, audit, explorer, notebook blanks)
 - Generation of the public `research_evidence/` export package and independent-review report scaffolding
 - Identification/documentation of methodological issues (including stage-1-only preamble injection and scripted acknowledgment) during AI-assisted technical review
+- Independent-review findings on lexical false credits, empty/length-terminated confounds, non-entailment/negation errors, and evaluator failure cases A–E
+- Implementation of INCE V2 corrected protocol, response-availability accounting, evidence-matrix/development docs, and regression tests
+- Drafting of the minimal V2 paid-run proposal (execution gated on explicit researcher approval)
 
 ## Not delegated to AI (researcher responsibility)
 

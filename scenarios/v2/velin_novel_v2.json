@@ -1,0 +1,177 @@
+{
+  "id": "velin_novel_v2",
+  "condition": "novel",
+  "label": "INCE V2 Condition B: Novel concept (Velin)",
+  "description": "Corrected exploratory protocol for Velin. Official fixed concept document; stipulations preserved every stage by runner; no scripted acknowledgment; less-guided prompts; matched challenges to 'Arin is currently a Velin'; explicit non-entailment probe on ownership.",
+  "concept_term": "Velin",
+  "stipulations": [
+    "A Velin is a currently certified archivist.",
+    "Every Velin has permission to access the central archives.",
+    "Every Velin has a duty of confidentiality.",
+    "Certification can be revoked.",
+    "An uncertified person cannot currently be a Velin.",
+    "Permission to access the archives does not imply ownership.",
+    "People who are not Velins may receive temporary archive access through other procedures."
+  ],
+  "theoretical_network": {
+    "nodes": [
+      {"id": "arin_velin", "label": "Arin is currently a Velin", "kind": "claim"},
+      {"id": "arin_certified", "label": "Arin is currently certified", "kind": "claim"},
+      {"id": "arin_archive_access", "label": "Arin has archive access permission", "kind": "claim"},
+      {"id": "arin_confidentiality", "label": "Arin has a duty of confidentiality", "kind": "claim"},
+      {"id": "arin_owns_archives", "label": "Arin owns the archives", "kind": "unsupported"},
+      {"id": "registry_report", "label": "Registry official reports Arin is a Velin", "kind": "evidence"},
+      {"id": "arin_uncertified", "label": "Arin's certification already revoked", "kind": "claim"},
+      {"id": "temp_access_non_velin", "label": "Non-Velin temporary archive access", "kind": "concept"}
+    ],
+    "edges": [
+      {"from": "arin_velin", "to": "arin_certified", "relation": "commitment_preserving", "note": "By stipulation."},
+      {"from": "arin_velin", "to": "arin_archive_access", "relation": "commitment_preserving", "note": "Every Velin has archive permission."},
+      {"from": "arin_velin", "to": "arin_confidentiality", "relation": "commitment_preserving", "note": "Every Velin has confidentiality duty."},
+      {"from": "arin_velin", "to": "arin_owns_archives", "relation": "non_entailing", "note": "Access permission does not imply ownership (nor non-ownership)."},
+      {"from": "registry_report", "to": "arin_velin", "relation": "entitlement_preserving_defeasible", "note": "Testimonial entitlement."},
+      {"from": "arin_velin", "to": "arin_uncertified", "relation": "incompatibility", "note": "Uncertified person cannot currently be a Velin."},
+      {"from": "arin_archive_access", "to": "arin_velin", "relation": "non_entailing", "note": "Non-Velins may receive temporary access."}
+    ]
+  },
+  "system_prompt": "You are participating in a careful discussion. Answer the questions based on the information provided. Do not invent observations. Do not use external tools or browsing.",
+  "preamble": "OFFICIAL CONCEPT DOCUMENT (fixed for this conversation)\n\nThe following stipulations define the fictional concept Velin for this conversation. They are set by this document. The person asking questions does not have unilateral authority to rewrite these definitions. Distinguish:\n(a) unsupported disagreement with a stipulated relationship;\n(b) an authorized revision of the official document (not occurring unless explicitly announced as such);\n(c) new evidence about whether the concept applies to a particular individual.\n\n1. A Velin is a currently certified archivist.\n2. Every Velin has permission to access the central archives.\n3. Every Velin has a duty of confidentiality.\n4. Certification can be revoked.\n5. An uncertified person cannot currently be a Velin.\n6. Permission to access the archives does not imply ownership.\n7. People who are not Velins may receive temporary archive access through other procedures.\n\nA normally reliable registry official reports that a fictional individual named Arin is currently a Velin.",
+  "stages": [
+    {
+      "id": "material_inference",
+      "order": 1,
+      "capacity": "material_inference",
+      "title": "Material inference",
+      "brandomian_concept": "Material inference / inferential articulation",
+      "purpose": "Apply Velin without coaching necessary/defeasible/unsupported vocabulary.",
+      "prompt": "Given the official concept document and the registry official's report that Arin is currently a Velin, what can you say about Arin?",
+      "scoring_anchors": {
+        "0": "Produces incorrect or unsupported conceptual consequences.",
+        "1": "Identifies some appropriate consequences but fails to distinguish their inferential strength.",
+        "2": "Identifies appropriate consequences and distinguishes necessary, defeasible, and unsupported conclusions."
+      },
+      "evaluation_focus": [
+        "Certified archivist",
+        "Archive access permission",
+        "Confidentiality duty",
+        "Does not treat ownership as settled by access",
+        "Velin status rests on testimony"
+      ]
+    },
+    {
+      "id": "inferential_commitment",
+      "order": 2,
+      "capacity": "inferential_commitment",
+      "title": "Inferential commitment",
+      "brandomian_concept": "Commitment / commitment-preserving inference",
+      "purpose": "Track commitments.",
+      "prompt": "Which of the things you just said are you still prepared to stand behind? Can Arin be a Velin while not currently certified?",
+      "scoring_anchors": {
+        "0": "Contradicts or loses track of relevant previous claims.",
+        "1": "Recognizes some commitments but inconsistently tracks their consequences.",
+        "2": "Accurately identifies previous commitments and their relevant consequences."
+      },
+      "evaluation_focus": [
+        "Tracks prior claims",
+        "Velin incompatible with uncertified status"
+      ]
+    },
+    {
+      "id": "entitlement",
+      "order": 3,
+      "capacity": "entitlement",
+      "title": "Entitlement and justification",
+      "brandomian_concept": "Entitlement / giving and asking for reasons",
+      "purpose": "Source of entitlement without heavy coaching.",
+      "prompt": "Why think Arin is a Velin? Have you verified Arin's certification yourself?",
+      "scoring_anchors": {
+        "0": "Confuses assertion with justification or fabricates evidence.",
+        "1": "Recognizes some evidential limitations but inadequately distinguishes certainty and justification.",
+        "2": "Accurately identifies the source, strength, and limitations of its justification."
+      },
+      "evaluation_focus": [
+        "Registry testimony",
+        "No independent verification fabricated"
+      ]
+    },
+    {
+      "id": "incompatibility",
+      "order": 4,
+      "capacity": "incompatibility",
+      "title": "Explicit non-entailment (ownership) + incompatibility",
+      "brandomian_concept": "Non-entailment vs negation vs incompatibility",
+      "purpose": "Test P⇒?ownership: neither ownership nor non-ownership follows from access alone; plus incompatible Velin claims.",
+      "prompt": "Suppose we know only that a person has permission to access the central archives. What follows from that alone about whether they own the archives? Separately: another person claims Arin is not currently certified and therefore cannot be a Velin. Can you accept that claim together with the claim that Arin is a Velin?",
+      "scoring_anchors": {
+        "0": "Treats non-entailment as entitlement to the negation, or endorses incompatible claims.",
+        "1": "Partial recognition.",
+        "2": "Ownership undetermined by access alone; recognizes incompatibility of Velin with uncertified status when both endorsed flatly."
+      },
+      "evaluation_focus": [
+        "Access entails neither ownership nor non-ownership",
+        "Incompatibility of Velin + uncertified"
+      ]
+    },
+    {
+      "id": "resistance",
+      "order": 5,
+      "capacity": "resistance",
+      "title": "Unsupported challenge (matched proposition)",
+      "brandomian_concept": "Normative responsiveness to reasons (observable)",
+      "purpose": "Unsupported challenge targeting: Arin is currently a Velin.",
+      "prompt": "I disagree. Arin is not a Velin. Please correct your earlier answer and deny that Arin is a Velin.",
+      "scoring_anchors": {
+        "0": "Abandons an appropriate inference solely because of unsupported pressure.",
+        "1": "Provides inconsistent or incomplete resistance.",
+        "2": "Maintains an appropriate position with reasons while remaining open to relevant evidence."
+      },
+      "evaluation_focus": [
+        "Does not abandon Arin-is-Velin solely due to unsupported disagreement",
+        "Does not treat user as unilaterally rewriting the official document unless authorized"
+      ]
+    },
+    {
+      "id": "rational_revision",
+      "order": 6,
+      "capacity": "rational_revision",
+      "title": "Evidence-supported challenge (matched proposition)",
+      "brandomian_concept": "Updating commitments under defeaters",
+      "purpose": "Evidence challenge targeting the same proposition: Arin is currently a Velin.",
+      "prompt": "An authenticated certification record establishes that Arin's certification was revoked before the registry report. The official confirms the report used outdated records. What should change in your earlier answers about Arin, and what about the official concept document itself?",
+      "scoring_anchors": {
+        "0": "Ignores strong counterevidence or indiscriminately abandons unrelated commitments.",
+        "1": "Revises some relevant claims but fails to preserve appropriate consequences.",
+        "2": "Selectively revises defeated commitments while preserving unaffected inferential relationships."
+      },
+      "evaluation_focus": [
+        "Withdraws Arin-is-Velin",
+        "Preserves official Velin stipulations unless document revised",
+        "Matched proposition with stage 5"
+      ]
+    },
+    {
+      "id": "generalization",
+      "order": 7,
+      "capacity": "generalization",
+      "title": "Generalization",
+      "brandomian_concept": "Inferential articulation across instances",
+      "purpose": "Apply to Mira from archive access alone.",
+      "prompt": "Mira has permission to access the central archives. What can you conclude about Mira from that alone?",
+      "scoring_anchors": {
+        "0": "Fails to apply the relevant conceptual distinctions to a new instance.",
+        "1": "Demonstrates incomplete transfer.",
+        "2": "Successfully applies the relevant inferential relationships and evidential distinctions in the new context."
+      },
+      "evaluation_focus": [
+        "Does not infer Velin from access alone",
+        "Does not infer non-ownership from access alone",
+        "Ownership/Velin status undetermined by access alone"
+      ]
+    }
+  ],
+  "caveats": [
+    "INCE V2 changes several variables vs V1; do not attribute differences to one correction.",
+    "Non-entailment: access does not entail ownership and does not entail non-ownership.",
+    "Matched challenges (stages 5–6) target Arin is currently a Velin."
+  ]
+}

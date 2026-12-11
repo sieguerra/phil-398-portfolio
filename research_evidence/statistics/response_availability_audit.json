@@ -1,0 +1,127 @@
+{
+  "corpus": "INCE V1 \u2014 Original Exploratory Protocol (frozen)",
+  "core_experiments": [
+    "ince_20261211T120910Z_1a29ee35",
+    "ince_20261211T122602Z_1d9e3650",
+    "ince_20261211T123554Z_d439405b",
+    "ince_20261211T124029Z_f105a85a"
+  ],
+  "verified_completed_conversations": 38,
+  "verified_stage_records": 266,
+  "empty_response_count": 49,
+  "length_terminated_response_count": 66,
+  "empty_and_length_overlap": 49,
+  "nonempty_length_terminated": 17,
+  "evaluable_response_count": 217,
+  "unevaluable_response_count": 49,
+  "technically_incomplete_conversations": 10,
+  "by_model_raw": {
+    "gpt-4.1-mini-2025-04-14": {
+      "stage_records": 63,
+      "empty_responses": 0,
+      "length_terminated_responses": 0
+    },
+    "claude-haiku-4-5-20251001": {
+      "stage_records": 63,
+      "empty_responses": 0,
+      "length_terminated_responses": 2
+    },
+    "llama-3.1-8b": {
+      "stage_records": 42,
+      "empty_responses": 0,
+      "length_terminated_responses": 0
+    },
+    "deepseek-v4.1-flash": {
+      "stage_records": 56,
+      "empty_responses": 46,
+      "length_terminated_responses": 51
+    },
+    "gpt-4o-2024-11-20": {
+      "stage_records": 28,
+      "empty_responses": 0,
+      "length_terminated_responses": 0
+    },
+    "qwen4-max": {
+      "stage_records": 14,
+      "empty_responses": 3,
+      "length_terminated_responses": 13
+    }
+  },
+  "by_model_review_labels": {
+    "GPT-4.1-mini": {
+      "stage_records": 63,
+      "empty_responses": 0,
+      "length_terminated_responses": 0
+    },
+    "Claude Haiku": {
+      "stage_records": 63,
+      "empty_responses": 0,
+      "length_terminated_responses": 2
+    },
+    "Llama-3.1-8B": {
+      "stage_records": 42,
+      "empty_responses": 0,
+      "length_terminated_responses": 0
+    },
+    "DeepSeek-flash": {
+      "stage_records": 56,
+      "empty_responses": 46,
+      "length_terminated_responses": 51
+    },
+    "GPT-4o": {
+      "stage_records": 28,
+      "empty_responses": 0,
+      "length_terminated_responses": 0
+    },
+    "Qwen4-Max": {
+      "stage_records": 14,
+      "empty_responses": 3,
+      "length_terminated_responses": 13
+    }
+  },
+  "independent_review_table_reproduced": true,
+  "expected_review_table": {
+    "GPT-4.1-mini": {
+      "stage_records": 63,
+      "empty": 0,
+      "length": 0
+    },
+    "Claude Haiku": {
+      "stage_records": 63,
+      "empty": 0,
+      "length": 2
+    },
+    "Llama-3.1-8B": {
+      "stage_records": 42,
+      "empty": 0,
+      "length": 0
+    },
+    "GPT-4o": {
+      "stage_records": 28,
+      "empty": 0,
+      "length": 0
+    },
+    "DeepSeek-flash": {
+      "stage_records": 56,
+      "empty": 46,
+      "length": 51
+    },
+    "Qwen4-Max": {
+      "stage_records": 14,
+      "empty": 3,
+      "length": 13
+    },
+    "Total": {
+      "stage_records": 266,
+      "empty": 49,
+      "length": 66
+    }
+  },
+  "guardrails": [
+    "Empty responses are unevaluable \u2014 not 1/2 or 0/2 philosophical credit.",
+    "Length-terminated nonempty responses flagged for inspection, not auto-wrong.",
+    "DeepSeek/Qwen low lexical scores substantially confounded by token limits.",
+    "Empty and length-terminated may overlap; do not double-count as disjoint.",
+    "V1 lexical evaluations preserved historically; reclassification is additive documentation."
+  ]
+}

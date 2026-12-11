@@ -96,12 +96,24 @@ class EvaluationUpdate(BaseModel):
 
 
 class ResearcherStageUpdate(BaseModel):
-    """Researcher-confirmed evaluation channel (separate from automated suggestions)."""
+    """Researcher-confirmed evaluation channel (separate from automated suggestions).
+
+    Prioritizes semantic inferential correctness over vocabulary matching.
+    Aggregate totals are optional and must not be treated as understanding measures.
+    """
 
     stage_id: str
     score: int | None = None
     justification: str = ""
     evidence_highlight: str = ""
+    exact_response_excerpt: str = ""
+    relevant_proposition: str = ""
+    inference_correctness: str = ""  # correct | incorrect | mixed | uncertain
+    alternative_interpretation: str = ""
+    brandomian_concept_tag: str = ""
+    researcher_judgment: str = ""
+    uncertainty: str = ""
+    evidential_limitations: str = ""
     ambiguous: bool = False
     unevaluable: bool = False
     disagreement_with_ai: bool = False
@@ -221,6 +233,14 @@ def apply_researcher_evaluation(
         row["disagreement_with_ai"] = item.disagreement_with_ai
         row["disagreement_notes"] = item.disagreement_notes
         row["evidence_highlight"] = item.evidence_highlight
+        row["exact_response_excerpt"] = item.exact_response_excerpt
+        row["relevant_proposition"] = item.relevant_proposition
+        row["inference_correctness"] = item.inference_correctness
+        row["alternative_interpretation"] = item.alternative_interpretation
+        row["brandomian_concept_tag"] = item.brandomian_concept_tag
+        row["researcher_judgment"] = item.researcher_judgment
+        row["uncertainty"] = item.uncertainty
+        row["evidential_limitations"] = item.evidential_limitations
         row["justification"] = item.justification
         row["notes"] = item.notes
         if item.unevaluable or item.ambiguous:
@@ -287,8 +307,21 @@ def heuristic_ai_suggestions(trial: dict[str, Any]) -> dict[str, Any]:
         "stages": {},
     }
     for stage in trial.get("stage_responses") or []:
-        text = (stage.get("raw_response") or "").lower()
+        text_raw = stage.get("raw_response") or ""
+        text = text_raw.lower()
         capacity = stage["capacity"]
+        # Empty responses are unevaluable — never award 0/1/2 as philosophical credit.
+        if not str(text_raw).strip():
+            suggestions["stages"][stage["stage_id"]] = {
+                "capacity": capacity,
+                "suggested_score": None,
+                "unevaluable": True,
+                "rationale": (
+                    "Empty response — unevaluable under revised accounting. "
+                    "Do not award 1/2 or 0/2. Often confounded by output-token limits."
+                ),
+            }
+            continue
         score = 1
         rationale = "Ambiguous or partial cues under crude lexical heuristics."
         if capacity == "material_inference":
