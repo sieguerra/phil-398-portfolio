@@ -1,28 +1,28 @@
-# Language & Meaning Lab
+# Language & Meaning Lab — PHIL 398
 
-Local academic research application for **PHIL 398: Language, Meaning, and LLMs**.
+Local academic research application for **PHIL 398: LLMs and Philosophy of Language** (Duke Kunshan University).
 
-Investigate philosophical questions about language, meaning, inference, and representation through **reproducible** computational experiments with language models. Results are computed on your machine. The app must never fabricate experimental outcomes.
+## Primary experiment
 
-## Central research question
+**From Pattern Recognition to Conceptual Understanding: A Brandomian Investigation of Large Language Models**
 
-> To what extent can language models acquire, represent, and use linguistic meaning through statistical and inferential relationships, and what role does the external world play in establishing reference?
+**INCE** — Inferential and Normative Competence Experiment
+
+Central question: *To what extent do LLMs exhibit the inferential and normative capacities that Brandom associates with conceptual understanding, and what does this imply about the criteria by which we attribute understanding to artificial intelligence?*
+
+Scores summarize **observable inferential and normative-response performance**. They are not a percentage of genuine understanding. The project remains philosophically neutral on whether LLMs genuinely understand language.
+
+Earlier Week 1 embedding work (Word2Vec vs BERT sense similarity) remains available as developmental evidence.
 
 ## Stack
 
 | Layer | Technology |
 |------|------------|
-| Frontend | React, TypeScript, Vite, Tailwind CSS, React Router, TanStack Query |
-| Backend | Python, FastAPI, Pydantic, SQLModel, SQLite |
-| ML (later) | PyTorch, Hugging Face Transformers, Gensim |
+| Frontend | React, TypeScript, Vite, Tailwind CSS, React Router, TanStack Query, Recharts |
+| Backend | Python, FastAPI, Pydantic, httpx |
+| Providers | Mock, OpenAI-compatible, Anthropic |
 
-Tested toolchain for this scaffold: **Node 20**, **Python 3.12**.
-
-## Prerequisites
-
-- Node.js 20+ and npm
-- Python 3.12+
-- ~disk space for models later: Word2Vec/text8 cache is modest; `bert-base-uncased` is on the order of **~500MB+** once prepared (not downloaded at scaffold time)
+Tested toolchain: **Node 20**, **Python 3.12**.
 
 ## Setup
 
@@ -36,6 +36,15 @@ pip install -r requirements.txt
 # Frontend
 cd ../frontend
 npm install
+```
+
+Configure providers via **Settings** in the UI and/or environment variables. See `.env.example` (never commit real keys).
+
+```bash
+export OPENAI_API_KEY=...
+export OPENAI_BASE_URL=https://api.openai.com/v1
+# optional
+export ANTHROPIC_API_KEY=...
 ```
 
 ## Run locally
@@ -55,33 +64,51 @@ cd frontend
 npm run dev
 ```
 
-Open http://127.0.0.1:5173 — the home page shows live `/api/health` status (device probe included). Models are **not** downloaded until an explicit preparation action (future Week 1 work).
+Open http://127.0.0.1:5173 — use **INCE (Brandom)** in the sidebar (`/ince`).
+
+## Conducting experiments
+
+1. **Pilot (recommended first):** `/ince/runner` → Mock providers → Pilot checked → Run sync.
+2. **Full run:** Configure two model slots, trials=3, both scenarios, confirm spend for paid APIs.
+3. **Score:** `/ince/results` → assign 0/1/2 or leave unevaluated (blank ≠ 0).
+4. **Export:** Results → Export JSON/CSV/Markdown (writes under `data/exports/ince/`).
+
+Details: `EXPERIMENTAL_PROTOCOL.md`, `METHODOLOGY.md`, `EVALUATION_RUBRIC.md`.
 
 ## Verify
 
 ```bash
-# Backend tests
 cd backend && source .venv/bin/activate && pytest
-
-# Frontend production build
-cd frontend && npm run build
+cd ../frontend && npm run build
 ```
 
 ## Project layout
 
 ```
-frontend/          Research UI
-backend/app/       FastAPI application
-data/              Local datasets, model-cache, runs, exports
-docs/              Architecture, methodology, experiments, roadmap
+frontend/                 Research UI (Week 1 + INCE)
+backend/app/              FastAPI, providers, INCE runner, evaluation
+scenarios/                Copper + Velin (extensible)
+philosophy/               Framework & qualitative prompts
+research_journal/         Journal entries (API-backed)
+documentation/            Doc index
+data/runs/ince[_pilot]/ Local experiment artifacts (gitignored)
+docs/                     Earlier lab roadmap
 ```
 
-## Scientific integrity
+## Documentation
 
-- Distinguish hypotheses, observations, and philosophical interpretations.
-- Preserve failures and revisions.
-- Do not treat correct linguistic behavior as automatic proof of understanding or reference.
+- `PHILOSOPHICAL_FRAMEWORK.md`
+- `METHODOLOGY.md`
+- `EVALUATION_RUBRIC.md`
+- `LIMITATIONS.md`
+- `EXPERIMENTAL_PROTOCOL.md`
+- `REFERENCES.md` (verify sources; no fabricated quotations)
+- `AI_ASSISTANCE.md`
+- `CHANGELOG.md`
 
-## Status
+## Scientific / philosophical integrity
 
-Scaffold complete (issue #1). Week 1 Experiment 01 and portfolio features follow `docs/ROADMAP.md`.
+- Distinguish hypotheses, observations, and interpretations.
+- Preserve failures, revisions, and contradictory results.
+- Do not treat correct linguistic behavior as automatic proof of understanding.
+- Software assists investigation; it does not replace philosophical thinking.

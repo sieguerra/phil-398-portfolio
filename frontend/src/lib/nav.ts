@@ -9,6 +9,7 @@ import {
   Library,
   ListChecks,
   NotebookPen,
+  Scale,
   Settings,
 } from 'lucide-react'
 
@@ -31,6 +32,7 @@ export const WEEK_TOPICS: Record<number, string> = {
 
 export const primaryNav: NavItem[] = [
   { label: 'Home', to: '/', icon: House, title: 'Home' },
+  { label: 'INCE (Brandom)', to: '/ince', icon: Scale, title: 'INCE Brandom experiment' },
   { label: 'Week 1 study', to: '/weeks/1', icon: FlaskConical, title: 'Week 1 study' },
   { label: 'Sentences', to: '/datasets', icon: ListChecks, title: 'Test sentences' },
   { label: 'Notebook', to: '/notebook', icon: NotebookPen, title: 'Notebook' },

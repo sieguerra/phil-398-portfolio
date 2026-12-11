@@ -150,6 +150,19 @@ export function DashboardPage() {
 
   return (
     <div className="mx-auto max-w-2xl space-y-10 pt-4">
+      <aside className="rounded-2xl border border-[var(--accent)]/30 bg-[var(--accent-soft)] px-5 py-4">
+        <p className="m-0 text-sm font-medium text-[var(--accent)]">Primary experiment</p>
+        <p className="mt-1 mb-2 font-serif text-xl">INCE — Brandomian inferential competence</p>
+        <p className="m-0 text-sm text-[var(--muted)]">
+          Multi-turn investigation of observable inferential and normative-response capacities.
+          Week 1 embedding study remains available below as earlier developmental work.
+        </p>
+        <Link to="/ince" className={`${primaryBtn} mt-3`}>
+          Open INCE workspace
+          <ArrowRight className="h-4 w-4" />
+        </Link>
+      </aside>
+
       <header className="space-y-4">
         <p className="m-0 text-sm font-medium text-[var(--accent)]">Week 1 study</p>
         <h1 className="m-0 font-serif text-4xl leading-tight font-normal tracking-tight sm:text-[2.75rem]">

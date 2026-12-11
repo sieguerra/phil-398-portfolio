@@ -1,6 +1,15 @@
 import { QueryClient, QueryClientProvider } from '@tanstack/react-query'
 import { BrowserRouter, Navigate, Route, Routes } from 'react-router-dom'
 import { DatasetTable } from './features/datasets/DatasetTable'
+import { InceArchitecture } from './features/ince/InceArchitecture'
+import { InceCommitments } from './features/ince/InceCommitments'
+import { InceInterpretation } from './features/ince/InceInterpretation'
+import { InceJournal } from './features/ince/InceJournal'
+import { InceNetwork } from './features/ince/InceNetwork'
+import { InceOverview } from './features/ince/InceOverview'
+import { InceResults } from './features/ince/InceResults'
+import { InceRunner } from './features/ince/InceRunner'
+import { InceWorkspace } from './features/ince/InceWorkspace'
 import { WeekAnalysis } from './features/week/WeekAnalysis'
 import { WeekDesign } from './features/week/WeekDesign'
 import { WeekNotes } from './features/week/WeekNotes'
@@ -37,6 +46,17 @@ export default function App() {
           <Routes>
             <Route element={<AppLayout />}>
               <Route index element={<DashboardPage />} />
+              <Route path="ince" element={<InceWorkspace />}>
+                <Route index element={<Navigate to="overview" replace />} />
+                <Route path="overview" element={<InceOverview />} />
+                <Route path="runner" element={<InceRunner />} />
+                <Route path="results" element={<InceResults />} />
+                <Route path="network" element={<InceNetwork />} />
+                <Route path="commitments" element={<InceCommitments />} />
+                <Route path="interpretation" element={<InceInterpretation />} />
+                <Route path="journal" element={<InceJournal />} />
+                <Route path="architecture" element={<InceArchitecture />} />
+              </Route>
               <Route path="timeline" element={<TimelinePage />} />
               <Route path="notebook" element={<NotebookPage />} />
               <Route path="weeks/:weekId" element={<WeekWorkspace />}>
