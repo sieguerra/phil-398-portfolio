@@ -50,3 +50,6 @@ data/runs/ince/**
 data/runs/ince_pilot/**
 !data/runs/ince_pilot/.gitkeep
 research_journal/entries.json
+
+data/runs/ince_followup/**
+!data/runs/ince_followup/.gitkeep

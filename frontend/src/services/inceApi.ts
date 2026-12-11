@@ -84,12 +84,14 @@ export function fetchExperiment(id: string) {
   )
 }
 
-export function fetchTrial(experimentId: string, trialId: string) {
+export function fetchTrial(experimentId: string, trialId: string, blind = false) {
+  const q = blind ? '?blind=true' : ''
   return request<{
     trial: Record<string, unknown>
     evaluation: Record<string, unknown> | null
     commitments: Record<string, unknown> | null
-  }>(`/ince/experiments/${experimentId}/trials/${trialId}`)
+    blind?: boolean
+  }>(`/ince/experiments/${experimentId}/trials/${trialId}${q}`)
 }
 
 export function createExperiment(body: Record<string, unknown>) {
@@ -163,4 +165,80 @@ export function createJournalEntry(body: {
 
 export function fetchNormativePrompts() {
   return request<{ questions: string[]; note: string }>('/ince/philosophy/normative-prompts')
+}
+
+export function saveResearcherEvaluation(
+  experimentId: string,
+  trialId: string,
+  body: Record<string, unknown>,
+) {
+  return request(`/ince/experiments/${experimentId}/trials/${trialId}/researcher-evaluation`, {
+    method: 'PUT',
+    body: JSON.stringify(body),
+  })
+}
+
+export function revealTrial(experimentId: string, trialId: string) {
+  return request<Record<string, unknown>>(
+    `/ince/experiments/${experimentId}/trials/${trialId}/reveal`,
+  )
+}
+
+export function fetchAudit(includeSynthetic = false) {
+  return request<Record<string, unknown>>(
+    `/ince/audit?include_synthetic=${includeSynthetic ? 'true' : 'false'}`,
+  )
+}
+
+export function fetchStageAnalysis() {
+  return request<Record<string, unknown>>('/ince/analysis/stages')
+}
+
+export function fetchExplorer(params: Record<string, string | number | undefined>) {
+  const qs = new URLSearchParams()
+  Object.entries(params).forEach(([k, v]) => {
+    if (v !== undefined && v !== '') qs.set(k, String(v))
+  })
+  const q = qs.toString()
+  return request<{
+    count: number
+    tag_definitions: Record<string, string>
+    note: string
+    rows: Record<string, unknown>[]
+  }>(`/ince/explorer${q ? `?${q}` : ''}`)
+}
+
+export function fetchCompare(stageId: string, scenarioId?: string) {
+  const qs = new URLSearchParams({ stage_id: stageId })
+  if (scenarioId) qs.set('scenario_id', scenarioId)
+  return request<{
+    groups: { user_prompt: string; responses: Record<string, unknown>[]; n: number }[]
+    note: string
+  }>(`/ince/explorer/compare?${qs}`)
+}
+
+export function fetchNotebook() {
+  return request<Record<string, unknown>>('/ince/notebook')
+}
+
+export function saveNotebookEntry(body: Record<string, unknown>) {
+  return request('/ince/notebook/entries', { method: 'POST', body: JSON.stringify(body) })
+}
+
+export function saveNotebookSection(sectionId: string, notes: Record<string, string>) {
+  return request(`/ince/notebook/sections/${sectionId}`, {
+    method: 'PUT',
+    body: JSON.stringify({ notes }),
+  })
+}
+
+export function exportProfessorPacket(maxTranscripts = 6) {
+  return request<{ export_dir: string; files: string[]; payload_preview: Record<string, unknown> }>(
+    `/ince/export/professor?max_transcripts=${maxTranscripts}`,
+    { method: 'POST' },
+  )
+}
+
+export function fetchFollowupInfo() {
+  return request<Record<string, unknown>>('/ince/followup/info')
 }

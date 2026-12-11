@@ -23,6 +23,7 @@ def ensure_data_dirs() -> None:
         settings.datasets_dir.parent,
         settings.runs_dir / "ince",
         settings.runs_dir / "ince_pilot",
+        settings.runs_dir / "ince_followup",
         settings.runs_dir / "week1",
         settings.exports_dir / "ince",
     ):

@@ -45,7 +45,13 @@ def validate_run_config(config: dict[str, Any]) -> dict[str, Any]:
         load_scenario(sid)
     confirm = bool(config.get("confirm_spend"))
     pilot = bool(config.get("pilot"))
+    followup = bool(config.get("followup"))
+    researcher_approved = bool(config.get("researcher_approved_paid_run"))
     max_cost = config.get("max_estimated_cost_usd")
+    # Follow-up scenarios must not be mixed into the original dataset root.
+    for sid in scenario_ids:
+        if sid.startswith("followup_") or "followup" in sid:
+            followup = True
     return {
         "models": models,
         "scenario_ids": scenario_ids,
@@ -53,9 +59,11 @@ def validate_run_config(config: dict[str, Any]) -> dict[str, Any]:
         "temperature": float(config.get("temperature", 0.2)),
         "max_tokens": int(config.get("max_tokens", 1200)),
         "pilot": pilot,
+        "followup": followup,
         "confirm_spend": confirm,
+        "researcher_approved_paid_run": researcher_approved,
         "max_estimated_cost_usd": max_cost,
-        "variant": config.get("variant") or "canonical",
+        "variant": config.get("variant") or ("followup_unguided" if followup else "canonical"),
         "notes": config.get("notes") or "",
     }
 
@@ -82,16 +90,19 @@ def _planned_trials(config: dict[str, Any]) -> list[dict[str, Any]]:
 async def create_experiment(config: dict[str, Any]) -> dict[str, Any]:
     storage.ensure_dirs()
     validated = validate_run_config(config)
-    if not validated["pilot"] and not validated["confirm_spend"]:
-        # Mock-only runs do not require spend confirmation.
-        non_mock = [m for m in validated["models"] if m.get("provider_id") != "mock"]
-        if non_mock:
-            raise ExperimentConfigError(
-                "Paid/full API runs require confirm_spend=true. "
-                "Use pilot=true for pilot runs, or include only the mock provider."
-            )
+    non_mock = [m for m in validated["models"] if m.get("provider_id") != "mock"]
+    if not validated["pilot"] and not validated["confirm_spend"] and non_mock:
+        raise ExperimentConfigError(
+            "Paid/full API runs require confirm_spend=true. "
+            "Use pilot=true for pilot runs, or include only the mock provider."
+        )
+    if validated["followup"] and non_mock and not validated["researcher_approved_paid_run"]:
+        raise ExperimentConfigError(
+            "Follow-up paid API runs require explicit researcher_approved_paid_run=true. "
+            "Original prompts/results are preserved; follow-up data stays in a separate dataset."
+        )
 
-    experiment_id = storage.new_experiment_id()
+    experiment_id = storage.new_experiment_id(followup=validated["followup"])
     planned = _planned_trials(validated)
     meta = {
         "experiment_id": experiment_id,
@@ -99,6 +110,7 @@ async def create_experiment(config: dict[str, Any]) -> dict[str, Any]:
         "updated_at": storage.utc_now(),
         "status": "created",
         "pilot": validated["pilot"],
+        "followup": validated["followup"],
         "config": validated,
         "planned_trials": planned,
         "completed_trials": 0,

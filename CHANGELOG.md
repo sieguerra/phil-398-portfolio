@@ -1,5 +1,23 @@
 # Changelog
 
+## 2026-03-11 — Validation / analysis layer
+
+### Added
+
+- Blinded manual evaluation UI + separate researcher-evaluation API channel
+- Transcript explorer with suggested qualitative tags and side-by-side comparison
+- Methodological audit (counts, replacements, history, scoring flags)
+- Stage-level descriptive analysis (distributions, ceiling notes, familiar vs novel)
+- Optional unguided follow-up scenario (`followup_unguided_copper`) in separate `ince_followup` dataset; paid runs require explicit approval
+- Philosophical research notebook with structured blank fields
+- Professor-facing evidence export packet
+- Scenario: `nareth_novel.json`
+
+### Notes
+
+- No additional large-scale paid experiments in this phase
+- Qwen→DeepSeek replacements documented in audit; do not attribute replacements to Qwen
+
 ## 2026-03-11 — INCE Brandom experiment branch
 
 ### Added

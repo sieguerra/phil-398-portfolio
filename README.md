@@ -66,12 +66,24 @@ npm run dev
 
 Open http://127.0.0.1:5173 — use **INCE (Brandom)** in the sidebar (`/ince`).
 
+## Current priority: validation & interpretation
+
+Large-scale data collection for the core corpus is complete (38 conversations / 266 responses). Use:
+
+1. **`/ince/evaluate`** — blinded manual scoring (researcher channel ≠ automated scores)
+2. **`/ince/explorer`** — qualitative transcript filters + side-by-side comparison
+3. **`/ince/audit`** — methodological audit (including Qwen→DeepSeek replacements)
+4. **`/ince/stage-analysis`** — descriptive stage distributions (no significance testing)
+5. **`/ince/notebook`** — blank philosophical research fields (not auto-filled)
+6. **`/ince/followup`** — optional unguided condition (paid runs need your explicit approval)
+7. **`/ince/professor-export`** — concise evidence packet for course review
+
 ## Conducting experiments
 
 1. **Pilot (recommended first):** `/ince/runner` → Mock providers → Pilot checked → Run sync.
 2. **Full run:** Configure two model slots, trials=3, both scenarios, confirm spend for paid APIs.
-3. **Score:** `/ince/results` → assign 0/1/2 or leave unevaluated (blank ≠ 0).
-4. **Export:** Results → Export JSON/CSV/Markdown (writes under `data/exports/ince/`).
+3. **Score:** `/ince/evaluate` (preferred) or `/ince/results` → assign 0/1/2 or leave unevaluated/ambiguous (blank ≠ 0).
+4. **Export:** Professor export or Results → Export JSON/CSV/Markdown (`data/exports/ince/`).
 
 Details: `EXPERIMENTAL_PROTOCOL.md`, `METHODOLOGY.md`, `EVALUATION_RUBRIC.md`.
 

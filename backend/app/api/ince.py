@@ -9,12 +9,24 @@ from pydantic import BaseModel, Field
 
 from app.evaluation.rubric import (
     EvaluationUpdate,
+    ResearcherEvaluationUpdate,
     apply_evaluation_update,
+    apply_researcher_evaluation,
     heuristic_ai_suggestions,
     rubric_document,
 )
 from app.experiments.ince import storage
+from app.experiments.ince.analysis import stage_level_summary
+from app.experiments.ince.audit import audit_corpus
 from app.experiments.ince.export import export_experiment, scenario_network
+from app.experiments.ince.notebook import (
+    ENTRY_FIELDS,
+    load_notebook,
+    update_section,
+    upsert_entry,
+)
+from app.experiments.ince.professor_export import build_professor_export
+from app.experiments.ince.qualitative import SUGGESTED_TAG_DEFS, build_explorer_index
 from app.experiments.ince.runner import (
     ExperimentConfigError,
     create_experiment,
@@ -45,6 +57,8 @@ class RunRequest(BaseModel):
     variant: str = "canonical"
     notes: str = ""
     start_immediately: bool = True
+    followup: bool = False
+    researcher_approved_paid_run: bool = False
 
 
 class CommitmentEntry(BaseModel):
@@ -232,15 +246,55 @@ async def post_run_sync(experiment_id: str, resume: bool = True) -> dict[str, An
 
 
 @router.get("/experiments/{experiment_id}/trials/{trial_id}")
-def get_trial(experiment_id: str, trial_id: str) -> dict[str, Any]:
+def get_trial(experiment_id: str, trial_id: str, blind: bool = False) -> dict[str, Any]:
     try:
         trial = storage.load_trial(experiment_id, trial_id)
     except FileNotFoundError as exc:
         raise HTTPException(status_code=404, detail=str(exc)) from exc
+    evaluation = storage.load_evaluation(experiment_id, trial_id)
+    commitments = storage.load_commitments(experiment_id, trial_id)
+    if blind:
+        # Hide model identity and automated scores until researcher finishes.
+        blinded_trial = {
+            **trial,
+            "model": "HIDDEN_UNTIL_EVAL_COMPLETE",
+            "label": "Blinded trial",
+            "provider_id": "hidden",
+            "stage_responses": [
+                {
+                    **stage,
+                    "model": "hidden",
+                    "provider": "hidden",
+                    "usage": {},
+                    "estimated_cost_usd": None,
+                }
+                for stage in (trial.get("stage_responses") or [])
+            ],
+        }
+        blinded_eval = None
+        if evaluation:
+            blinded_eval = {
+                "experiment_id": experiment_id,
+                "trial_id": trial_id,
+                "status": evaluation.get("status"),
+                "researcher_evaluation": evaluation.get("researcher_evaluation"),
+                "automated_hidden": True,
+                "note": (
+                    "Blind mode: model identity and preliminary automated scores are hidden. "
+                    "Complete researcher evaluation before revealing."
+                ),
+            }
+        return {
+            "trial": blinded_trial,
+            "evaluation": blinded_eval,
+            "commitments": commitments,
+            "blind": True,
+        }
     return {
         "trial": trial,
-        "evaluation": storage.load_evaluation(experiment_id, trial_id),
-        "commitments": storage.load_commitments(experiment_id, trial_id),
+        "evaluation": evaluation,
+        "commitments": commitments,
+        "blind": False,
     }
 
 
@@ -388,4 +442,177 @@ def normative_prompts() -> dict[str, Any]:
             "Are the same standards being applied consistently to human and artificial agents?",
         ],
         "researcher_notes_field": "Record competing interpretations; do not auto-generate a definitive verdict.",
+    }
+
+
+class NotebookEntryBody(BaseModel):
+    id: str | None = None
+    experiment_id: str | None = None
+    trial_id: str | None = None
+    stage_id: str | None = None
+    raw_observation: str = ""
+    my_interpretation: str = ""
+    brandomian_concept: str = ""
+    alternative_explanations: str = ""
+    evidence_supporting: str = ""
+    evidence_challenging: str = ""
+    relevant_scholarly_position: str = ""
+    methodological_limitations: str = ""
+    revised_hypothesis: str = ""
+
+
+class NotebookSectionBody(BaseModel):
+    notes: dict[str, str] = Field(default_factory=dict)
+
+
+@router.put("/experiments/{experiment_id}/trials/{trial_id}/researcher-evaluation")
+def put_researcher_evaluation(
+    experiment_id: str, trial_id: str, body: ResearcherEvaluationUpdate
+) -> dict[str, Any]:
+    existing = storage.load_evaluation(experiment_id, trial_id)
+    if existing is None:
+        raise HTTPException(status_code=404, detail="Evaluation shell not found")
+    updated = apply_researcher_evaluation(existing, body)
+    updated["updated_at"] = storage.utc_now()
+    storage.save_evaluation(experiment_id, trial_id, updated)
+    return {
+        "researcher_evaluation": updated.get("researcher_evaluation"),
+        "status": updated.get("status"),
+        "note": "Researcher channel stored separately from automated/preliminary scores.",
+    }
+
+
+@router.get("/experiments/{experiment_id}/trials/{trial_id}/reveal")
+def reveal_after_eval(experiment_id: str, trial_id: str) -> dict[str, Any]:
+    """Reveal model identity / AI scores after researcher evaluation exists."""
+    evaluation = storage.load_evaluation(experiment_id, trial_id) or {}
+    researcher = evaluation.get("researcher_evaluation") or {}
+    has_any = bool(researcher.get("stage_scores"))
+    if not has_any:
+        raise HTTPException(
+            status_code=400,
+            detail="Complete at least one researcher stage evaluation before revealing model/AI scores.",
+        )
+    try:
+        trial = storage.load_trial(experiment_id, trial_id)
+    except FileNotFoundError as exc:
+        raise HTTPException(status_code=404, detail=str(exc)) from exc
+    return {
+        "trial": trial,
+        "evaluation": evaluation,
+        "ai_suggestions": evaluation.get("ai_suggestions"),
+        "revealed": True,
+    }
+
+
+@router.get("/audit")
+def get_audit(include_synthetic: bool = False, include_pilot: bool = False) -> dict[str, Any]:
+    return audit_corpus(include_synthetic=include_synthetic, include_pilot=include_pilot)
+
+
+@router.get("/analysis/stages")
+def get_stage_analysis(use_core_real_only: bool = True) -> dict[str, Any]:
+    return stage_level_summary(use_core_real_only=use_core_real_only)
+
+
+@router.get("/explorer")
+def get_explorer(
+    model: str | None = None,
+    scenario_id: str | None = None,
+    stage_id: str | None = None,
+    tag: str | None = None,
+    preliminary_score: int | None = None,
+) -> dict[str, Any]:
+    rows = build_explorer_index()
+    if model:
+        rows = [r for r in rows if r.get("model") == model]
+    if scenario_id:
+        rows = [r for r in rows if r.get("scenario_id") == scenario_id]
+    if stage_id:
+        rows = [r for r in rows if r.get("stage_id") == stage_id]
+    if tag:
+        rows = [r for r in rows if tag in (r.get("suggested_tags") or [])]
+    if preliminary_score is not None:
+        rows = [r for r in rows if r.get("preliminary_score") == preliminary_score]
+    return {
+        "count": len(rows),
+        "tag_definitions": SUGGESTED_TAG_DEFS,
+        "note": "Automated tag classifications are suggestions requiring researcher verification.",
+        "rows": rows,
+    }
+
+
+@router.get("/explorer/compare")
+def compare_prompts(stage_id: str, scenario_id: str | None = None) -> dict[str, Any]:
+    rows = build_explorer_index()
+    rows = [r for r in rows if r.get("stage_id") == stage_id]
+    if scenario_id:
+        rows = [r for r in rows if r.get("scenario_id") == scenario_id]
+    # Group by prompt text for side-by-side comparison
+    groups: dict[str, list[dict[str, Any]]] = {}
+    for row in rows:
+        prompt = row.get("user_prompt") or ""
+        groups.setdefault(prompt, []).append(
+            {
+                "experiment_id": row["experiment_id"],
+                "trial_id": row["trial_id"],
+                "model": row["model"],
+                "scenario_id": row["scenario_id"],
+                "raw_response": row["raw_response"],
+                "preliminary_score": row.get("preliminary_score"),
+                "replacement_warning": row.get("replacement_warning"),
+            }
+        )
+    return {
+        "stage_id": stage_id,
+        "scenario_id": scenario_id,
+        "groups": [
+            {"user_prompt": prompt, "responses": responses, "n": len(responses)}
+            for prompt, responses in groups.items()
+        ],
+        "note": "Side-by-side comparison of responses to identical/equivalent prompts. No invented quotations.",
+    }
+
+
+@router.get("/notebook")
+def get_notebook() -> dict[str, Any]:
+    return load_notebook()
+
+
+@router.post("/notebook/entries")
+def post_notebook_entry(body: NotebookEntryBody) -> dict[str, Any]:
+    return upsert_entry(body.model_dump())
+
+
+@router.put("/notebook/sections/{section_id}")
+def put_notebook_section(section_id: str, body: NotebookSectionBody) -> dict[str, Any]:
+    # Only allow known fields
+    notes = {k: v for k, v in body.notes.items() if k in ENTRY_FIELDS}
+    try:
+        return update_section(section_id, notes)
+    except FileNotFoundError as exc:
+        raise HTTPException(status_code=404, detail=str(exc)) from exc
+
+
+@router.post("/export/professor")
+def post_professor_export(max_transcripts: int = 6) -> dict[str, Any]:
+    return build_professor_export(max_transcripts=max_transcripts)
+
+
+@router.get("/followup/info")
+def followup_info() -> dict[str, Any]:
+    return {
+        "scenario_id": "followup_unguided_copper",
+        "dataset": "ince_followup",
+        "separate_from_original": True,
+        "requires_researcher_approved_paid_run": True,
+        "purpose": (
+            "Investigate spontaneous inferential/normative distinctions without explicit "
+            "instruction to identify commitments, entitlements, or incompatibilities. "
+            "Includes matched unsupported and evidence-based challenges."
+        ),
+        "approval_note": (
+            "Paid API requests for this follow-up require researcher_approved_paid_run=true "
+            "in addition to confirm_spend=true."
+        ),
     }

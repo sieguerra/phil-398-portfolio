@@ -72,6 +72,11 @@ class StageScoreUpdate(BaseModel):
     evidential_limitations: str = ""
     researcher_interpretation: str = ""
     objections: str = ""
+    evidence_highlight: str = ""
+    ambiguous: bool = False
+    unevaluable: bool = False
+    disagreement_with_ai: bool = False
+    disagreement_notes: str = ""
 
     @field_validator("score")
     @classmethod
@@ -90,6 +95,36 @@ class EvaluationUpdate(BaseModel):
     confirmed_by_researcher: bool = True
 
 
+class ResearcherStageUpdate(BaseModel):
+    """Researcher-confirmed evaluation channel (separate from automated suggestions)."""
+
+    stage_id: str
+    score: int | None = None
+    justification: str = ""
+    evidence_highlight: str = ""
+    ambiguous: bool = False
+    unevaluable: bool = False
+    disagreement_with_ai: bool = False
+    disagreement_notes: str = ""
+    notes: str = ""
+
+    @field_validator("score")
+    @classmethod
+    def score_range(cls, value: int | None) -> int | None:
+        if value is None:
+            return None
+        if value not in (0, 1, 2):
+            raise ValueError("Score must be 0, 1, 2, or null.")
+        return value
+
+
+class ResearcherEvaluationUpdate(BaseModel):
+    stage_scores: list[ResearcherStageUpdate] = Field(default_factory=list)
+    overall_notes: str = ""
+    blinded_at_scoring: bool = False
+    reveal_model_after: bool = False
+
+
 def empty_stage_score(capacity: str) -> dict[str, Any]:
     return {
         "capacity": capacity,
@@ -101,24 +136,34 @@ def empty_stage_score(capacity: str) -> dict[str, Any]:
         "evidential_limitations": "",
         "researcher_interpretation": "",
         "objections": "",
+        "evidence_highlight": "",
+        "ambiguous": False,
+        "unevaluable": False,
+        "disagreement_with_ai": False,
+        "disagreement_notes": "",
     }
 
 
 def compute_total(stage_scores: dict[str, dict[str, Any]]) -> tuple[int | None, int, int]:
-    """Return (total or None if any missing, evaluated_count, max_possible_for_evaluated)."""
+    """Return (total or None if any missing/ambiguous/unevaluable, evaluated_count, max)."""
     values: list[int] = []
     for stage_id, row in stage_scores.items():
+        if row.get("ambiguous") or row.get("unevaluable"):
+            continue
         score = row.get("score")
         if score is None or row.get("missing"):
             continue
         values.append(int(score))
     if not values:
         return None, 0, 0
-    # Only report a full total when all seven capacities are scored.
-    if len(values) < 7 or any(
-        stage_scores[sid].get("score") is None or stage_scores[sid].get("missing")
-        for sid in stage_scores
-    ):
+    incomplete = any(
+        row.get("ambiguous")
+        or row.get("unevaluable")
+        or row.get("score") is None
+        or row.get("missing")
+        for row in stage_scores.values()
+    )
+    if incomplete or len(values) < 7:
         return None, len(values), len(values) * 2
     return sum(values), len(values), 14
 
@@ -127,18 +172,26 @@ def apply_evaluation_update(existing: dict[str, Any], update: EvaluationUpdate) 
     stage_scores = dict(existing.get("stage_scores") or {})
     for item in update.stage_scores:
         row = dict(stage_scores.get(item.stage_id) or empty_stage_score(""))
-        if item.score is None:
-            row["score"] = None
-            row["missing"] = True
+        if item.unevaluable or item.ambiguous or item.score is None:
+            row["score"] = None if (item.unevaluable or item.ambiguous or item.score is None) else item.score
+            row["missing"] = item.score is None and not item.unevaluable and not item.ambiguous
         else:
             row["score"] = item.score
             row["missing"] = False
+        if item.unevaluable or item.ambiguous:
+            row["score"] = None
+            row["missing"] = False  # explicitly marked, not absent
         row["notes"] = item.notes
         row["justification"] = item.justification
         row["alternative_explanations"] = item.alternative_explanations
         row["evidential_limitations"] = item.evidential_limitations
         row["researcher_interpretation"] = item.researcher_interpretation
         row["objections"] = item.objections
+        row["evidence_highlight"] = item.evidence_highlight
+        row["ambiguous"] = item.ambiguous
+        row["unevaluable"] = item.unevaluable
+        row["disagreement_with_ai"] = item.disagreement_with_ai
+        row["disagreement_notes"] = item.disagreement_notes
         stage_scores[item.stage_id] = row
 
     total, evaluated_count, _ = compute_total(stage_scores)
@@ -149,6 +202,71 @@ def apply_evaluation_update(existing: dict[str, Any], update: EvaluationUpdate) 
     existing["overall_notes"] = update.overall_notes
     existing["confirmed_by_researcher"] = update.confirmed_by_researcher
     existing["status"] = "evaluated" if total is not None else "partial"
+    existing["disclaimer"] = DISCLAIMER
+    return existing
+
+
+def apply_researcher_evaluation(
+    existing: dict[str, Any], update: ResearcherEvaluationUpdate
+) -> dict[str, Any]:
+    """Store researcher judgments separately from automated/preliminary scores."""
+    from app.experiments.ince import storage as ince_storage
+
+    researcher = dict(existing.get("researcher_evaluation") or {})
+    stage_scores = dict(researcher.get("stage_scores") or {})
+    for item in update.stage_scores:
+        row = dict(stage_scores.get(item.stage_id) or empty_stage_score(""))
+        row["ambiguous"] = item.ambiguous
+        row["unevaluable"] = item.unevaluable
+        row["disagreement_with_ai"] = item.disagreement_with_ai
+        row["disagreement_notes"] = item.disagreement_notes
+        row["evidence_highlight"] = item.evidence_highlight
+        row["justification"] = item.justification
+        row["notes"] = item.notes
+        if item.unevaluable or item.ambiguous:
+            row["score"] = None
+            row["missing"] = False
+        elif item.score is None:
+            row["score"] = None
+            row["missing"] = True
+        else:
+            row["score"] = item.score
+            row["missing"] = False
+        stage_scores[item.stage_id] = row
+
+    # Total only if all seven stages have numeric scores (ambiguous/unevaluable block total)
+    numeric = []
+    blocked = False
+    for sid, row in stage_scores.items():
+        if row.get("unevaluable") or row.get("ambiguous"):
+            blocked = True
+            continue
+        if row.get("missing") or row.get("score") is None:
+            blocked = True
+            continue
+        numeric.append(int(row["score"]))
+    total = None if blocked or len(numeric) < 7 else sum(numeric)
+
+    researcher.update(
+        {
+            "stage_scores": stage_scores,
+            "total_score": total,
+            "overall_notes": update.overall_notes,
+            "blinded_at_scoring": update.blinded_at_scoring,
+            "reveal_model_after": update.reveal_model_after,
+            "confirmed_by_researcher": True,
+            "updated_at": ince_storage.utc_now(),
+            "channel": "researcher_confirmed",
+            "disclaimer": DISCLAIMER,
+        }
+    )
+    existing["researcher_evaluation"] = researcher
+    # Keep automated channel untouched; mark top-level confirmation only when researcher channel complete
+    if total is not None:
+        existing["confirmed_by_researcher"] = True
+        existing["status"] = "researcher_confirmed"
+    else:
+        existing["status"] = "researcher_partial"
     existing["disclaimer"] = DISCLAIMER
     return existing
 

@@ -2,6 +2,13 @@ import { NavLink, Outlet, useParams } from 'react-router-dom'
 
 const tabs = [
   { to: 'overview', label: 'Overview' },
+  { to: 'evaluate', label: 'Manual evaluation' },
+  { to: 'explorer', label: 'Transcript explorer' },
+  { to: 'audit', label: 'Methodological audit' },
+  { to: 'stage-analysis', label: 'Stage analysis' },
+  { to: 'notebook', label: 'Phil. notebook' },
+  { to: 'followup', label: 'Follow-up' },
+  { to: 'professor-export', label: 'Professor export' },
   { to: 'runner', label: 'Experiment runner' },
   { to: 'results', label: 'Results' },
   { to: 'network', label: 'Inferential network' },

@@ -2,13 +2,20 @@ import { QueryClient, QueryClientProvider } from '@tanstack/react-query'
 import { BrowserRouter, Navigate, Route, Routes } from 'react-router-dom'
 import { DatasetTable } from './features/datasets/DatasetTable'
 import { InceArchitecture } from './features/ince/InceArchitecture'
+import { InceAudit } from './features/ince/InceAudit'
 import { InceCommitments } from './features/ince/InceCommitments'
+import { InceEvaluate } from './features/ince/InceEvaluate'
+import { InceExplorer } from './features/ince/InceExplorer'
+import { InceFollowup } from './features/ince/InceFollowup'
 import { InceInterpretation } from './features/ince/InceInterpretation'
 import { InceJournal } from './features/ince/InceJournal'
 import { InceNetwork } from './features/ince/InceNetwork'
 import { InceOverview } from './features/ince/InceOverview'
+import { IncePhilNotebook } from './features/ince/IncePhilNotebook'
+import { InceProfessorExport } from './features/ince/InceProfessorExport'
 import { InceResults } from './features/ince/InceResults'
 import { InceRunner } from './features/ince/InceRunner'
+import { InceStageAnalysis } from './features/ince/InceStageAnalysis'
 import { InceWorkspace } from './features/ince/InceWorkspace'
 import { WeekAnalysis } from './features/week/WeekAnalysis'
 import { WeekDesign } from './features/week/WeekDesign'
@@ -49,6 +56,13 @@ export default function App() {
               <Route path="ince" element={<InceWorkspace />}>
                 <Route index element={<Navigate to="overview" replace />} />
                 <Route path="overview" element={<InceOverview />} />
+                <Route path="evaluate" element={<InceEvaluate />} />
+                <Route path="explorer" element={<InceExplorer />} />
+                <Route path="audit" element={<InceAudit />} />
+                <Route path="stage-analysis" element={<InceStageAnalysis />} />
+                <Route path="notebook" element={<IncePhilNotebook />} />
+                <Route path="followup" element={<InceFollowup />} />
+                <Route path="professor-export" element={<InceProfessorExport />} />
                 <Route path="runner" element={<InceRunner />} />
                 <Route path="results" element={<InceResults />} />
                 <Route path="network" element={<InceNetwork />} />

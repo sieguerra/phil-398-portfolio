@@ -13,6 +13,7 @@ from app.core.config import settings
 
 INCE_RUNS = settings.runs_dir / "ince"
 INCE_PILOT = settings.runs_dir / "ince_pilot"
+INCE_FOLLOWUP = settings.runs_dir / "ince_followup"
 JOURNAL_DIR = settings.datasets_dir.parent / "research_journal"
 # Prefer repo-level research_journal when present.
 from app.core.config import REPO_ROOT
@@ -27,25 +28,33 @@ def utc_now() -> str:
 def ensure_dirs() -> None:
     INCE_RUNS.mkdir(parents=True, exist_ok=True)
     INCE_PILOT.mkdir(parents=True, exist_ok=True)
+    INCE_FOLLOWUP.mkdir(parents=True, exist_ok=True)
     REPO_JOURNAL.mkdir(parents=True, exist_ok=True)
     settings.exports_dir.mkdir(parents=True, exist_ok=True)
 
 
-def runs_root(*, pilot: bool) -> Path:
+def runs_root(*, pilot: bool, followup: bool = False) -> Path:
+    if followup:
+        return INCE_FOLLOWUP
     return INCE_PILOT if pilot else INCE_RUNS
 
 
-def new_experiment_id() -> str:
+def new_experiment_id(*, followup: bool = False) -> str:
     stamp = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
-    return f"ince_{stamp}_{uuid4().hex[:8]}"
+    prefix = "ince_followup" if followup else "ince"
+    return f"{prefix}_{stamp}_{uuid4().hex[:8]}"
 
 
-def experiment_dir(experiment_id: str, *, pilot: bool | None = None) -> Path:
+def experiment_dir(
+    experiment_id: str, *, pilot: bool | None = None, followup: bool | None = None
+) -> Path:
+    if followup is True or str(experiment_id).startswith("ince_followup_"):
+        return INCE_FOLLOWUP / experiment_id
     if pilot is True:
         return INCE_PILOT / experiment_id
-    if pilot is False:
+    if pilot is False and followup is False:
         return INCE_RUNS / experiment_id
-    for root in (INCE_RUNS, INCE_PILOT):
+    for root in (INCE_RUNS, INCE_PILOT, INCE_FOLLOWUP):
         path = root / experiment_id
         if path.exists():
             return path
@@ -64,7 +73,8 @@ def read_json(path: Path) -> Any:
 def save_experiment_meta(meta: dict[str, Any]) -> Path:
     ensure_dirs()
     pilot = bool(meta.get("pilot"))
-    path = experiment_dir(meta["experiment_id"], pilot=pilot) / "experiment.json"
+    followup = bool(meta.get("followup"))
+    path = experiment_dir(meta["experiment_id"], pilot=pilot, followup=followup) / "experiment.json"
     write_json(path, meta)
     return path
 
@@ -104,12 +114,16 @@ def load_trial(experiment_id: str, trial_id: str) -> dict[str, Any]:
 def list_experiments() -> list[dict[str, Any]]:
     ensure_dirs()
     items: list[dict[str, Any]] = []
-    for root, pilot in ((INCE_RUNS, False), (INCE_PILOT, True)):
+    for root, flags in (
+        (INCE_RUNS, {"_pilot": False, "_followup": False}),
+        (INCE_PILOT, {"_pilot": True, "_followup": False}),
+        (INCE_FOLLOWUP, {"_pilot": False, "_followup": True}),
+    ):
         if not root.exists():
             continue
         for path in sorted(root.glob("*/experiment.json"), reverse=True):
             meta = read_json(path)
-            meta["_pilot"] = pilot
+            meta.update(flags)
             items.append(meta)
     return items
 
