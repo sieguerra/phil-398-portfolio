@@ -38,4 +38,6 @@ Legend:
 
 14. **Minimal V2 paid follow-up executed** — After explicit researcher approval: `ince_v2_20261211T134348Z_787a2366` (12/12 conversations, 84 nonempty stages, exact payloads, no scripted ack). Exported to `research_evidence/v2/`. **[Researcher-approved paid run; AI-assisted execution/export]**
 
-15. **Remaining philosophical questions** — See evidence matrix Q1–Q6; whether observable scorekeeping-like behavior warrants attribution of understanding; whether the problem is methods of attribution rather than (or in addition to) the nature of artificial understanding. **[Open — researcher]**
+15. **Final cleanup and research freeze** — Documentation consistency pass; final AI-assisted V2 observations and limitations recorded; portfolio reading index; technical development/data collection declared frozen. **[AI-assisted documentation under researcher direction]**
+
+16. **Remaining philosophical questions** — See evidence matrix Q1–Q6; whether observable scorekeeping-like behavior warrants attribution of understanding; whether the problem is methods of attribution rather than (or in addition to) the nature of artificial understanding. **[Open — researcher]**

@@ -79,3 +79,9 @@ Minimal paid follow-up proposal (not run): [protocol_revisions/V2_MINIMAL_RUN_PR
 ## Timeline / development
 
 [EXPERIMENT_TIMELINE.md](EXPERIMENT_TIMELINE.md) · [RESEARCH_DEVELOPMENT.md](RESEARCH_DEVELOPMENT.md)
+
+## Final freeze
+
+[CORPUS_FREEZE.md](CORPUS_FREEZE.md) · [methodology/FINAL_LIMITATIONS.md](methodology/FINAL_LIMITATIONS.md) · [methodology/FINAL_INDEPENDENT_REVIEW_OBSERVATIONS.md](methodology/FINAL_INDEPENDENT_REVIEW_OBSERVATIONS.md)
+
+Technical development and data collection are frozen. Philosophical interpretation remains with the researcher.

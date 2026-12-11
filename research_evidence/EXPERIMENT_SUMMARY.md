@@ -1,5 +1,8 @@
 # Experiment summary
 
+**INCE** — Inferential and Normative Competence Experiment  
+Technical development and data collection are frozen. See [`CORPUS_FREEZE.md`](CORPUS_FREEZE.md).
+
 ## Corpus designation
 
 **INCE V1 — Original Exploratory Protocol** is frozen. See `protocol_revisions/INCE_V1_FREEZE.md`.

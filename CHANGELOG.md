@@ -1,5 +1,19 @@
 # Changelog
 
+## 2026-03-11 — Final cleanup and research freeze
+
+### Changed
+
+- Corrected outdated V2 “not executed” wording in professor overview and protocol index
+- Added corpus freeze declaration, final limitations, and final AI-assisted V2 review observations
+- Reorganized `research_evidence/README.md` as portfolio reading index with GitHub-ready links
+- Declared technical development and data collection frozen (philosophical writing phase)
+
+### Notes
+
+- No new experiments, features, or V3 protocol
+- V1 and V2 corpora remain separate; transcripts unmodified
+
 ## 2026-03-11 — INCE V2 minimal paid follow-up executed
 
 ### Added

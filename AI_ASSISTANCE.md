@@ -17,6 +17,7 @@ This document records AI assistance in **software implementation and experimenta
 - Implementation of INCE V2 corrected protocol, response-availability accounting, evidence-matrix/development docs, and regression tests
 - Drafting of the minimal V2 paid-run proposal (execution gated on explicit researcher approval)
 - Execution and export of the approved minimal INCE V2 paid follow-up (12 conversations) under researcher direction
+- Final cleanup documentation: corpus freeze, final limitations, V2 independent-review observations (labeled AI-assisted), portfolio reading index
 
 ## Not delegated to AI (researcher responsibility)
 

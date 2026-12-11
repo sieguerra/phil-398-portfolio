@@ -839,6 +839,14 @@
     "V1 preamble and scripted ack only on first novel-concept request",
     "Lexical heuristic false credits including empty responses",
     "Non-entailment confused with negation in some perfect-score trials",
-    "No paid V2 results yet"
-  ]
+    "Technical development and data collection frozen; philosophical writing phase",
+    "V2 sequential matched challenges are not independently branched",
+    "Researcher-confirmed philosophical evaluations remain incomplete"
+  ],
+  "project_name": "INCE — Inferential and Normative Competence Experiment",
+  "technical_freeze": true,
+  "corpus_freeze_ref": "CORPUS_FREEZE.md",
+  "final_limitations_ref": "methodology/FINAL_LIMITATIONS.md",
+  "final_v2_observations_ref": "methodology/FINAL_INDEPENDENT_REVIEW_OBSERVATIONS.md",
+  "portfolio_reading_index_ref": "README.md"
 }
