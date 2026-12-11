@@ -23,6 +23,7 @@ frontend/node_modules/
 # Local research artifacts (keep directory placeholders)
 data/lab.db
 data/lab.db-*
+data/llm_config.json
 data/model-cache/**
 !data/model-cache/.gitkeep
 data/runs/**

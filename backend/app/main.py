@@ -7,6 +7,8 @@ from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 
 from app.api.health import router as health_router
+from app.api.llm import router as llm_router
+from app.api.week1 import router as week1_router
 from app.core.config import settings
 
 
@@ -47,3 +49,5 @@ app.add_middleware(
 
 app.include_router(health_router)
 app.include_router(health_router, prefix=settings.api_prefix)
+app.include_router(llm_router, prefix=settings.api_prefix)
+app.include_router(week1_router, prefix=settings.api_prefix)

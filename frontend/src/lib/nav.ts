@@ -1,28 +1,22 @@
 import type { LucideIcon } from 'lucide-react'
 import {
-  Beaker,
   BookOpen,
   CalendarRange,
-  Database,
-  FolderOpen,
+  FlaskConical,
   Globe2,
-  LayoutDashboard,
+  History,
+  House,
   Library,
+  ListChecks,
+  NotebookPen,
   Settings,
-  Sparkles,
 } from 'lucide-react'
 
 export type NavItem = {
   label: string
   to: string
   icon: LucideIcon
-  breadcrumb: string
-}
-
-export type NavSection = {
-  id: string
-  label: string
-  items: NavItem[]
+  title: string
 }
 
 export const WEEK_TOPICS: Record<number, string> = {
@@ -35,94 +29,32 @@ export const WEEK_TOPICS: Record<number, string> = {
   7: 'Inferentialism Revisited',
 }
 
-export const navSections: NavSection[] = [
-  {
-    id: 'main',
-    label: 'Main',
-    items: [
-      {
-        label: 'Dashboard',
-        to: '/',
-        icon: LayoutDashboard,
-        breadcrumb: 'Dashboard',
-      },
-      {
-        label: 'Research Timeline',
-        to: '/timeline',
-        icon: CalendarRange,
-        breadcrumb: 'Research Timeline',
-      },
-      {
-        label: 'Research Notebook',
-        to: '/notebook',
-        icon: BookOpen,
-        breadcrumb: 'Research Notebook',
-      },
-    ],
-  },
-  {
-    id: 'weeks',
-    label: 'Weekly Experiments',
-    items: [1, 2, 3, 4, 5, 6, 7].map((week) => ({
-      label: `Week ${week} — ${WEEK_TOPICS[week]}`,
-      to: `/weeks/${week}`,
-      icon: Beaker,
-      breadcrumb: `Week ${week}`,
-    })),
-  },
-  {
-    id: 'independent',
-    label: 'Independent Research',
-    items: [
-      {
-        label: 'Twin Earth Project',
-        to: '/twin-earth',
-        icon: Globe2,
-        breadcrumb: 'Twin Earth Project',
-      },
-    ],
-  },
-  {
-    id: 'tools',
-    label: 'Research Tools',
-    items: [
-      {
-        label: 'Experiment Runs',
-        to: '/runs',
-        icon: Sparkles,
-        breadcrumb: 'Experiment Runs',
-      },
-      {
-        label: 'Dataset Library',
-        to: '/datasets',
-        icon: Database,
-        breadcrumb: 'Dataset Library',
-      },
-      {
-        label: 'Evidence Library',
-        to: '/evidence',
-        icon: Library,
-        breadcrumb: 'Evidence Library',
-      },
-      {
-        label: 'Settings',
-        to: '/settings',
-        icon: Settings,
-        breadcrumb: 'Settings',
-      },
-    ],
-  },
+export const primaryNav: NavItem[] = [
+  { label: 'Home', to: '/', icon: House, title: 'Home' },
+  { label: 'Week 1 study', to: '/weeks/1', icon: FlaskConical, title: 'Week 1 study' },
+  { label: 'Sentences', to: '/datasets', icon: ListChecks, title: 'Test sentences' },
+  { label: 'Notebook', to: '/notebook', icon: NotebookPen, title: 'Notebook' },
+  { label: 'Settings', to: '/settings', icon: Settings, title: 'Settings' },
 ]
 
-export const allNavItems: NavItem[] = navSections.flatMap((s) => s.items)
+export const moreNav: NavItem[] = [
+  ...[2, 3, 4, 5, 6, 7].map((week) => ({
+    label: `Week ${week} · ${WEEK_TOPICS[week]}`,
+    to: `/weeks/${week}`,
+    icon: BookOpen,
+    title: `Week ${week}`,
+  })),
+  { label: 'Twin Earth project', to: '/twin-earth', icon: Globe2, title: 'Twin Earth project' },
+  { label: 'Past runs', to: '/runs', icon: History, title: 'Past runs' },
+  { label: 'Evidence', to: '/evidence', icon: Library, title: 'Evidence' },
+  { label: 'Timeline', to: '/timeline', icon: CalendarRange, title: 'Timeline' },
+]
+
+export const allNavItems: NavItem[] = [...primaryNav, ...moreNav]
 
 export function matchNavItem(pathname: string): NavItem | undefined {
-  if (pathname === '/') {
-    return allNavItems.find((i) => i.to === '/')
-  }
+  if (pathname === '/') return primaryNav[0]
   return allNavItems
     .filter((i) => i.to !== '/')
     .find((i) => pathname === i.to || pathname.startsWith(`${i.to}/`))
 }
-
-export const brandIcon = FolderOpen

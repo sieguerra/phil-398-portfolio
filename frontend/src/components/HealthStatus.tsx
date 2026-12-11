@@ -1,5 +1,6 @@
 import { useQuery } from '@tanstack/react-query'
-import { Activity, AlertCircle, CheckCircle2, LoaderCircle } from 'lucide-react'
+import { AlertCircle, CheckCircle2, KeyRound, LoaderCircle } from 'lucide-react'
+import { Link } from 'react-router-dom'
 import { fetchHealth } from '../services/api'
 
 export function HealthStatus() {
@@ -30,18 +31,14 @@ export function HealthStatus() {
           <strong>Backend unreachable</strong>
         </div>
         <p className="m-0 text-sm text-[var(--muted)]">
-          Start the API with{' '}
-          <code className="rounded bg-[var(--bg)] px-1 py-0.5 text-[0.85em]">
-            uvicorn app.main:app --reload --app-dir backend
-          </code>{' '}
-          from the repo root (see README).
+          Start the API from <code>backend/</code> with uvicorn (see README).
         </p>
       </div>
     )
   }
 
   const health = query.data
-  const device = health.device
+  const llm = health.llm
 
   return (
     <div className="rounded-md border border-[var(--border)] bg-[var(--card)] p-4">
@@ -50,20 +47,25 @@ export function HealthStatus() {
         <strong>
           {health.app} · {health.status}
         </strong>
-        <span className="text-sm text-[var(--muted)]">v{health.version}</span>
       </div>
       <div className="flex items-start gap-2 text-sm">
-        <Activity className="mt-0.5 h-4 w-4 shrink-0 text-[var(--accent)]" aria-hidden />
+        <KeyRound className="mt-0.5 h-4 w-4 shrink-0 text-[var(--accent)]" aria-hidden />
         <div>
-          <div>
-            Preferred device: <strong>{device.preferred}</strong>
-            {device.torch_available ? '' : ' (PyTorch not installed yet)'}
-          </div>
-          <div className="mt-1 text-[var(--muted)]">
-            cpu: {String(device.devices.cpu)} · cuda:{' '}
-            {String(device.devices.cuda)} · mps: {String(device.devices.mps)}
-          </div>
-          <p className="mt-2 mb-0 text-[var(--muted)]">{device.detail}</p>
+          {llm?.configured ? (
+            <>
+              <div>
+                LLM ready · <strong>{llm.model || 'model unset'}</strong>
+              </div>
+              <div className="mt-1 break-all text-[var(--muted)]">{llm.base_url}</div>
+            </>
+          ) : (
+            <p className="m-0 text-[var(--muted)]">
+              LLM API not configured.{' '}
+              <Link to="/settings" className="text-[var(--accent)]">
+                Add base URL &amp; key
+              </Link>
+            </p>
+          )}
         </div>
       </div>
     </div>

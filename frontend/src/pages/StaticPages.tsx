@@ -60,16 +60,6 @@ export function EvidencePage() {
   )
 }
 
-export function SettingsPage() {
-  return (
-    <PagePlaceholder
-      title="Settings"
-      description="Local paths, theme defaults, and model-cache preferences."
-      statusNote="Use the top-bar theme control for light/dark/system. Further settings arrive later."
-    />
-  )
-}
-
 export function NotFoundPage() {
   return (
     <PagePlaceholder

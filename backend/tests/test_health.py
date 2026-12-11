@@ -15,6 +15,8 @@ def test_health_ok() -> None:
     assert "preferred" in payload["device"]
     assert "devices" in payload["device"]
     assert payload["device"]["devices"]["cpu"] is True
+    assert "llm" in payload
+    assert "configured" in payload["llm"]
 
 
 def test_health_under_api_prefix() -> None:

@@ -29,10 +29,10 @@ def probe_device() -> dict[str, Any]:
 
     cuda = bool(torch.cuda.is_available())
     mps = bool(getattr(torch.backends, "mps", None) and torch.backends.mps.is_available())
+    # Week 1 BERT runs in a worker thread; MPS is unstable there and can kill
+    # the whole uvicorn process. Prefer CUDA, otherwise CPU.
     if cuda:
         preferred = "cuda"
-    elif mps:
-        preferred = "mps"
     else:
         preferred = "cpu"
 
@@ -46,5 +46,8 @@ def probe_device() -> dict[str, Any]:
         },
         "cuda_device_count": int(torch.cuda.device_count()) if cuda else 0,
         "torch_version": torch.__version__,
-        "detail": f"Using {preferred} for inference when models are prepared.",
+        "detail": (
+            f"Using {preferred} for Week 1 inference"
+            + (" (MPS available but skipped — unstable with background runs)." if mps and not cuda else ".")
+        ),
     }

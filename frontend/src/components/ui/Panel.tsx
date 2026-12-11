@@ -44,7 +44,7 @@ export const inputClass =
 export const textareaClass = `${inputClass} min-h-[7rem] resize-y leading-relaxed`
 
 export const btnPrimary =
-  'inline-flex items-center justify-center gap-2 rounded-md bg-[var(--accent)] px-3 py-2 text-sm text-white disabled:cursor-not-allowed disabled:opacity-50'
+  'inline-flex items-center justify-center gap-2 rounded-md bg-[var(--accent)] px-3 py-2 text-sm text-[var(--on-accent)] disabled:cursor-not-allowed disabled:opacity-50'
 
 export const btnGhost =
   'inline-flex items-center justify-center gap-2 rounded-md border border-[var(--border)] bg-[var(--card)] px-3 py-2 text-sm text-[var(--fg)] hover:border-[var(--accent)] disabled:cursor-not-allowed disabled:opacity-50'

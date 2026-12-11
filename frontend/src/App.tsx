@@ -16,10 +16,10 @@ import {
   NotebookPage,
   NotFoundPage,
   RunsPage,
-  SettingsPage,
   TimelinePage,
   TwinEarthPage,
 } from './pages/StaticPages'
+import { SettingsPage } from './pages/SettingsPage'
 
 const queryClient = new QueryClient({
   defaultOptions: {

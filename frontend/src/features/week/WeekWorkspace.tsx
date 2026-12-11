@@ -8,12 +8,12 @@ import {
 import { useEffect, useState } from 'react'
 
 const SECTIONS = [
-  { slug: 'overview', label: 'Overview' },
-  { slug: 'notes', label: 'Philosophical Notes' },
-  { slug: 'design', label: 'Experimental Design' },
-  { slug: 'runner', label: 'Experiment Runner' },
-  { slug: 'results', label: 'Results Explorer' },
-  { slug: 'analysis', label: 'Philosophical Analysis' },
+  { slug: 'overview', label: 'About' },
+  { slug: 'notes', label: 'Reading notes' },
+  { slug: 'design', label: 'Plan' },
+  { slug: 'runner', label: 'Run' },
+  { slug: 'results', label: 'Results' },
+  { slug: 'analysis', label: 'Reflection' },
 ] as const
 
 export function WeekWorkspace() {

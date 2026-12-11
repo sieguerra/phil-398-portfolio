@@ -8,3 +8,4 @@ class HealthResponse(BaseModel):
     app: str
     version: str
     device: dict[str, Any]
+    llm: dict[str, Any] = Field(default_factory=dict)
